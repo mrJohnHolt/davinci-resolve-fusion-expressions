@@ -1,0 +1,57 @@
+[
+  {
+    "name": "ResolveLauncher",
+    "path": "bin/resolve_launcher.py",
+    "ss": "utility"
+  },
+  {
+    "name": "softalk2wave",
+    "path": "bin/softalk2wave.py",
+    "ss": "sound"
+  },
+  {
+    "name": "AssistantSeika2wave",
+    "path": "bin/assistant_seika2wave.py",
+    "ss": "sound"
+  },
+  {
+    "name": "AquesTalkWrapper",
+    "path": "bin/aquestalk_wrapper.py",
+    "ss": "sound"
+  },
+  {
+    "name": "VoiceBin",
+    "path": "bin/voice_bin.py",
+    "ss": "sound"
+  },
+  {
+    "name": "PsdSplitter",
+    "path": "bin/psd_splitter.py",
+    "ss": "picture"
+  },
+  {
+    "name": "Macro2Group",
+    "path": "bin/macro2group.py",
+    "ss": "utility"
+  },
+  {
+    "name": "VTT2Anim",
+    "path": "bin/vtt2anim.py",
+    "ss": "utility"
+  },
+  {
+    "name": "ScriptLauncher",
+    "path": "bin/script_launcher.py",
+    "ss": "utility"
+  },
+  {
+    "name": "DiskCache",
+    "path": "bin/disk_cache.py",
+    "ss": "utility"
+  },
+    {
+    "name": "Characters",
+    "path": "bin/characters.py",
+    "ss": "utility"
+  }
+]

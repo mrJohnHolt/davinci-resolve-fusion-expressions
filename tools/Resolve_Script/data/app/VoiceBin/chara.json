@@ -1,0 +1,16 @@
+{
+  "chara_list": [
+    {
+      "track_name": "ME",
+      "reg_exp": "^\\d+_四国めたん.+",
+      "color": "Violet",
+      "_setting": "Preset\\TextPlus\\字幕_白_赤紫.setting"
+    },
+    {
+      "track_name": "ZU",
+      "reg_exp": "^\\d+_ずんだもん.+",
+      "color": "Olive",
+      "_setting": "Preset\\TextPlus\\字幕_白_緑.setting"
+    }
+  ]
+}
