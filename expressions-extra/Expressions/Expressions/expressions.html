@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- <link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+		/> -->
+		<link rel="stylesheet" type="text/css" href="css/reset.css" />
+		<link rel="stylesheet" type="text/css" href="css/styles.css" />
+		<script src="js/append.js" defer></script>
+		<title>Expressions Glossary</title>
+	</head>
+	<body>
+		<header class="header">
+			<div class="tags">
+				<a href="index.html">Builder</a>
+				<a href="expressions.html">Glossary</a>
+				<a href="search.html">Search</a>
+				<!-- <a href="search.html">Tutorials</a> -->
+				<a href="hints.html">Hints</a>
+			</div>
+			<div class="tags">
+				<a href="#">Math</a>
+				<a href="#time">Time</a>
+				<a href="#string">String</a>
+				<a href="#conditional">Conditional</a>
+				<a href="#point">Point</a>
+				<a href="#easing">Easing</a>
+				<a href="#execute">Execute</a>
+				<a href="#misc">Misc & DOD</a>
+			</div>
+		</header>
+		<div class="container">
+			<h3>Simple Expressions Glossary</h3>
+			<!-- math section -->
+			<article class="glossary" id="math">
+				<h3 class="glossary-desc">rounds up to the next whole number</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code" id="code">ceil() | math.ceil()</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">rounds down to the next whole number</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">floor() | math.floor()</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					converts a negative number to a positive number
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">abs()</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">math function that returns -1 to 1 over time</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">sin() | sin(time) = -1 to 1</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					formulas are entered into the Number Out or Point Out tabs as part of an
+					expression. They can be made up of the following functions:
+				</h3>
+				<div class="bg-code">
+					<ul>
+						<li class="code">n1..n9 The value of Number Input 1..9</li>
+						<li class="code">p1x..p9x The X of Positional Control 1..9</li>
+						<li class="code">p1y..p9y The Y of Positional Control 1..9</li>
+						<li class="code">time The current time (frame number)</li>
+						<li class="code">pi The value of pi</li>
+						<li class="code">e The value of e</li>
+						<li class="code">log(x) The base-10 log of x</li>
+						<li class="code">ln(x) The natural (base-e) log of x</li>
+						<li class="code">sin(x) The sine of x (x is degrees)</li>
+						<li class="code">cos(x) The cosine of x (x is degrees)</li>
+						<li class="code">tan(x) The tangent of x (x is degrees)</li>
+						<li class="code">asin(x) The arcsine of x, in degrees</li>
+						<li class="code">acos(x) The arccosine of x, in degrees.</li>
+						<li class="code">atan(x) The arctangent of x, in degrees</li>
+						<li class="code">atan2(x, y) The arctangent of x,y, in degrees</li>
+						<li class="code">x <> y 1.0 if x is not equal to y, otherwise 0.0</li>
+						<li class="code">abs(x) The absolute (positive) value of x</li>
+						<li class="code">
+							x & y 1.0 if both x and y are not 0.0, otherwise 0.0
+						</li>
+						<li class="code">int(x) The integer (whole) value of x</li>
+						<li class="code">frac(x) The fractional value of x</li>
+						<li class="code">sqrt(x) The Square Root of x</li>
+						<li class="code">and(x, y) A random value between x and y.</li>
+						<li class="code">
+							rands(x, y, s) A random value between x and y, based on seed s
+						</li>
+						<li class="code">min(x, y) The minimum (lowest) of x and y</li>
+						<li class="code">max(x, y) The maximum (highest) of x and y</li>
+						<li class="code">
+							dist(x1, y1, x2, y2) The distance between point x1,y2 and x2,y2
+						</li>
+						<li class="code">
+							dist3d(x1,y1,z1,x2,y2,z2) The distance between 3D points x1,y2,z1 and
+							x2,y2,z2
+						</li>
+						<li class="code">
+							noise(x) A smoothly varying Perlin noise value based on x
+						</li>
+						<li class="code">
+							noise2(x, y) A smoothly varying Perlin noise value based on x and y
+						</li>
+						<li class="code">
+							noise3(x, y, z) A smoothly varying Perlin noise value based on x, y and
+							z
+						</li>
+						<li class="code">if(c, x, y) Returns x if c <> 0, otherwise y</li>
+					</ul>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					operators are used to evaluate statements. They are combined with functions
+					to perform logical and mathematical calculations in the Number Out and
+					Point Out tabs
+				</h3>
+				<div class="bg-code">
+					<ul>
+						<li class="code">x + y x plus y</li>
+						<li class="code">x – y x minus y</li>
+						<li class="code">x < y 1.0 if x is less than y, otherwise 0.0</li>
+						<li class="code">x > y 1.0 if x is greater than y, otherwise 0.0</li>
+						<li class="code">!x 1.0 if x = 0, otherwise 0.0</li>
+						<li class="code">-x (0.0 – x)</li>
+						<li class="code">+x (0.0 + x) (effectively does nothing)</li>
+						<li class="code">x ^ y x raised to the power of y</li>
+						<li class="code">x * y x multiplied by y</li>
+						<li class="code">x / y x divided by y</li>
+						<li class="code">x % y x modulo y, (remainder of (x divided by y))</li>
+						<li class="code">
+							x <= y 1.0 if x is less than or equal to y, otherwise 0.0
+						</li>
+						<li class="code">
+							x >= y 1.0 if x is greater than or equal to y, otherwise 0.0
+						</li>
+						<li class="code">x = y 1.0 if x is exactly equal to y, otherwise 0.0</li>
+						<li class="code">
+							x == y 1.0 if x is exactly equal to y, otherwise 0.0 (identical to
+							above)
+						</li>
+						<li class="code">x <> y 1.0 if x is not equal to y, otherwise 0.0</li>
+						<li class="code">
+							x != y 1.0 if x is not equal to y, otherwise 0.0 (identical to above)
+						</li>
+						<li class="code">
+							x & y 1.0 if both x and y are not 0.0, otherwise 0.0
+						</li>
+						<li class="code">
+							x && y 1.0 if both x and y are not 0.0, otherwise 0.0 (identical to
+							above)
+						</li>
+						<li class="code">
+							x | y 1.0 if either x or y (or both) are not 0.0, otherwise 0.0
+						</li>
+						<li class="code">
+							x || y 1.0 if either x or y (or both) are not 0.0, otherwise 0.0
+							(identical to above)
+						</li>
+					</ul>
+				</div>
+			</article>
+			<!-- time section -->
+			<article class="glossary" id="time">
+				<h3 class="glossary-desc">returns the current frame</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>time | comp.CurrentTime | time*3 (speed up) | time/3 (slow down)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">negative value of the current frame.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">-time</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">value of a previous frame.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">(time-n) | time-1 | time-10 (current frame -10)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					return the number of frames in the current composition.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>comp.RenderEnd | comp.RenderEnd-comp.RenderStart</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					halfway position frame number of the composition.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>comp.RenderEnd/2 | (comp.RenderEnd-comp.RenderStart)/2</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					results in a progression from 0 through to 1 within 50% of the composition
+					length.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">(1-(time/comp.RenderEnd)*2)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					progression from 0 through to 1 over the composition length.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">time/comp.RenderEnd</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					progression from 1 through to 0 over the composition length.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">1-(time/comp.RenderEnd)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					results in counting up in second. (useful when fps is not known).
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>ceil((time)/comp:GetPrefs("Comp.FrameFormat.Rate"))</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					results in counting down in seconds based on the composition length.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>ceil((comp.RenderEnd-time)/comp:GetPrefs("Comp.FrameFormat.Rate"))</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					results in counting down from 30 to 0 in whole numbers.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>max(floor(30-time/comp:GetPrefs("Comp.FrameFormat.Rate")),0)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns percentage of the composition length from 0% - 100%.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>ceil(time/comp.RenderEnd*100) | ceil(time/comp.RenderEnd*100) ..
+							"%"</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns percentage of the composition length from 100% - 0%.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>ceil((1-time/comp.RenderEnd)*100 | ceil((1-time/comp.RenderEnd)*100 ..
+							"%"</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">simple 0.1.0 value changing every 6 frames.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">:randomseed(floor(time/6)) ; return random()</code>
+					</button>
+				</div>
+			</article>
+			<!-- string section -->
+			<article class="glossary" id="string">
+				<h3 class="glossary-desc">
+					“Styled Text” count up based on a ellipse width.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>floor(Ellipse1.Width*100) | math.floor(Ellipse1.Width*100)
+						</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">“Styled Text” percentage of a rectangle mask.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>floor(Rectangle1.Width*50).."%" |
+							math.floor(Rectangle1.Width*50).."%"</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					results in progress percentage up the comp “..” concatenates the % to the
+					end.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>"Progress: " .. ceil(time/comp.RenderEnd*100) .. "%"</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					results in percentage down the comp “..” concatenates the % to the end.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>ceil((1-time/comp.RenderEnd)*100) .. "%" | "Progress: " ..
+							ceil((1-time/comp.RenderEnd)*100) .. "%"
+						</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					results in loading time of the comp as a fraction.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>"Loading " .. ceil(time/comp:GetPrefs("Comp.FrameFormat.Rate")) .. "/"
+							.. ceil(comp.RenderEnd/comp:GetPrefs("Comp.FrameFormat.Rate"))</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">returns the text from a text+ node (Text1).</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">Text1.StyledText.Value | Text1.StyledText[0]</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">concatenates 2 styled text fields.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>Text1.StyledText.Value .. Text2.StyledText.Value</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">returns the length of a string. (Text1)</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">string.len(Text1.StyledText.Value)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					text typed into Text1 in instanceText1 but repeat it 3 times
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">string.rep(Text1.StyledText.Value, 3)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					text typed into Text1 in instanceText1 but reverse it.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">string.reverse(Text1.StyledText.Value)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					text typed into Text1 in instanceText1 but all lower case.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">string.lower(Text1.StyledText.Value)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					text typed into Text1 in instanceText1 but all UPPER case.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">string.upper(Text1.StyledText.Value)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					first 2 letters from the Text typed into Text1.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">string.sub(Text1.StyledText.Value, 1, 2)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">ASCII code for a letter in Text+.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							><button class="insert-btn" id="insert-btn"></button
+							>string.byte(Text1.StyledText.Value, 1)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">text from ASCII code.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							><button class="insert-btn" id="insert-btn"></button
+							>string.char(Text1.StyledText.Value, 1)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					text typed into Text1 and concatenates a space and then the word Eggs.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							><button class="insert-btn" id="insert-btn"></button
+							>Text1.StyledText.Value .. " " .. "Eggs"</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">concatenates 2 StyledText Fields.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							><button class="insert-btn" id="insert-btn"></button
+							>Text1.StyledText.Value .. Text2.StyledText.Value
+						</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					concatenate Text1 StyledText with whatever you put in the comments box.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							><button class="insert-btn" id="insert-btn"></button
+							>Text1.StyledText.Value .. Comments.Value | Text1.StyledText.Value .. "
+							" .. Comments.Value</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">coordinates of the node the expression is in.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">Center.X .. " " ..Center.Y</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the number of lines in a styled text field.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, mylines = string.gsub(Text1.StyledText.Value, "\n", ""); return
+							mylines</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the number of spaces in a styled text field.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, myspaces = string.gsub(Text1.StyledText.Value, "%s", ""); return
+							myspaces</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the number of letters(not including spaces) in a styled text field.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, myletters = string.gsub(Text1.StyledText.Value, "%a", ""); return
+							myletters</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns number of lower case(numbers included) in a styled text field.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, mylower = string.gsub(Text1.StyledText.Value, "%l", ""); return
+							mylower</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the number of UPPER case characters in a styled text field.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, myupper = string.gsub(Text1.StyledText.Value, "%u", ""); return
+							myupper</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the number of alphanumeric characters in a styled text field.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, alphanumeric = string.gsub(Text1.StyledText.Value, "%w", "");
+							return alphanumeric</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the number of vowel characters in a styled text field.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, myvow = string.gsub(Text1.StyledText.Value, "[AEIOUaeiou]", "");
+							return myvow</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns anything except vowels(includes spaces, controls & numbers)
+					characters in a styled text field.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, novow = string.gsub(Text1.StyledText.Value, "[^AEIOUaeiou]", "");
+							return novow</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the number of digits in a styled text field.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, mydigits = string.gsub(Text1.StyledText.Value, "%d", ""); return
+							mydigits</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the number of punctuations in a styled text field.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, punctuation =string.gsub(Text1.StyledText.Value, "%p", ""); return
+							punctuation</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the number of control characters in a styled text field.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, controlchar = string.gsub(Text1.StyledText.Value, "%c", "");
+							return controlchar</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the number of hexdeciaml digits(spaces are invisible hexdeciamlas)
+					characters in a styled text field.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, myhex = string.gsub(Text1.StyledText.Value, "%x", ""); return
+							myhex</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					Changing the lower case letter after the % returns the compliment
+					(opposite).
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, myletters = string.gsub(Text1.StyledText.Value, "%A", ""); return
+							myletters</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					Adding the ^ (caret) before the % will return the number of everything
+					except).
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:_, myletters = string.gsub(Text1.StyledText.Value, ^"%a", ""); return
+							myletters</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">center X position to 4 decimal places.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">string.format("%.4f",Center.X)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">x and y coordinates to 2 decimal places.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>string.format("%.2f",Center.X) .. "x" .. " ".. string.format("%.2f"
+							,Center.Y) .. "y"</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the filename of an mp4 clip. Used in StyledText as an effect.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">string.gsub(MediaIn1.ClipName.Value,".mp4","")</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					reads an external text file called text.txt in the comp folder.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>Text(assert(io.open(comp:MapPath("Comps:/text.txt"),
+							"r")):read("*all"):gsub("\\n", "\n"):gsub("\\t", " "))</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the height of DataWindow of a text node.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>((Text1.Output.DataWindow[4]-Text1.Output.DataWindow[2])/Text1.Output.Height)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the width of DataWindow of a text node.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>((Text1.Output.DataWindow[3]-Text1.Output.DataWindow[1])/Text1.Output.Width)</code
+						>
+					</button>
+				</div>
+			</article>
+			<!-- conditional section -->
+			<article class="glossary" id="conditional">
+				<h3 class="glossary-desc">
+					holds a value until frame 10 then displays a random number and stops on 20.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>iif(time<10, 5, iif(time >= 0 and time <=30, (random(0,20)),
+							20))</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					random number between 0 & 20 until frame 30 then 20 from frame 30.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>iif(time >= 0 and time <=30, (random(0,20)), 20)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">holds the value of 0 until frame 10 then 90.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>:if time < 10 then return 0; else return 90; end |
+							iif(time<10,0,90)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					if X is greater than Y and less than Z then value1 if not value2 .
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">iif(X > Y and X < Z, "Value1", "Value2")</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					In this expression, the "clock starts ticking" at frame 25 and then
+					increases to 100% at frame 200. Before that, it will show 0% and after
+					that, it will stay at 100%. Just replace the 25 and 200 with the values you
+					need. Now, you can also drive the 25 and 200 with variables that you can
+					make sliders for..
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>iif(time>=25 and time<=200, ceil(((time-25)/(200-25)*100))
+							.."%",iif(time<25,"0%","100%"))</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					switches from background to foreground inputs at the halfway point of a
+					comp.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>iif((comp.RenderEnd-time)<(comp.RenderEnd/2),0,1)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					toggle a value based on a condition (e.g. an if-then-else expression), use
+					the iif() function. This will set the input’s value to 1 if Merge1.Blend is
+					greater than 0.5 and to 0 if otherwise.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>iif(Merge1.Blend > 0.5, 1, 0) | (Merge1.Blend > 0.5) and 1 or 0</code
+						>
+					</button>
+				</div>
+			</article>
+			<!-- misc section -->
+			<article class="glossary" id="misc">
+				<h3 class="glossary-desc">result in the width of the composition.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">comp:GetPrefs("Comp.FrameFormat.Width")</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">result in the height of the composition.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">comp:GetPrefs("Comp.FrameFormat.Height")</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">result in the aspect ratio of the composition.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>comp:GetPrefs("Comp.FrameFormat.Width")/comp:GetPrefs("Comp.FrameFormat.Height")</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the width of the input resolution in DaVinci Resolve basically a 4K
+					video on a 1080p HD timeline would return 3840.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">self.Input.OriginalWidth</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the width of the input resolution in DaVinci Resolve basically a 4K
+					video on a 1080p HD timeline would return 2160.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">self.Input.OriginalHeight</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					sends the result of the expression to the console
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">trace() | trace(expression) | trace(Size*2)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					See a list of the the bmd.* functions that are present in Fusion or come
+					from the bmd.scriptlib file by typing ==bmd into the Fusion Console window.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">==bmd</code>
+					</button>
+				</div>
+			</article>
+			<!-- point section -->
+			<article class="glossary" id="point">
+				<h3 class="glossary-desc">
+					returns the Right position of a rectangle mask.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">Point(Rectangle1.Center.X+(Rectangle1.Width/2))</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">returns the left position of a rectangle mask.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">Point(Rectangle1.Center.X-(Rectangle1.Width/2))</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the bottom position of a rectangle mask.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>Point(Rectangle1.Center.X,
+							(Rectangle1.Center.Y-(Rectangle1.Height/2)))</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">returns the top position of a rectangle mask.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>Point(Rectangle1.Center.X,
+							(Rectangle1.Center.Y+(Rectangle1.Height/2)))</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					% reducing as the width of a RectangleMask X Axis gets smaller.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>math.floor(((Transform1.XSize*100)-100)+100).."%"</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					% increasing as the width of a RectangleMask X Axis gets larger.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">math.floor((100-Transform1.XSize*100)).."%"</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the render date. Change the %x from below will give the
+					statedresult..
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">Text1.StyledText =os.date('%x')</code>
+					</button>
+					<ul>
+						<li class="code">%a abbreviated weekday name (e.g., Wed)</li>
+						<li class="code">%A full weekday name (e.g., Wednesday)</li>
+						<li class="code">%b abbreviated month name (e.g., Sep)</li>
+						<li class="code">%B full month name (e.g., September)</li>
+						<li class="code">%c date and time (e.g., 09/16/98 23:48:10)</li>
+						<li class="code">%d day of the month (16) [01-31]</li>
+						<li class="code">%H hour, using a 24-hour clock (23) [00-23]</li>
+						<li class="code">%I hour, using a 12-hour clock (11) [01-12]</li>
+						<li class="code">%M minute (48) [00-59]</li>
+						<li class="code">%m month (09) [01-12]</li>
+						<li class="code">%p either “am” or “pm” (pm)</li>
+						<li class="code">%S second (10) [00-61]</li>
+						<li class="code">%w weekday (3) [0-6 = Sunday-Saturday]</li>
+						<li class="code">%x date (e.g., 09/16/98)</li>
+						<li class="code">%X time (e.g., 23:48:10)</li>
+						<li class="code">%Y full year (1998)</li>
+						<li class="code">%Y full year (1998)</li>
+						<li class="code">%% the character `%´</li>
+					</ul>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the width of the node “Rectangle1” at frame 10
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">Rectangle1:GetValue("Width", 10)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					returns the value of the width from the “Rectangle1” node at every frame
+					throughout the composition
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">Rectangle1.Width</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					get the X-coordinate of a point from the previous frame
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code>Merge1:GetValue("Center", time-1).X</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					get the value of a control on the same tool at a different time, use the
+					self notation:
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">self:GetValue(....)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					input to the node, self:GetSourceTool("[connected input]"): The actual node
+					input for example “EffectMask”.
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>self:GetSourceTool("[connected input]"):GetValue("[source
+							parameter]",[source time] |
+							self:GetSourceTool("EffectMask"):GetValue(("Width*2",time*2))</code
+						>
+					</button>
+				</div>
+			</article>
+			<!-- easing section -->
+			<article class="glossary" id="easing">
+				<h3 class="glossary-desc">easInSine.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">1 - cos((time/comp.RenderEnd * pi) / 2)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeOutSine.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">sin(((time/comp.RenderEnd) * pi) / 2)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInOutSine.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">-(cos(pi * (time/comp.RenderEnd)) - 1) / 2</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInQuad.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">(time/comp.RenderEnd) * (time/comp.RenderEnd)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeOutQuad.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>1 - (1 - (time/comp.RenderEnd)) * (1 - (time/comp.RenderEnd))</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInOutQuad.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>iif((time/comp.RenderEnd) < 0.5, 2 * (time/comp.RenderEnd)
+							*(time/comp.RenderEnd), 1 - pow(-2 * (time/comp.RenderEnd) + 2, 2) /
+							2)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInCubic.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">(time/comp.RenderEnd)^3</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeOutCubic.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">1-(1-time/comp.RenderEnd)^3</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInOutCubic.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>iif((time/comp.RenderEnd < 0.5),
+							(((time/comp.RenderEnd)^3)*4),1-(((1-time/comp.RenderEnd)^3)*4))</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInQuart.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">(time/comp.RenderEnd) ^ 4</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInOutQuart.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">1 - pow(1 - (time/comp.RenderEnd), 4)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInQuint.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">(time/comp.RenderEnd)^5</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeOutQuint.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">1 - pow(1 - (time/comp.RenderEnd), 5)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInOutQuint.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>iif((time/comp.RenderEnd) < 0.5, 16 *
+							(time/comp.RenderEnd)*(time/comp.RenderEnd) * (time/comp.RenderEnd) *
+							(time/comp.RenderEnd) * (time/comp.RenderEnd), 1 - pow(-2 *
+							(time/comp.RenderEnd) + 2, 5) / 2)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInExpo.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">pow(2, 10 * (time/comp.RenderEnd) - 10)</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeOutExpo.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">1 - pow(2, -10 * (time/comp.RenderEnd))</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInOutExpo.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>iif((time/comp.RenderEnd) < 0.5, pow(2, 20 * (time/comp.RenderEnd) -
+							10) / 2, (2 - pow(2, -20 * (time/comp.RenderEnd) + 10)) / 2)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInCirc.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">1 - sqrt((1 - (time/comp.RenderEnd) ^ 2))</code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeOutCirc.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code">sqrt(1 - pow((time/comp.RenderEnd) - 1, 2)) </code>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInOutCirc.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>iif((time/comp.RenderEnd < 0.5), (1 - sqrt((1 - (2 *
+							(time/comp.RenderEnd)) ^ 2))) / 2, (sqrt(1 - (-2 *
+							(time/comp.RenderEnd) + 2) ^ 2) + 1) / 2)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInBack.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>(1.70158 + 1) * (time/comp.RenderEnd) * (time/comp.RenderEnd) *
+							(time/comp.RenderEnd) -1.70158 * (time/comp.RenderEnd) *
+							(time/comp.RenderEnd)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeOutBack.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>1 + (1.70158 + 1) * pow((time/comp.RenderEnd) - 1, 3) + 1.70158 *
+							pow((time/comp.RenderEnd) - 1, 2)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">easeInOutBack.</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>iif((time/comp.RenderEnd) < 0.5, (pow(2 * (time/comp.RenderEnd), 2) *
+							((2.594909 + 1) * 2 * (time/comp.RenderEnd) - 2.594909)) / 2, (pow(2 *
+							(time/comp.RenderEnd) - 2, 2) * ((2.594909 + 1) *
+							((time/comp.RenderEnd)* 2 - 2) + 2.594909) + 2) / 2)</code
+						>
+					</button>
+				</div>
+			</article>
+			<!-- execute in button section -->
+			<article class="glossary" id="execute">
+				<h3 class="glossary-desc">
+					opens the default installed browser with a local .html file.(button)
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>os.execute ("start ../galleries/gallery.html") (Win) | os.execute
+							("open ../galleries/gallery.html") (Mac)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					opens the default installed browser with a web address .html (button)
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>os.execute('open ""
+							"https://another-davinci-resolve-blog.blogspot.com/"') (Win) |
+							os.execute('start ""
+							"https://another-davinci-resolve-blog.blogspot.com/"') (Mac)</code
+						>
+					</button>
+				</div>
+			</article>
+			<article class="glossary">
+				<h3 class="glossary-desc">
+					Placing this code into the Execute of a button pastes the node tree to the
+					console
+				</h3>
+				<div class="bg-code">
+					<button class="insert-btn" id="insert-btn">
+						<code class="code"
+							>cmp = fusion.CurrentComp local nodes =
+							bmd.writestring(cmp:CopySettings())dump(nodes)</code
+						>
+					</button>
+				</div>
+			</article>
+		</div>
+	</body>
+</html>

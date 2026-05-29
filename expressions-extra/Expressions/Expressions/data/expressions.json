@@ -1,0 +1,825 @@
+[
+   
+   {
+      "description":"Holds the value of 0 until frame 30 then counts up in seconds stopping at 30",
+      "example":"iif(time<30,0,min(floor(time/comp:GetPrefs(\"Comp.FrameFormat.Rate\")),30))",
+      "keyword":"time",
+      "tip": "Can be concatinated for multiple values"
+   },
+   {
+      "description":"See a list of the the bmd.* functions.",
+      "example":"==bmd \"into the Fusion Console window\"",
+      "keyword":"console",
+      "tip": "Fusion or come from the bmd.scriptlib file | Shift+0 to access the console"
+   },
+   {
+      "description":"sends the result of the expression to the console",
+      "example":"trace() | trace(expression) | trace(Size*2)*",
+      "keyword":"console",
+      "tip": "The expression inside the () is sent"
+   },
+   {
+      "description":"Random Value between 2 numbers",
+      "example":"random(min, max) | random(20, 50)*",
+      "keyword":"self",
+      "tip": "Random number between 20 and 50"
+   },
+   {
+      "description":"Width is half Height",
+      "example":"[heightControl] Width\\2",
+      "keyword":"self",
+      "tip": "maths functions work with expressions."
+   },
+   {
+      "description":"Connect Width and Height in same node.",
+      "example":"[heightControl] Width or [widthControl] Height",
+      "keyword":"self",
+      "tip": "It is also possible to \"pickWhip\" controls together."
+   },
+   {
+      "description":"read the value at every frame",
+      "example":"controlName.Value | Text1.Value ",
+      "keyword":"value",
+      "tip": "most control expressions require \".Value\" to give the correct output."
+   },
+   {
+      "description":"displays the control value",
+      "example":"font | style | size | angle | Text(Font.Value) ",
+      "keyword":"text",
+      "tip": "adding font to a text node will display the font name"
+   },
+   {
+      "description":"high quality mode is off set to 0",
+      "example":"iif(comp.HiQ, 1, 0)",
+      "keyword":"optimize",
+      "tip": "setting a blend to 0 will not calculate the node."
+   },
+   {
+      "description":"space duplicate copies evenly around a circle, half circle etc",
+      "example":"360/copies | 180/copies",
+      "keyword":"duplicate",
+      "tip": "use in the angle control of a duplicate node"
+   },
+   {
+      "description":"control to read only the fractional part of Number In 2's value. ",
+      "example":":int, frac = math.modf(NumberIn2); return frac",
+      "keyword":"fraction",
+      "tip": "This works for both positive and negative numbers without requiring a complex (and costly) if statement."
+   },
+   {
+      "description":"connect transform1 center control to another control. ",
+      "example":"Transform1.Center",
+      "keyword":"transform",
+      "tip": "tip! if connecting 2 or more identical nodes use a node instance."
+   },
+   {
+      "description":"rounds up to the next whole number, including negative numbers",
+      "example":"ceil() | math.ceil()",
+      "keyword":"math",
+      "tip": "Example: ceil(0.8) = 1 | ceil(-0.5) = -0 | abs(ceil(-0.5)) = 0"
+   },
+   {
+      "description":"rounds down to the next whole number",
+      "example":"floor() | math.floor()",
+      "keyword":"math",
+      "tip": "Example: floor(0.8) = 0 | floor(-0.5) = -1 | abs(floor(-0.5)) = 1"
+   },
+   {
+      "description":"converts a negative number to a positive number",
+      "example":"abs()",
+      "keyword":"math",
+      "tip": "Example: abs(-19) = 19"
+   },
+   {
+      "description":"math function that returns -1 to 1 over time",
+      "example":"sin() | sin(time) = -1 to 1 | sin(time*0.1) slower | Point(sin(time*.01)+0.5, 0.5) ",
+      "keyword":"math",
+      "tip": "+0.5 used to fix the screen coordinates."
+   },
+   {
+      "description":"returns the current frame",
+      "example":"time | comp.CurrentTime | time*3 (speed up) | time/3 (slow down)",
+      "keyword":"math",
+      "tip":"probable the most widely used expression."
+   },
+   {
+      "description":"negative value of the current frame.",
+      "example":"-time",
+      "keyword":"frames",
+      "tip":"placing a \"-\" gives a negative number."
+   },
+   {
+      "description":"value of a previous frame.",
+      "example":"(time-n) | time-1 | time-10 (current frame -10)",
+      "keyword":"frames",
+      "tip": "Value from specific frame, control[]."
+   },
+   {
+      "description":"returns the number of frames in the current composition.",
+      "example":"comp.RenderEnd | comp.RenderEnd-comp.RenderStart*",
+      "keyword":"comp",
+      "tip":"*Comp does not start at 0."
+   },
+   {
+      "description":"halfway position frame number of the composition.",
+      "example":"comp.RenderEnd/2 | (comp.RenderEnd-comp.RenderStart)/2",
+      "keyword":"comp",
+      "tip":"useful to reverse an animation"
+   },
+   {
+      "description":"results in a progression from 0 through to 1 within 50% of the composition length.",
+      "example":"(1-(time/comp.RenderEnd)*2)",
+      "keyword":"comp",
+      "tip":""
+   },
+   {
+      "description":"progression from 0 through to 1 over the composition length.",
+      "example":"time/comp.RenderEnd",
+      "keyword":"time",
+      "tip":""
+   },
+   {
+      "description":"progression from 1 through to 0 over the composition length.",
+      "example":"1-(time/comp.RenderEnd)",
+      "keyword":"time",
+      "tip":""
+   },
+   {
+      "description":"results in counting up in second. (useful when fps is not known).",
+      "example":"ceil((time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\"))",
+      "keyword":"counter",
+      "tip":""
+   },
+   {
+      "description":"results in counting down in seconds based on the composition length.",
+      "example":"ceil((comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\"))",
+      "keyword":"counter",
+      "tip":""
+   },
+   {
+      "description":"results in counting down from 30 to 0 in whole numbers.",
+      "example":"max(floor(30-time/comp:GetPrefs(\"Comp.FrameFormat.Rate\")),0)",
+      "keyword":"counter",
+      "tip":""
+   },
+   {
+      "description":"returns percentage of the composition length from 0% - 100%.",
+      "example":"ceil(time/comp.RenderEnd*100) | ceil(time/comp.RenderEnd*100) .. \"%\"",
+      "keyword":"counter",
+      "tip":"Progress Bar |loader | energy | power meter"
+   },
+   {
+      "description":"returns percentage of the composition length from 100% - 0%.",
+      "example":"ceil((1-time/comp.RenderEnd)*100 | ceil((1-time/comp.RenderEnd)*100 ..\"%\"",
+      "keyword":"percentage",
+      "tip":"Download | Energy | Power Meter"
+   },
+   {
+      "description":"Styled Text count up based on a ellipse width.",
+      "example":"floor(Ellipse1.Width*100) | math.floor(Ellipse1.Width*100)",
+      "keyword":"mask",
+      "tip":""
+   },
+   {
+      "description":"“Styled Text” percentage of a rectangle mask.",
+      "example":"floor(Rectangle1.Width*50)..\"%\" | math.floor(Rectangle1.Width*50)..\"%\"",
+      "keyword":"mask",
+      "tip":"Power Meters | Lives"
+   },
+   {
+      "description":"simple 0.1.0 value changing every 6 frames.",
+      "example":":randomseed(floor(time/6)) ; return random()",
+      "keyword":"randomseed",
+      "tip": "The math.randomseed() function sets a seed for the pseudo-random generator: Equal seeds produce equal sequences of numbers."
+   },
+   {
+      "description":"random number between 0 & 20 until frame 30 then 20 from frame 30.",
+      "example":"iif(time >= 0 and time <=30, (random(0,20)), 20)",
+      "keyword":"random",
+      "tip": "math.random() generates pseudo-random numbers uniformly distributed. Supplying argument alters its behavior:"
+   },
+   {
+      "description":"holds a value until frame 10 then displays a random number and stops on 20.",
+      "example":"iif(time<10, 5, iif(time >= 0 and time <=30, (random(0,20)), 20)",
+      "keyword":"hold",
+      "tip": "math.random() generates pseudo-random numbers uniformly distributed. Supplying argument alters its behavior:"
+   },
+   {
+      "description":"holds the value of 0 until frame 10 then 90.",
+      "example":":if time < 10 then return 0; else return 90; end | iif(time<10,0,90)",
+      "keyword":"hold",
+      "tip":"starts with \":\" to determine LUA Expression."
+   },
+   {
+      "description":"if X is greater than Y and less than Z then value1 if not value2 .",
+      "example":"iif(X > Y and X < Z, \"Value1\", \"Value2\")",
+      "keyword":"if",
+      "tip":"starts with \":\" to determine LUA Expression."
+   },
+   {
+      "description":"results in progress percentage up the comp “..” concatenates the % to theend.",
+      "example":"\"Progress:\" .. ceil(time/comp.RenderEnd*100) .. \"%\"",
+      "keyword":"percentage",
+      "tip":"power meter | Loader"
+   },
+   {
+      "description":"results in percentage down the comp “..” concatenates the % to the end.",
+      "example":"ceil((1-time/comp.RenderEnd)*100) .. \"%\" | \"Progress:\" ..ceil((1-time/compRenderEnd*100) .\"%\"",
+      "keyword":"percentage",
+      "tip":"download | power meter"
+   },
+   {
+      "description":"results in loading time of the comp as a fraction.",
+      "example":"\"Loading\" .. ceil(time/comp:GetPrefs(\"Comp.FrameFormat.Rate\")) .. \"/\".. ceil(compRenderEnd/comp:GetPrefs(\"Comp.FrameFormat.Rate\"))",
+      "keyword":"loading",
+      "tip":""
+   },
+   {
+      "description":"result in the width of the composition.",
+      "example":"comp:GetPrefs(\"Comp.FrameFormat.Width\")",
+      "keyword":"width",
+      "tip":""
+   },
+   {
+      "description":"result in the height of the composition.",
+      "example":"comp:GetPrefs(\"Comp.FrameFormat.Height\")",
+      "keyword":"height",
+      "tip":""
+   },
+   {
+      "description":"result in the aspect ratio of the composition.",
+      "example":"comp:GetPrefs(\"Comp.FrameFormat.Width\")/comp:GetPrefs(\"Comp.FrameFormat.Height\")",
+      "keyword":"aspect",
+      "tip":""
+   },
+   {
+      "description":"returns the height of DataWindow of a text node.",
+      "example":"(Text1.Output.DataWindow[4]-Text1.Output.DataWindow[2])/Text1.Output.Height)",
+      "keyword":"height",
+      "tip":"maintain text background element size with text size."
+   },
+   {
+      "description":"returns the width of DataWindow of a text node.",
+      "example":"((Text1.Output.DataWindow[3]-Text1.Output.DataWindow[1])/Text1.Output.Width)",
+      "keyword":"width",
+      "tip":"maintain text background element size with text size."
+   },
+   {
+      "description":"returns the width of the input resolution in DaVinci Resolve basically a 4K video on a 1080p HD timeline would return 3840.",
+      "example":"self.Input.OriginalWidth",
+      "keyword":"width",
+      "tip":"also useful for ensuring masks remain constant on different resolutions."
+   },
+   {
+      "description":"returns the height of the input resolution in DaVinci Resolve basically a 4K video on a 1080p HD timeline would return 2160.",
+      "example":"self.Input.OriginalHeight",
+      "keyword":"height",
+      "tip":"also useful for ensuring masks remain constant on different resolutions."
+   },
+   {
+      "description":"returns the text from a text+ node (Text1).",
+      "example":"Text1.StyledText.Value | Text1.StyledText[0]*",
+      "keyword":"text",
+      "tip":"StyledText[0] looks at frame 0."
+   },
+   {
+      "description":"concatenates 2 styled text fields.",
+      "example":"Text1.StyledText.Value .. Text2.StyledText.Value",
+      "keyword":"concatenate",
+      "tip":""
+   },
+   {
+      "description":"returns the length of a string. (Text1)",
+      "example":"string.len(Text1.StyledText.Value)",
+      "keyword":"length",
+      "tip":""
+   },
+   {
+      "description":"text typed into Text1 in instanceText1 but repeat it 3 times",
+      "example":"string.rep(Text1.StyledText.Value, 3)",
+      "keyword":"repeat",
+      "tip":"deinstance StyledText in the text instance."
+   },
+   {
+      "description":"text typed into Text1 in instanceText1 but reverse it",
+      "example":"string.reverse(Text1.StyledText.Value)",
+      "keyword":"reverse",
+      "tip":"deinstance StyledText in the text instance."
+   },
+   {
+      "description":"text typed into Text1 in instanceText1 but all lower case.",
+      "example":"string.lower(Text1.StyledText.Value)",
+      "keyword":"lower",
+      "tip":"not valid on all unicode only UTF-8."
+   },
+   {
+      "description":"text typed into Text1 in instanceText1 but all UPPER case.",
+      "example":"string.upper(Text1.StyledText.Value)",
+      "keyword":"upper",
+      "tip":"UTF-8"
+   },
+   {
+      "description":"first 2 letters from the Text typed into Text1.",
+      "example":"string.sub(Text1.StyledText.Value, 1, 2)",
+      "keyword":"subString",
+      "tip":"add slider controls to values will create a write on tool."
+   },
+   {
+      "description":"ASCII code for a letter in Text+.",
+      "example":"string.byte(Text1.StyledText.Value, 1)",
+      "keyword":"ASCII",
+      "tip":""
+   },
+   {
+      "description":"text from ASCII code.",
+      "example":"string.char(Text1.StyledText.Value, 1)",
+      "keyword":"textASCII",
+      "tip":""
+   },
+   {
+      "description":"text typed into Text1 and concatenates a space and then the word Eggs.",
+      "example":"Text1.StyledText.Value .. \" \" .. \"Eggs\"",
+      "keyword":"concatenate",
+      "tip":""
+   },
+   {
+      "description":"concatenates 2 StyledText Fields.",
+      "example":"Text1.StyledText.Value .. Text2.StyledText.Value",
+      "keyword":"concatenate",
+      "tip":""
+   },
+   {
+      "description":"concatenate Text1 StyledText with whatever you put in the comments box.",
+      "example":"Text1.StyledText.Value .. Comments.Value | Text1.StyledText.Value .. \" \".. Comments.Value",
+      "keyword":"concatenate",
+      "tip":"Comments box can be used as an input"
+   },
+   {
+      "description":"coordinates of the node the expression is in.",
+      "example":"Center.X .. \" \" ..Center.Y",
+      "keyword":"coordinates",
+      "tip":""
+   },
+   {
+      "description":"returns the number of lines in a styled text field.",
+      "example":":_, mylines = string.gsub(Text1.StyledText.Value, \"\n\", \"\"); return mylines",
+      "keyword":"lines",
+      "tip":""
+   },
+   {
+      "description":"returns the number of spaces in a styled text field.",
+      "example":":_, myspaces = string.gsub(Text1.StyledText.Value, \"%s\", \"\"); return myspaces",
+      "keyword":"spaces",
+      "tip":""
+   },
+   {
+      "description":"returns the number of letters(not including spaces) in a styled text field.",
+      "example":":_, myletters = string.gsub(Text1.StyledText.Value, \"%a\", \"\"); return myletters",
+      "keyword":"letters",
+      "tip":""
+   },
+   {
+      "description":"returns number of lower case(numbers included) in a styled text field.",
+      "example":":_, mylower = string.gsub(Text1.StyledText.Value, \"%l\", \"\"); return mylower",
+      "keyword":"lower",
+      "tip":""
+   },
+   {
+      "description":"returns the number of UPPER case characters in a styled text field.",
+      "example":":_, myupper = string.gsub(Text1.StyledText.Value, \"%u\", \"\"); return myupper",
+      "keyword":"upper",
+      "tip":""
+   },
+   {
+      "description":"returns the number of alphanumeric characters in a styled text field.",
+      "example":":_, alphanumeric = string.gsub(Text1.StyledText.Value, \"%w\", \"\"); return alphanumeric",
+      "keyword":"characters",
+      "tip":""
+   },
+   {
+      "description":"returns the number of vowel characters in a styled text field.",
+      "example":":_, myvow = string.gsub(Text1.StyledText.Value, \"[AEIOUaeiou]\", \"); return myvow",
+      "keyword":"vowels",
+      "tip":""
+   },
+   {
+      "description":"returns anything except vowels(includes spaces, controls & numbers)characters in a styled text field.",
+      "example":":_, novow = string.gsub(Text1.StyledText.Value, \"[^AEIOUaeiou]\", \"\"); return novow",
+      "keyword":"noVowels",
+      "tip":""
+   },
+   {
+      "description":"returns the number of digits in a styled text field.",
+      "example":":_, mydigits = string.gsub(Text1.StyledText.Value, \"%d\", \"\"); return mydigits",
+      "keyword":"digits",
+      "tip":""
+   },
+   {
+      "description":"returns the number of punctuations in a styled text field.",
+      "example":":_, punctuation = string.gsub(Text1.StyledText.Value, \"%p\", \"\"); return punctuation",
+      "keyword":"punctuation",
+      "tip":""
+   },
+   {
+      "description":"returns the number of control characters in a styled text field.",
+      "example":":_, controlchar = string.gsub(Text1.StyledText.Value, \"%c\", \"\"); return controlchar",
+      "keyword":"controlChar",
+      "tip":""
+   },
+   {
+      "description":"returns the number of hexdeciaml digits(spaces are invisible hexdeciamlas)characters in a styled text field.",
+      "example":":_, myhex = string.gsub(Text1.StyledText.Value, \"%x\", \"\"); return myhex",
+      "keyword":"hex",
+      "tip":""
+   },
+   {
+      "description":"Changing the lower case letter after the % returns the compliment(opposite).",
+      "example":":_, myletters = string.gsub(Text1.StyledText.Value, \"%A\", \"\"); return myletters",
+      "keyword":"opposite",
+      "tip":""
+   },
+   {
+      "description":"Adding the ^ (caret) before the % will return the number of everything except).",
+      "example":":_, myletters = string.gsub(Text1.StyledText.Value, ^\"%a\", \"\"); return myletters",
+      "keyword":"except",
+      "tip":""
+   },
+   {
+      "description":"center X position to 4 decimal places.",
+      "example":"string.format(\"%.4f\" ,Center.X)",
+      "keyword":"format",
+      "tip":"f = floating point | d = digits | x = hexdecimal | o = octal | s = string"
+   },
+   {
+      "description":"x and y coordinates to 2 decimal places.",
+      "example":"string.format(\"%.2f\" ,Center.X) .. \"x\" .. \" \".. string.format(\"%.2f\",Center.Y) ..\"y\"",
+      "keyword":"format",
+      "tip":"f = floating point | d = digits | x = hexdecimal | o = octal | s = string"
+   },
+   {
+      "description":"returns the filename of an mp4 clip. Used in StyledText as an effect.",
+      "example":"string.gsub(MediaIn1.ClipName.Value,\".mp4\",\"\")",
+      "keyword":"media",
+      "tip":"change mp4 to required extension."
+   },
+   {
+      "description":"returns the filename of a clip without the extension. -4 = 4 characters from the right Used in StyledText as an effect.",
+      "example":"string.sub(MediaIn1.ClipName.Value, 1, -4))",
+      "keyword":"media",
+      "tip":"when extension not known or more than one type."
+   },
+   {
+      "description":"returns the filename of a clip without the extension. ",
+      "example":"string.gsub(MediaIn1.ClipName.Value, \"%.%w+\", \"\")",
+      "keyword":"media",
+      "tip":"regex removes everything after a \".\""
+   },
+   {
+      "description":"reads an external text file called text.txt in the comp folder.",
+      "example":"Text(assert(io.open(comp:MapPath(\"Comps:/text.txt\"),\"r\")):read(\"*all\"):gsub(\"\\n\",\"\n\"):gsub(\"\\t\", \" \"))",
+      "keyword":"file"
+   },
+   {
+      "description":"returns the Right position of a rectangle mask.",
+      "example":"Point(Rectangle1.Center.X+(Rectangle1.Width/2))",
+      "keyword":"mask",
+      "tip":""
+   },
+   {
+      "description":"returns the left position of a rectangle mask.",
+      "example":"Point(Rectangle1.Center.X-(Rectangle1.Width/2))",
+      "keyword":"mask",
+      "tip":""
+   },
+   {
+      "description":"returns the bottom position of a rectangle mask.",
+      "example":"Point(Rectangle1.Center.X,(Rectangle1.Center.Y-(Rectangle1.Height/2))",
+      "keyword":"mask",
+      "tip":""
+   },
+   {
+      "description":"returns the top position of a rectangle mask.",
+      "example":"Point(Rectangle1.Center.X, (Rectangle1.Center.Y+(Rectangle1.Height/2)))",
+      "keyword":"mask",
+      "tip":""
+   },
+   {
+      "description":"% reducing as the width of a RectangleMask X Axis gets smaller.",
+      "example":"math.floor(((Transform1.XSize*100)-100)+100)..\"%\"",
+      "keyword":"mask",
+      "tip":""
+   },
+   {
+      "description":"% increasing as the width of a RectangleMask X Axis gets larger.",
+      "example":"math.floor((100-Transform1.XSize*100))..\"%\"",
+      "keyword":"mask",
+      "tip":""
+   },
+   {
+      "description":"returns the render date. abbreviated weekday name (e.g., Wed)",
+      "example":"Text1.StyledText = os.date('%a')",
+      "keyword":"weekday",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %A full weekday name (e.g., Wednesday)",
+      "example":"Text1.StyledText = os.date('%A')",
+      "keyword":"weekday",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %b abbreviated month name (e.g., Sep)",
+      "example":"Text1.StyledText = os.date('%b')",
+      "keyword":"month",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %B full month name (e.g., September)",
+      "example":"Text1.StyledText = os.date('%B')",
+      "keyword":"month",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %c date and time (e.g.,09/16/98 23:48:10)",
+      "example":"Text1.StyledText = os.date('%c')",
+      "keyword":"dateTime",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %d day of the month (16) [01-31]",
+      "example":"Text1.StyledText = os.date('%d')",
+      "keyword":"day",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %H hour, using a 24-hour clock (23) [00-23]",
+      "example":"Text1.StyledText = os.date('%H')",
+      "keyword":"hour",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %I hour, using a 12-hour clock (11) [01-12]",
+      "example":"Text1.StyledText = os.date('%I')",
+      "keyword":"hour",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %M minute (48) [00-59]",
+      "example":"Text1.StyledText = os.date('%M')",
+      "keyword":"minute",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %m month (09) [01-12]",
+      "example":"Text1.StyledText = os.date('%m')",
+      "keyword":"month",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %p either “am” or “pm” (pm)",
+      "example":"Text1.StyledText = os.date('%p')",
+      "keyword":"ampm",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %S second (10) [00-61]",
+      "example":"Text1.StyledText = os.date('%S')",
+      "keyword":"seconds",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %w weekday (3) [0-6 = Sunday-Saturday]",
+      "example":"Text1.StyledText = os.date('%w')",
+      "keyword":"weekday",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %x date (e.g., 09/16/98)",
+      "example":"Text1.StyledText = os.date('%x')",
+      "keyword":"date",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %X time (e.g., 23:48:10)",
+      "example":"Text1.StyledText = os.date('%X')",
+      "keyword":"time",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %Y full year (1998)",
+      "example":"Text1.StyledText = os.date('%Y')",
+      "keyword":"year",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"returns the render date. %% the character %",
+      "example":"Text1.StyledText = os.date('%Y%')",
+      "keyword":"%",
+      "tip":"these functions are affected by the cache but will render."
+   },
+   {
+      "description":"opens the default installed browser with a local .html file.(button)",
+      "example":"os.execute (\"start ../galleries/gallery.html\") (Win) | os.execute (\"open../galleries/gallery.html\") (Mac)",
+      "keyword":"file",
+      "tip":""
+   },
+   {
+      "description":"opens the default installed browser with a web address .html (button)",
+      "example":"os.execute('open \"\"\"https://another-davinci-resolve-blog.blogspot.com/\"') (Win) | os execute('start \"\"\"https://another-davinci-resolve-blog.blogspot.com/\"') (Mac)",
+      "keyword":"url",
+      "tip":""
+   },
+   {
+      "description":"Placing this code into the Execute of a button pastes the node tree to the console",
+      "example":"cmp = fusion.CurrentComp local nodes = bmd.writestring(cmp:CopySettings()) dump(nodes)",
+      "keyword":"nodeDump",
+      "tip":""
+   },
+   {
+      "description":"returns the width of the node “Rectangle1” at frame 10",
+      "example":"Rectangle1:GetValue(\"Width\", 10)",
+      "keyword":"frames",
+      "tip":""
+   },
+   {
+      "description":"returns the value of the width from the “Rectangle1” node at every frame throughout the composition",
+      "example":"Rectangle1.Width",
+      "keyword":"frames",
+      "tip":""
+   },
+   {
+      "description":"get the X-coordinate of a point from the previous frame",
+      "example":"Merge1:GetValue(\"Center\", time-1).X",
+      "keyword":"coordinates",
+      "tip":""
+   },
+   {
+      "description":"get the value of a control on the same tool at a different time, use the self notation:",
+      "example":"self:GetValue(\"controlName\" , time) | self:GetValue(\"Style\", 1).Value",
+      "keyword":"self",
+      "tip":"Style will return the font style at fame 1."
+   },
+   {
+      "description":"input to the node, self:GetSourceTool(\"[connected input]\"): The actual nodeinput for example “EffectMask”.",
+      "example":"self:GetSourceTool(\"[connected input]\"):GetValue(\"[source parameter]\",[source time] |self:GetSourceTool(\"EffectMask\"):GetValue((\"Width*2\",time*2))",
+      "keyword":"input",
+      "tip":""
+   },
+   {
+      "description":"this expression, the \"clock starts ticking\" at frame 25 and then increases to 100% at frame 200. Before that, it will show 0% and after that, it will stay at 100%. Just replace the 25 and 200 with the values you need. Now, you can also drive the 25 and 200 with variables that you can make sliders for..",
+      "example":"iif(time>=25 and time<=200, ceil(((time-25)/(200-25)*100)) ..\"%\",iif(time<25,\"0%\",\"100%\"))",
+      "keyword":"hold",
+      "tip":""
+   },
+   {
+      "description":"switches from background to foreground inputs at the halfway point of a comp.",
+      "example":"iif((comp.RenderEnd-time)<(comp.RenderEnd/2),0,1)",
+      "keyword":"switch",
+      "tip":"Alternativley change the FG/BG slider into a checkbox."
+   },
+   {
+      "description":"toggle a value based on a condition (e.g. an if-then-else expression), use the iif() function.",
+      "example":"iif(Merge1.Blend > 0.5, 1, 0) | (Merge1.Blend > 0.5) and 1 or 0",
+      "keyword":"toggle",
+      "tip":"This will set the inputs value to 1 if Merge1.Blend is greater than 0.5 and to 0 if otherwise."
+   },
+   
+   {
+      "description":"easInSine.",
+      "example":"1 - cos((time/comp.RenderEnd * pi) / 2)",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeOutSine.",
+      "example":"sin(((time/comp.RenderEnd) * pi) / 2)",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInOutSine.",
+      "example":"-(cos(pi * (time/comp.RenderEnd)) - 1) / 2",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInQuad.",
+      "example":"(time/comp.RenderEnd) * (time/comp.RenderEnd)",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeOutQuad.",
+      "example":"1 - (1 - (time/comp.RenderEnd)) * (1 - (time/comp.RenderEnd))",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInOutQuad.",
+      "example":"iif((time/comp.RenderEnd) < 0.5, 2 * (time/comp.RenderEnd) *(time/comp.RenderEnd), 1 - pow(-2 * (time/comp.RenderEnd) + 2, 2) / 2)",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInCubic.",
+      "example":"(time/comp.RenderEnd)^3",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeOutCubic.",
+      "example":"1-(1-time/comp.RenderEnd)^3",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInOutCubic.",
+      "example":"iif((time/comp.RenderEnd < 0.5), (((time/comp.RenderEnd)^3)*4),1-(((1-time/comp.RenderEnd)^3*4))",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInQuart.",
+      "example":"(time/comp.RenderEnd) ^ 4",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInOutQuart.",
+      "example":"1 - pow(1 - (time/comp.RenderEnd), 4)",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInQuint.",
+      "example":"(time/comp.RenderEnd)^5",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeOutQuint.",
+      "example":"1 - pow(1 - (time/comp.RenderEnd), 5)",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInOutQuint.",
+      "example":"iif((time/comp.RenderEnd) < 0.5, 16 * (time/comp.RenderEnd)*(time/comp.RenderEnd) * (timecomp.RenderEnd) * (time/comp.RenderEnd) *(time/comp.RenderEnd), 1 - pow(-2 * (time/comp.RenderEnd)+ 2, 5) /2)",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInExpo.",
+      "example":"pow(2, 10 * (time/comp.RenderEnd) - 10)",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeOutExpo.",
+      "example":"1 - pow(2, -10 * (time/comp.RenderEnd))",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInOutExpo.",
+      "example":"iif((time/comp.RenderEnd) < 0.5, pow(2, 20 * (time/comp.RenderEnd) - 10)/ 2, (2 - pow(2, -20 * (time/comp.RenderEnd) + 10)) / 2)",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInCirc.",
+      "example":"1 - sqrt((1 - (time/comp.RenderEnd) ^ 2))",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeOutCirc.",
+      "example":"sqrt(1 - pow((time/comp.RenderEnd) - 1, 2))",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInOutCirc.",
+      "example":"iif((time/comp.RenderEnd < 0.5), (1 - sqrt((1 - (2 *(time/comp.RenderEnd)) ^ 2))) / 2, (sqr(1 - (-2 * (time/comp.RenderEnd)+ 2) ^ 2) + 1) / 2)",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInBack.",
+      "example":"(1.70158 + 1) * (time/comp.RenderEnd) * (time/comp.RenderEnd) * (time/comp.RenderEnd) - 170158 * (time/comp.RenderEnd) * (time/comp.RenderEnd)",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeOutBack.",
+      "example":"1 + (1.70158 + 1) * pow((time/comp.RenderEnd) - 1, 3) + 1.70158 * pow((time/comp.RenderEnd)- 1, 2)",
+      "keyword":"curve",
+      "tip":""
+   },
+   {
+      "description":"easeInOutBack.",
+      "example":"iif((time/comp.RenderEnd)< 0.5, (pow(2 * (time/comp.RenderEnd), 2) *((2.594909 + 1) * 2 *(time/comp.RenderEnd) - 2.594909)) / 2, (pow(2 *(time/comp.RenderEnd) - 2, 2) * ((2.594909 + 1) *((time/comp.RenderEnd)* 2 - 2) + 2.594909) + 2) / 2)",
+      "keyword":"curve",
+      "tip":""
+   }
+]
