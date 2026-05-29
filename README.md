@@ -1,37 +1,95 @@
-# DaVinci Resolve & Fusion Expressions
+# DaVinci Resolve & Fusion — Lua Graphics Library
 
-A community reference library of Lua expressions for DaVinci Resolve Fusion — covering time, text, masks, easing, inspector customisation, and more.
+A consolidated library of Lua macros, expressions, and scripts for DaVinci Resolve Fusion.
 
 Originally documented on [Another DaVinci Resolve Blog](https://another-davinci-resolve-blog.blogspot.com/2021/03/davinci-resolve-expressions.html) by [@mrJohnHolt](https://github.com/mrJohnHolt).
 
-> **Tip:** Place a Text node in your comp and paste any expression into the Styled Text expression input to see the output in a readable format. Tweak from there.
+> **Tip:** Place a Text node in your comp and paste any expression into the Styled Text expression input to see the output in a readable format.
 >
-> **Tip:** Use `--` to add inline comments: `GetPrefs("Comp.FrameFormat.Rate") -- Returns TL FPS`
+> **Tip:** Use `--` for inline comments: `GetPrefs("Comp.FrameFormat.Rate") -- Returns TL FPS`
 >
 > **Tip:** Name nodes *after* wiring expressions — renaming a node updates the expression reference.
 
 ---
 
-## Contents
+## Expression Reference
 
-| Folder | What's inside |
+| Folder | Contents |
 |---|---|
-| [`time/`](time/) | Frame, time, speed, rotation expressions |
+| [`time/`](time/) | Frame, time, speed, rotation |
 | [`comp/`](comp/) | Comp length, resolution, FPS via `GetPrefs` |
 | [`text/`](text/) | String ops, write-on, DataWindow, StyledText |
 | [`masks/`](masks/) | Rectangle & mask position expressions |
-| [`easing/`](easing/) | Full easing curve library (Sine → Back) |
-| [`switches/`](switches/) | Dissolve switch, `iif`, `TimeStretcher` |
-| [`random/`](random/) | Random values, seeded random, conditional random |
-| [`inspector/`](inspector/) | `UserControls` — adding buttons, sliders to nodes |
+| [`easing/`](easing/) | Full easing curve library — Sine through Back |
+| [`switches/`](switches/) | `iif`, dissolve switch, TimeStretcher, node cross-reference |
+| [`random/`](random/) | Random values, seeded random, decay oscillation |
+| [`inspector/`](inspector/) | `UserControls` — buttons and sliders in node inspector |
 | [`os-date/`](os-date/) | Date & time display via `os.date()` |
-| [`examples/`](examples/) | Full working `.setting` node examples |
+| [`examples/`](examples/) | Full working expression examples |
+| [`expressions-extra/`](expressions-extra/) | Additional expression workflows |
+
+---
+
+## Macros & Templates
+
+### Counters & Timers
+| Repo | Description |
+|---|---|
+| [`macros/counters/Counters_Pro`](macros/counters/Counters_Pro) | Counter templates collection |
+| [`macros/counters/CounterPro01`–`09`](macros/counters/) | CounterPro series |
+| [`macros/timers/sTimer01`](macros/timers/sTimer01) | Simple timer v1 |
+| [`macros/timers/sTimer04`](macros/timers/sTimer04) | Simple timer v4 |
+| [`macros/timers/sTimer05`](macros/timers/sTimer05) | Simple timer v5 |
+
+### Multi-screens & Layouts
+| Repo | Description |
+|---|---|
+| [`macros/layouts/MultiScreens`](macros/layouts/MultiScreens) | DaVinci Resolve multi-screen layouts |
+| [`macros/layouts/MultiScreen16`](macros/layouts/MultiScreen16) | 16-screen macro |
+| [`macros/layouts/MultiScreen11Basic`](macros/layouts/MultiScreen11Basic) | 11-screen basic layout |
+| [`macros/layouts/SplitScreen01`](macros/layouts/SplitScreen01) | Split screen v1 |
+| [`macros/layouts/SplitScreen02`](macros/layouts/SplitScreen02) | Split screen v2 |
+| [`macros/layouts/SplitScreen03`](macros/layouts/SplitScreen03) | Split screen v3 |
+| [`macros/layouts/Vertical_Pip_Pro`](macros/layouts/Vertical_Pip_Pro) | Vertical picture-in-picture |
+| [`macros/layouts/Picture-in-Picture_pro`](macros/layouts/Picture-in-Picture_pro) | Custom PIP |
+
+### Text & Typography
+| Repo | Description |
+|---|---|
+| [`macros/text/AdvancedTextMacroNode`](macros/text/AdvancedTextMacroNode) | Text++ advanced macro node |
+| [`macros/text/TextControls`](macros/text/TextControls) | Text node as a macro with controls |
+| [`macros/text/Typography-02`](macros/text/Typography-02) | Typography with logos |
+| [`macros/text/Titles`](macros/text/Titles) | Title set |
+| [`macros/text/WordByWord_Pro`](macros/text/WordByWord_Pro) | Word-by-word reveal |
+| [`macros/text/DualTitle`](macros/text/DualTitle) | Dual title layout |
+
+### Inspector & Panels
+| Repo | Description |
+|---|---|
+| [`macros/inspector/FloatingPanels`](macros/inspector/FloatingPanels) | Floating panel template |
+| [`macros/inspector/FloatingPanelsPro`](macros/inspector/FloatingPanelsPro) | Floating panels pro |
+| [`macros/inspector/WebCamPro`](macros/inspector/WebCamPro) | Next-gen inspector / webcam |
+
+### Graphics
+| Repo | Description |
+|---|---|
+| [`macros/graphics/Chapter-Icon-V2.0.0`](macros/graphics/Chapter-Icon-V2.0.0) | Chapter icon motion graphic |
+
+---
+
+## Tools & Scripts
+
+| Folder | Description |
+|---|---|
+| [`tools/VSCode-Snippets`](tools/VSCode-Snippets) | VS Code snippets for Resolve/Fusion development |
+| [`tools/Resolve_Script`](tools/Resolve_Script) | Japanese translation scripts |
+| [`tools/Resolve-Magic`](tools/Resolve-Magic) | Resolve magic utilities |
 
 ---
 
 ## Contributing
 
-PRs welcome. Add expressions with a comment explaining what they return, and which parameter/node type they're best used on.
+PRs welcome. Add expressions with a comment explaining what they return and which parameter/node type they suit best.
 
 ## Buy the Author a Coffee
 
