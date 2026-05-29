@@ -1,0 +1,444 @@
+{
+	Tools = ordered() {
+		GTS132 = GroupOperator {
+			Inputs = ordered() {
+				Input9 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "StyledText",
+					Name = "Main Text",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Font",
+					ControlGroup = 1,
+					Name = "Main Font",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Style",
+					ControlGroup = 1,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Red1Clone",
+					Name = "Main Text Color",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Green1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Blue1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Alpha1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Size",
+					Default = 0.08,
+					Name ="Main Text Size",
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "StyledText",
+					Name = "Accent Text",
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Font",
+					ControlGroup = 6,
+					Name = "Accent Font",
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Style",
+					ControlGroup = 6,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Red1Clone",
+					Name = "Accent Font Color",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Green1Clone",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Blue1Clone",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Alpha1Clone",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Size",
+					Default = 0.08,
+					Name = "Accent Font Size",
+				},
+				Input17 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "LineSpacingClone",
+					Default = 3.307,
+				},
+				
+				Input20 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Center",
+				},
+				Input21 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Size",
+					Default = 1,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "iText1Start",
+					Source = "Value",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "iText1End",
+					Source = "Value",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "GlobalPosition",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Text1 = TextPlus {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						Start = Input {
+							SourceOp = "Text1Start",
+							Source = "Value",
+						},
+						End = Input {
+							SourceOp = "Text1End",
+							Source = "Value",
+						},
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						StyledText = Input { Value = "JOANNA LUMNEY", },
+						Green2 = Input { Value = 1, },
+						Blue2 = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 605, 49.5 } },
+					UserControls = ordered() {
+						StyledText = {
+							LINKS_Name = "Styled Text",
+							LINKID_DataType = "Text",
+							INPID_InputControl = "TextEditControl",
+							TEC_Lines = 1,
+							TEC_Wrap = false,
+							TEC_ReadOnly = false,
+						}
+					}
+				},
+				Text1Start = BezierSpline {
+					SplineColor = { Red = 232, Green = 6, Blue = 244 },
+					KeyFrames = {
+						[1] = { 0, RH = { 11.6666666666667, 0 } },
+						[33] = { 0, LH = { 22.3333333333333, 0 } }
+					}
+				},
+				Text1End = BezierSpline {
+					SplineColor = { Red = 72, Green = 233, Blue = 54 },
+					KeyFrames = {
+						[1] = { 0, RH = { 11.6666666666667, 0 } },
+						[33] = { 1, LH = { 3.4, 1 } }
+					}
+				},
+				iText1 = TextPlus {
+					NameSet = true,
+					SourceOp = "Text1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						Layout = Input { },
+						LayoutRotation = Input { },
+						Background = Input { },
+						TransformTransform = Input { },
+						TransformRotation = Input { },
+						TransformShear = Input { },
+						TransformSize = Input { },
+						ShadingElements = Input { },
+						SelectElement = Input { },
+						Enabled1 = Input { Value = 0, },
+						Enabled2 = Input { Value = 1, },
+						Properties1 = Input { },
+						Softness1 = Input { },
+						Position1 = Input { },
+						Rotation1 = Input { },
+						Shear1 = Input { },
+						Size1 = Input { },
+						TextText = Input { },
+						Start = Input {
+							SourceOp = "iText1Start",
+							Source = "Value",
+						},
+						End = Input {
+							SourceOp = "iText1End",
+							Source = "Value",
+						},
+						AdvancedFontControls = Input { },
+						ClearManualKerningPlacementOnSelection = Input { },
+						ClearAllManualKerningPlacement = Input { },
+						Internal = Input { },
+						TabSpacing = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						Properties2 = Input { },
+						Softness2 = Input { },
+						Position2 = Input { },
+						Rotation2 = Input { },
+						Shear2 = Input { },
+						Size2 = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 715, 49.5 } },
+				},
+				iText1Start = BezierSpline {
+					SplineColor = { Red = 232, Green = 6, Blue = 244 },
+					NameSet = true,
+					KeyFrames = {
+						[2] = { 0, RH = { 5.33333333333333, 0 } },
+						[12] = { 0, LH = { 8.66666666666667, 0 } }
+					}
+				},
+				iText1End = BezierSpline {
+					SplineColor = { Red = 72, Green = 233, Blue = 54 },
+					NameSet = true,
+					KeyFrames = {
+						[2] = { 0, RH = { 5.33333333333333, 0.333333333333333 } },
+						[12] = { 1, LH = { 8.66666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Text2 = TextPlus {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LineSpacing = Input { Value = 3.307, },
+						CharacterPivotZ = Input { Value = 0.063, },
+						Opacity1 = Input {
+							SourceOp = "Text2Opacity",
+							Source = "Value",
+						},
+						PivotZ1 = Input { Value = 0.063, },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input {
+							SourceOp = "Text2Size",
+							Source = "Value",
+						},
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						StyledText = Input { Value = "A\nFILM", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 825, 49.5 } },
+					UserControls = ordered() {
+						StyledText = {
+							LINKS_Name = "Styled Text",
+							LINKID_DataType = "Text",
+							INPID_InputControl = "TextEditControl",
+							TEC_Lines = 2,
+							TEC_Wrap = false,
+							TEC_ReadOnly = false,
+						}
+					}
+				},
+				Text2Opacity = BezierSpline {
+					SplineColor = { Red = 244, Green = 28, Blue = 244 },
+					KeyFrames = {
+						[0] = { 0, RH = { 10, 0.333333333333333 }, Flags = { Linear = true } },
+						[30] = { 1, LH = { 20, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Text2Size = BezierSpline {
+					SplineColor = { Red = 225, Green = 0, Blue = 225 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0.08, RH = { 10, 0.0666666666666667 }, Flags = { Linear = true } },
+						[30] = { 0.04, LH = { 20, 0.0533333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				Plate = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 385, 115.5 } },
+				},
+				M3 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Text2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 825, 115.5 } },
+				},
+				M1 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "Plate",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Text1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 605, 115.5 } },
+				},
+				M2 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "iText1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 715, 115.5 } },
+				},
+				TimeSpeed1 = TimeSpeed {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						Speed = Input { Value = -1, },
+						Input = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 990, 49.5 } },
+				},
+				Dissolve1 = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						Mix = Input {
+							Value = 0,
+							Expression = "iif((comp.RenderEnd-time)<(comp.RenderEnd/2),0,1)",
+						},
+						Background = Input {
+							SourceOp = "TimeSpeed1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 990, 115.5 } },
+				},
+				GlobalPosition = Transform {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Dissolve1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 1155, 115.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "GTS132"
+}

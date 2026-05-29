@@ -1,0 +1,1022 @@
+-- Gravity Title Suite
+-- Effects Library Entry: Gravity Fifty Three
+-- Build Version 1.0
+-- Default Font: Open Sans
+-- Tested on DaVinci Resolve Version 17.3 Studio
+{
+	Tools = ordered() {
+		GTS53 = GroupOperator {
+			
+			Inputs = ordered() {
+				-- label instance
+				Label1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Label1",
+				},
+				-- end of label instance
+				Input1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Size",
+					Default = 0.1059,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1.102,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "TextOutline",
+				},
+				Input11 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "TextShadow",
+					Default = 1,
+				},
+					-- label instance
+				Label2 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Label2",
+				},
+				-- end of label instance
+				Input12 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "StyledText",
+				},
+				Input13 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Font",
+					ControlGroup = 9,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Style",
+					ControlGroup = 9,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Green1Clone",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Blue1Clone",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Alpha1Clone",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Size",
+					Default = 0.0431,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1.163,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "TextShadow",
+				},
+				-- label instance
+				Label3 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Label3",
+				},
+				-- end of label instance
+				Input22 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Type",
+				},
+				Input23 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 15,
+					Default = 0,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 15,
+					Default = 0,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopRightRed",
+					Name = "Top Right",
+					ControlGroup = 16,
+					Default = 0,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopRightGreen",
+					ControlGroup = 16,
+					Default = 0,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopRightBlue",
+					ControlGroup = 16,
+					Default = 0,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopRightAlpha",
+					ControlGroup = 16,
+					Default = 1,
+				},
+				Input31 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomLeftRed",
+					Name = "Bottom Left",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input32 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomLeftGreen",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomLeftBlue",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomLeftAlpha",
+					ControlGroup = 17,
+					Default = 1,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomRightRed",
+					Name = "Bottom Right",
+					ControlGroup = 18,
+					Default = 0,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomRightGreen",
+					ControlGroup = 18,
+					Default = 0,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomRightBlue",
+					ControlGroup = 18,
+					Default = 0,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomRightAlpha",
+					ControlGroup = 18,
+					Default = 1,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "GradientType",
+				},
+				Input40 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Start",
+					DefaultX = 0,
+					DefaultY = 0.5,
+				},
+				Input41 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "End",
+					DefaultX = 1,
+					DefaultY = 0.5,
+				},
+				Input42 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Gradient",
+				},
+				Input43 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "GradientInterpolationMethod",
+				},
+				Input44 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Offset",
+					Default = 0,
+				},
+				Input45 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Repeat",
+				},
+				Input46 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "SubPixel",
+				},
+				-- label instance
+				Label4 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Label4",
+				},
+				-- end of label instance
+				Input47 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Center",
+				},
+				Input48 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Pivot",
+				},
+				Input49 = InstanceInput {
+					SourceOp = "Position",
+					Source = "UseSizeAndAspect",
+					Default = 1,
+				},
+				Input50 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Size",
+					Default = 1,
+				},
+				Input51 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Aspect",
+					Default = 1,
+				},
+				Input52 = InstanceInput {
+					SourceOp = "Position",
+					Source = "XSize",
+					Default = 1,
+				},
+				Input53 = InstanceInput {
+					SourceOp = "Position",
+					Source = "YSize",
+					Default = 1,
+				},
+				Input54 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Angle",
+					Default = 0,
+				},
+				Comments = Input { Value = "Title made by vfxmotion.co.uk", },
+			},
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "Path6",
+					Source = "Heading",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "Path1",
+					Source = "Heading",
+				},
+				Output3 = InstanceOutput {
+					SourceOp = "BGIMask2Width",
+					Source = "Value",
+				},
+				Output4 = InstanceOutput {
+					SourceOp = "Path2",
+					Source = "Heading",
+				},
+				Output5 = InstanceOutput {
+					SourceOp = "Path3",
+					Source = "Heading",
+				},
+				Output6 = InstanceOutput {
+					SourceOp = "BGIMask4Width",
+					Source = "Value",
+				},
+				Output7 = InstanceOutput {
+					SourceOp = "Path4",
+					Source = "Heading",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "KeyframeStretcher1",
+					Source = "Result",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				MainText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle7",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						CharacterSpacing = Input { Value = 1.102, },
+						SelectElement = Input { Value = 2, },
+						Select = Input { Value = 2, },
+						Enabled3 = Input {
+							Value = 1,
+							Expression = "TextShadow",
+						},
+						ElementShape1 = Input { Expression = "TextOutline", },
+						Opacity3 = Input {
+							SourceOp = "MainTextOpacity",
+							Source = "Value",
+						},
+						StyledText = Input {
+							SourceOp = "Follower1",
+							Source = "StyledText",
+						},
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Extrabold", },
+						Size = Input { Value = 0.1059, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						MainText = Input { Value = 1, },
+						TextShadow = Input { Value = 1, }
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 115.5 } },
+					UserControls = ordered() {
+						Label1 = {
+							LBLC_DropDownButton = true,
+							INPID_InputControl = "LabelControl",
+							LBLC_NumInputs = 11,
+							ICS_ControlPage = "Controls",
+							LINKS_Name = "Main Text"
+						},
+						
+						TextOutline = {
+							LINKS_Name = "TextOutline",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Integer = false,
+							CBC_TriState = false,
+							INP_External = false,
+							INP_Passive = true,
+						},
+						TextShadow = {
+							LINKS_Name = "TextShadow",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Integer = false,
+							CBC_TriState = false,
+							INP_External = false,
+							INP_Passive = true,
+						},
+						--StyleText Box Modifier
+						StyledText = {
+						TEC_ReadOnly = false, 
+						ICS_ControlPage = "Controls", 
+						LINKID_DataType = "Text", 
+						TEC_Wrap = false, 
+						INPID_InputControl = "TextEditControl", 
+						TEC_Lines = 1, 
+						LINKS_Name = "Main Text", 
+						INPS_DefaultText = "PlaceHolder",
+						INP_External = false,
+						INP_Passive = false,
+						ICD_Width = 1.0,
+						},
+						--End StyleText Box Modifier	-- end of label instance
+					}
+				},
+				Follower1 = StyledTextFollower {
+					Inputs = {
+						Order = Input { Value = 2, },
+						Delay = Input { Value = 2, },
+						Text = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = "HERO TITLE"
+							},
+						},
+						Opacity1 = Input {
+							SourceOp = "Follower1Opacity",
+							Source = "Value",
+						},
+					},
+				},
+				Follower1Opacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					NameSet = true,
+					KeyFrames = {
+						[30] = { 0, RH = { 31.6666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[35] = { 1, LH = { 33.3333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				MainTextOpacity = BezierSpline {
+					SplineColor = { Red = 244, Green = 28, Blue = 244 },
+					NameSet = true,
+					KeyFrames = {
+						[45] = { 0, RH = { 46.6666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[50] = { 1, LH = { 48.3333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				SubText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BGMask2",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input {
+							SourceOp = "Path6",
+							Source = "Position",
+						},
+						CharacterSpacing = Input { Value = 1.163, },
+						SelectElement = Input { Value = 2, },
+						Select = Input { Value = 2, },
+						Enabled3 = Input { Expression = "TextShadow", },
+						ElementShape1 = Input { Expression = "TextOutline", },
+						StyledText = Input { Value = "BUG REVEAL", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.0431, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						Label2 = Input { Value = 0, },
+						
+					},
+					ViewInfo = OperatorInfo { Pos = { 605, 148.5 } },
+					UserControls = ordered() {
+						Label2 = {
+							LBLC_DropDownButton = true,
+							INPID_InputControl = "LabelControl",
+							LBLC_NumInputs = 10,
+							ICS_ControlPage = "Controls",
+							LINKS_Name = "Sub Text"
+						},
+						
+						TextOutline = {
+							LINKS_Name = "TextOutline",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Integer = false,
+							CBC_TriState = false,
+							INP_External = false,
+							INP_Passive = true,
+						},
+						TextShadow = {
+							LINKS_Name = "TextShadow",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Integer = false,
+							CBC_TriState = false,
+							INP_External = false,
+						},
+						--StyleText Box Modifier
+						StyledText = {
+						TEC_ReadOnly = false, 
+						ICS_ControlPage = "Controls", 
+						LINKID_DataType = "Text", 
+						TEC_Wrap = false, 
+						INPID_InputControl = "TextEditControl", 
+						TEC_Lines = 1, 
+						LINKS_Name = "Sub Text", 
+						INPS_DefaultText = "PlaceHolder",
+						INP_External = false,
+						INP_Passive = false,
+						ICD_Width = 1.0,
+						},
+						--End StyleText Box Modifier	-- end of label instance
+					}
+				},
+				Path6 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path6Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 1.099371, Y = -0.0919540229885, RX = -0.332333436781609, RY = -1.92438657601694e-015 },
+									{ Linear = true, LockY = true, X = 0.102370689655172, Y = -0.0919540229885057, LX = 0.332333436781609, LY = 1.92438657601694e-015, RX = 0, RY = 0 },
+									{ Linear = true, LockY = true, X = 0.10237068682909, Y = -0.0919540226459503, LX = 0, LY = 0, RX = 0.0990001043903033, RY = -1.65608267839919e-014 },
+									{ Linear = true, LockY = true, X = 0.399371, Y = -0.091954022646, LX = -0.0990001043903033, LY = 1.65608267839919e-014 }
+								}
+							},
+						},
+					},
+				},
+				Path6Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[15] = { 0, RH = { 26.6666666666667, 0 }, Flags = { Linear = true, LockedY = true } },
+						[50] = { 0.770479003044083, LH = { 14.6464646464647, 0.770479003044083 }, RH = { 68.3333333333333, 0.770479003044083 }, Flags = { LockedY = true } },
+						[105] = { 0.770479003044083, LH = { 86.6666666666667, 0.770479003044083 }, RH = { 117.626262626263, 0.770479003044083 }, Flags = { LockedY = true } },
+						[130] = { 1, LH = { 112.323232323232, 1 }, Flags = { LockedY = true } }
+					}
+				},
+				BGColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BGMask2",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 181.5 } },
+					UserControls = ordered() {
+						Label3 = {
+							LBLC_DropDownButton = true,
+							INPID_InputControl = "LabelControl",
+							LBLC_NumInputs = 25,
+							ICS_ControlPage = "Controls",
+							LINKS_Name = "Color"
+						},
+						
+					}
+				},
+				Position = Transform {
+					NameSet = true,
+					Inputs = {
+						TransformNest = Input { Value = 0, },
+						Input = Input {
+							SourceOp = "Merge3",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 715, 214.5 } },
+					UserControls = ordered() {
+						Label4 = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 8,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Position",
+						}
+					}
+				},
+				BGIMask1 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.0034, },
+						Solid = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input { Value = 0.485, },
+						Height = Input { Value = 0.105, },
+						CornerRadius = Input { Value = 0.315, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 82.5 } },
+				},
+				BGIMask2 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BGIMask1",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Path1",
+							Source = "Position",
+						},
+						Width = Input {
+							SourceOp = "BGIMask2Width",
+							Source = "Value",
+						},
+						Height = Input { Value = 0.157, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 115.5 } },
+				},
+				Path1 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path1Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0.515, Y = -0.1283524904215, RX = -0.171666666666667, RY = 1.46919513592062e-014 },
+									{ Linear = true, LockY = true, X = 0, Y = -0.128352490421456, LX = 0.171666666666667, LY = -1.46919513592062e-014, RX = 0, RY = 0.019333496807152 },
+									{ Linear = true, LockY = true, X = 0, Y = -0.070352, LX = 0, LY = -0.019333496807152, RX = 0, RY = 0.0193333333333334 },
+									{ Linear = true, LockY = true, X = 0, Y = -0.012352, LX = 0, LY = -0.0193333333333334 }
+								}
+							},
+						},
+					},
+				},
+				Path1Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 5, 0.272054727805374 }, Flags = { Linear = true, LockedY = true } },
+						[15] = { 0.816164183416122, LH = { 10, 0.544109455610748 }, RH = { 15.3333333333333, 0.846803615715515 }, Flags = { Linear = true, LockedY = true } },
+						[16] = { 0.908082480314301, LH = { 15.6666666666667, 0.877443048014908 }, RH = { 16.6666666666667, 0.938721653542867 }, Flags = { Linear = true, LockedY = true } },
+						[18] = { 1, LH = { 17.3333333333333, 0.969360826771434 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				BGIMask2Width = BezierSpline {
+					SplineColor = { Red = 225, Green = 255, Blue = 0 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[18] = { 0.52, Flags = { Linear = true } }
+					}
+				},
+				BGIMask3 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BGIMask2",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Path2",
+							Source = "Position",
+						},
+						Width = Input { Value = 0.559, },
+						Height = Input { Value = 0.123, },
+						CornerRadius = Input { Value = 0.601, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 148.5 } },
+				},
+				Path2 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path2Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0.038748, Y = 0.01158, RX = 0.160378, RY = 0 },
+									{ Linear = true, LockY = true, X = 0.519882, Y = 0.01158, LX = -0.160378, LY = 0, RX = 0, RY = -0.0436666666666667 },
+									{ Linear = true, LockY = true, X = 0.519882, Y = -0.11942, LX = 0, LY = 0.0436666666666667, RX = 0, RY = 0 },
+									{ Linear = true, LockY = true, X = 0.519882023334503, Y = -0.119419999420643, LX = 0, LY = 0, RX = -0.00500000777816771, RY = 0.039999999806881 },
+									{ Linear = true, LockY = true, X = 0.504882, Y = 0.000580000000000025, LX = 0.00500000777816771, LY = -0.039999999806881, RX = -0.162666666666667, RY = -2.46665650867802e-012 },
+									{ Linear = true, LockY = true, X = 0.016882, Y = 0.000579999992600055, LX = 0.162666666666667, LY = 2.46665650867802e-012 }
+								}
+							},
+						},
+					},
+				},
+				Path2Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[19] = { 0, RH = { 20.6666666666667, 0.131342412761421 }, Flags = { Linear = true, LockedY = true } },
+						[24] = { 0.394027238284264, LH = { 22.3333333333333, 0.262684825522843 }, RH = { 24.6666666666667, 0.429788286291152 }, Flags = { Linear = true, LockedY = true } },
+						[26] = { 0.501310382304929, LH = { 25.3333333333333, 0.465549334298041 }, RH = { 60.6666666666667, 0.501310382304929 }, Flags = { Linear = true, LockedY = true } },
+						[130] = { 0.501310382304929, LH = { 95.3333333333333, 0.501310382304929 }, RH = { 131.333333333333, 0.534323526416812 }, Flags = { Linear = true, LockedY = true } },
+						[134] = { 0.600349814640577, LH = { 132.666666666667, 0.567336670528694 }, RH = { 138.99949991703, 0.724136723076776 }, Flags = { Linear = true, LockedY = true } },
+						[149] = { 1, LH = { 144.000627140165, 0.862110276946273 }, Flags = { LockedY = true } }
+					}
+				},
+				BGIMask4 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BGIMask3",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Path3",
+							Source = "Position",
+						},
+						Width = Input {
+							SourceOp = "BGIMask4Width",
+							Source = "Value",
+						},
+						Height = Input { Value = 0.2009, },
+						CornerRadius = Input { Value = 0.601, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 181.5 } },
+				},
+				Path3 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path3Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0.43426724137931, Y = -0.05082, RX = -0.219333413793103, RY = -1.56566667038523e-010 },
+									{ Linear = true, LockY = true, X = -0.223733, Y = -0.0508200004697, LX = 0.219333413793103, LY = 1.56566667038523e-010 }
+								}
+							},
+						},
+					},
+				},
+				Path3Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[20] = { 0, RH = { 30, 0 }, Flags = { Linear = true, LockedY = true } },
+						[50] = { 1, LH = { 10.4, 1 }, Flags = { LockedY = true } }
+					}
+				},
+				BGIMask4Width = BezierSpline {
+					SplineColor = { Red = 225, Green = 255, Blue = 0 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[105] = { 0.363, RH = { 122.424242424242, 0.363 }, Flags = { Linear = true } },
+						[130] = { 0.928, LH = { 121.666666666667, 0.739666666666667 } }
+					}
+				},
+				Instance_Background2 = Background {
+					SourceOp = "BGColor",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BGIMask4",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 214.5 } },
+					UserControls = ordered() {
+						Label3 = {
+							LBLC_DropDownButton = true,
+							INPID_InputControl = "LabelControl",
+							LBLC_NumInputs = 3,
+							ICS_ControlPage = "Controls",
+							LINKS_Name = "Box Color"
+						}
+					}
+				},
+				BGMask1 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.60185, 0.407924 }, },
+						Width = Input { Value = 0.286, },
+						Height = Input { Value = 0.063, },
+						CornerRadius = Input { Value = 0.339, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 115.5 } },
+				},
+				BGMask2 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BGMask1",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Path4",
+							Source = "Position",
+						},
+						Width = Input { Value = 0.303, },
+						Height = Input { Value = 0.076, },
+						CornerRadius = Input { Value = 0.601, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 148.5 } },
+				},
+				Path4 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path4Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = -0.199353448275831, Y = -0.091785, RX = 0.0994971264367816, RY = 0 },
+									{ Linear = true, LockY = true, X = 0.0991379310345138, Y = -0.091785, LX = -0.0994971264367816, LY = 0, RX = 0, RY = 0 },
+									{ Linear = true, LockY = true, X = 0.0991379310345138, Y = -0.091785, LX = 0, LY = 0, RX = -0.103333310344838, RY = 4.08499993091264e-010 },
+									{ Linear = true, LockY = true, X = -0.210862, Y = -0.0917849987745, LX = 0.103333310344838, LY = -4.08499993091264e-010 }
+								}
+							},
+						},
+					},
+				},
+				Path4Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[24] = { 0, RH = { 32.6666666666667, 0 }, Flags = { Linear = true, LockedY = true } },
+						[50] = { 0.490543371337673, LH = { 23.7373737373737, 0.490543371337673 }, RH = { 68.3333333333333, 0.490543371337673 }, Flags = { LockedY = true } },
+						[105] = { 0.490543371337673, LH = { 86.6666666666667, 0.490543371337673 }, RH = { 120.343434343434, 0.490543371337673 }, Flags = { Linear = true, LockedY = true } },
+						[136] = { 1, LH = { 114.38082922624, 1 }, Flags = { LockedY = true } }
+					}
+				},
+				Merge1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Instance_Background2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "BGColor",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 214.5 } },
+				},
+				Rectangle7 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input { Value = 0.4807, },
+						Height = Input { Value = 0.0962, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 82.5 } },
+				},
+				Merge2 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "MainText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 214.5 } },
+				},
+				Merge3 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "SubText",
+							Source = "Output",
+						},
+						Operator = Input { Value = FuID { "XOr" }, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 605, 214.5 } },
+				},
+				KeyframeStretcher1 = KeyStretcher {
+					CtrlWZoom = false,
+					Inputs = {
+						Keyframes = Input {
+							SourceOp = "Position",
+							Source = "Output",
+						},
+						SourceEnd = Input { Value = 149, },
+						StretchStart = Input { Value = 50, },
+						StretchEnd = Input { Value = 105, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 825, 214.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "GTS5301"
+}
+--[[
+	No Warranty Implied
+THE MACRO PACK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+]]

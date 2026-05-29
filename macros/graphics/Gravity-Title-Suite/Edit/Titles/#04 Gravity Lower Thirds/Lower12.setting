@@ -1,0 +1,1072 @@
+{
+	Tools = ordered() {
+		Lower12 = MacroOperator {
+			Inputs = ordered() {
+				-- This code is for a label in the inspector
+				Label01 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label01", --Same as Label
+				Name = "First Name", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input1 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				-- This code is for a label in the inspector
+				Label02 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label02", --Same as Label
+				Name = "Surname", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input10 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "StyledText",
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Font",
+					ControlGroup = 7,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Style",
+					ControlGroup = 7,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 8,
+					Default = 1,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Green1Clone",
+					ControlGroup = 8,
+					Default = 1,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Blue1Clone",
+					ControlGroup = 8,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Alpha1Clone",
+					ControlGroup = 8,
+					Default = 1,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				-- This code is for a label in the inspector
+				Label03 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label03", --Same as Label
+				Name = "Job Role", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input19 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "StyledText",
+				},
+				Input20 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Font",
+					ControlGroup = 12,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Style",
+					ControlGroup = 12,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 13,
+					Default = 1,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Green1Clone",
+					ControlGroup = 13,
+					Default = 1,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Blue1Clone",
+					ControlGroup = 13,
+					Default = 1,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Alpha1Clone",
+					ControlGroup = 13,
+					Default = 1,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Size",
+					Default = 0.03,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1.1,
+				},
+				-- This code is for a label in the inspector
+				Label04 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label04", --Same as Label
+				Name = "Company", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input28 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "StyledText",
+				},
+				
+				Input29 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Font",
+					ControlGroup = 17,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Style",
+					ControlGroup = 17,
+				},
+				Input31 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 18,
+					Default = 1,
+				},
+				Input32 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Green1Clone",
+					ControlGroup = 18,
+					Default = 1,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Blue1Clone",
+					ControlGroup = 18,
+					Default = 1,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Alpha1Clone",
+					ControlGroup = 18,
+					Default = 1,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Size",
+					Default = 0.02,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				-- This code is for a label in the inspector
+				Label05 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label05", --Same as Label
+				Name = "Line Color", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input37 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				-- This code is for a label in the inspector
+				Label06 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label06", --Same as Label
+				Name = "Global position", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input41 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Center",
+				},
+				Input42 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Size",
+					Default = 1,
+				},
+				Input43 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "XYPath3",
+					Source = "Heading",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "GlobalPosition",
+					Source = "Output",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "Path4",
+					Source = "Heading",
+				},
+				Output3 = InstanceOutput {
+					SourceOp = "Path5",
+					Source = "Heading",
+				},
+				-- MainOutput2 = InstanceOutput {
+				-- 	SourceOp = "R1",
+				-- 	Source = "Mask",
+				-- },
+				Output4 = InstanceOutput {
+					SourceOp = "Path3",
+					Source = "Heading",
+				},
+				Output5 = InstanceOutput {
+					SourceOp = "Path2",
+					Source = "Heading",
+				},
+				Output6 = InstanceOutput {
+					SourceOp = "Path1",
+					Source = "Heading",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Text1 = TextPlus {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Layout = Input { Value = 0, },
+						LayoutType = Input { Value = 1, },
+						Center = Input { Value = { 0.5, 0.493865030674847 }, },
+						LayoutWidth = Input { Value = 0.3388952819333, },
+						LayoutHeight = Input { Value = 0.1073619631902, },
+						Background = Input { Value = 0, },
+						Opacity1 = Input {
+							SourceOp = "Text1Opacity",
+							Source = "Value",
+						},
+						StyledText = Input { Value = "ANDREW", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = 1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 605, 16.5 } },
+					UserControls = ordered() {
+						Label01 = {
+							LINKS_Name = "Label01",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 9,
+							INP_External = false,
+							INP_Passive = true,
+						},
+						--This is the code for the label inside the node
+						Label02 = { --must match label in inspector section
+						INP_Integer = false,
+						LBLC_DropDownButton = true, --true = drop down, false = label
+						LINKID_DataType = "Number",
+						LBLC_NumInputs = 9,--No of controls from the macro editor
+						INP_External = false,
+						INPID_InputControl = "LabelControl",
+						LINKS_Name = "Label02",
+						},
+						--This is the code for the label inside the node
+						Label03 = { --must match label in inspector section
+						INP_Integer = false,
+						LBLC_DropDownButton = true, --true = drop down, false = label
+						LINKID_DataType = "Number",
+						LBLC_NumInputs = 9,--No of controls from the macro editor
+						INP_External = false,
+						INPID_InputControl = "LabelControl",
+						LINKS_Name = "Label03",
+						},
+						--This is the code for the label inside the node
+						Label04 = { --must match label in inspector section
+						INP_Integer = false,
+						LBLC_DropDownButton = true, --true = drop down, false = label
+						LINKID_DataType = "Number",
+						LBLC_NumInputs = 9,--No of controls from the macro editor
+						INP_External = false,
+						INPID_InputControl = "LabelControl",
+						LINKS_Name = "Label04",
+						},
+						--This is the code for the label inside the node
+						Label05 = { --must match label in inspector section
+						INP_Integer = false,
+						LBLC_DropDownButton = true, --true = drop down, false = label
+						LINKID_DataType = "Number",
+						LBLC_NumInputs = 4,--No of controls from the macro editor
+						INP_External = false,
+						INPID_InputControl = "LabelControl",
+						LINKS_Name = "Label05",
+						},
+						--This is the code for the label inside the node
+						Label06 = { --must match label in inspector section
+						INP_Integer = false,
+						LBLC_DropDownButton = true, --true = drop down, false = label
+						LINKID_DataType = "Number",
+						LBLC_NumInputs = 4,--No of controls from the macro editor
+						INP_External = false,
+						INPID_InputControl = "LabelControl",
+						LINKS_Name = "Label06",
+						},
+						
+						--StyleText Box Modifier
+						StyledText = {
+						TEC_ReadOnly = false, 
+						ICS_ControlPage = "Controls", 
+						LINKID_DataType = "Text", 
+						TEC_Wrap = false, 
+						INPID_InputControl = "TextEditControl", 
+						TEC_Lines = 1, 
+						LINKS_Name = "First Name", 
+						INPS_DefaultText = "PlaceHolder",
+						INP_External = false,
+						INP_Passive = false,
+						ICD_Width = 1.0,
+						},
+						--End StyleText Box Modifier
+					}
+				},
+				Text1Opacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					KeyFrames = {
+						[0] = { 0, RH = { 8, 0.333333333333333 }, Flags = { Linear = true } },
+						[24] = { 1, LH = { 16, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Text2 = TextPlus {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LayoutType = Input { Value = 1, },
+						Center = Input {
+							SourceOp = "XYPath3",
+							Source = "Value",
+						},
+						LayoutWidth = Input { Value = 0.3250704337129, },
+						LayoutHeight = Input { Value = 0.0705521472393, },
+						Background = Input { Value = 0, },
+						Opacity1 = Input {
+							SourceOp = "Text2Opacity",
+							Source = "Value",
+						},
+						StyledText = Input { Value = "MUTUGI", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = 1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 715, 16.5 } },
+					UserControls = ordered() {
+						--StyleText Box Modifier
+						StyledText = {
+						TEC_ReadOnly = false, 
+						ICS_ControlPage = "Controls", 
+						LINKID_DataType = "Text", 
+						TEC_Wrap = false, 
+						INPID_InputControl = "TextEditControl", 
+						TEC_Lines = 1, 
+						LINKS_Name = "Surname", 
+						INPS_DefaultText = "PlaceHolder",
+						INP_External = false,
+						INP_Passive = false,
+						ICD_Width = 1.0,
+						},
+						--End StyleText Box Modifier
+					}
+					
+				},
+				XYPath3 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					Inputs = {
+						X = Input {
+							SourceOp = "Calculation2",
+							Source = "Result",
+						},
+						Y = Input { Value = 0.4, },
+					},
+				},
+				Calculation2 = Calculation {
+					CtrlWZoom = false,
+					Inputs = {
+						FirstOperand = Input {
+							Value = 0.5,
+							Expression = "(R1.Center.X-(R1.Width/2)) ",
+						},
+						SecondOperand = Input { Value = 0.009, },
+					},
+				},
+				Text2Opacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					KeyFrames = {
+						[0] = { 0, RH = { 8, 0.333333333333333 }, Flags = { Linear = true } },
+						[24] = { 1, LH = { 16, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Text3 = TextPlus {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LayoutType = Input { Value = 1, },
+						Center = Input { Value = { 0.54487917146145, 0.335 }, },
+						LayoutWidth = Input { Value = 0.235632183908, },
+						LayoutHeight = Input { Value = 0.058282208589, },
+						CharacterSpacing = Input { Value = 1.1, },
+						Opacity1 = Input {
+							SourceOp = "Text3Opacity",
+							Source = "Value",
+						},
+						StyledText = Input { Value = "EXECUTIVE DIRECTOR", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.03, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = 1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 825, 16.5 } },
+					UserControls = ordered() {
+						--StyleText Box Modifier
+						StyledText = {
+						TEC_ReadOnly = false, 
+						ICS_ControlPage = "Controls", 
+						LINKID_DataType = "Text", 
+						TEC_Wrap = false, 
+						INPID_InputControl = "TextEditControl", 
+						TEC_Lines = 1, 
+						LINKS_Name = "Job Role", 
+						INPS_DefaultText = "PlaceHolder",
+						INP_External = false,
+						INP_Passive = false,
+						ICD_Width = 1.0,
+						},
+						--End StyleText Box Modifier
+					}
+					
+				},
+				Text3Opacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					KeyFrames = {
+						[0] = { 0, RH = { 8, 0.333333333333333 }, Flags = { Linear = true } },
+						[24] = { 1, LH = { 16, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Text4 = TextPlus {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LayoutType = Input { Value = 1, },
+						Center = Input { Value = { 0.554085155350978, 0.29 }, },
+						LayoutWidth = Input { Value = 0.2146144994246, },
+						LayoutHeight = Input { Value = 0.058282208589, },
+						Opacity1 = Input {
+							SourceOp = "Text4Opacity",
+							Source = "Value",
+						},
+						StyledText = Input { Value = "JOLLY COLLECTION", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.02, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = 1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 935, 16.5 } },
+					UserControls = ordered() {
+						--StyleText Box Modifier
+						StyledText = {
+						TEC_ReadOnly = false, 
+						ICS_ControlPage = "Controls", 
+						LINKID_DataType = "Text", 
+						TEC_Wrap = false, 
+						INPID_InputControl = "TextEditControl", 
+						TEC_Lines = 1, 
+						LINKS_Name = "Company", 
+						INPS_DefaultText = "PlaceHolder",
+						INP_External = false,
+						INP_Passive = false,
+						ICD_Width = 1.0,
+						},
+						--End StyleText Box Modifier
+					}
+					
+				},
+				Text4Opacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					KeyFrames = {
+						[1] = { 0, RH = { 8.66666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				LineColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "R2",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 16.5 } },
+				},
+				GlobalPosition = Transform {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Dissolve1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 1320, 82.5 } },
+				},
+				XF4 = Transform {
+					NameSet = true,
+					Inputs = {
+						Center = Input {
+							SourceOp = "Path4",
+							Source = "Position",
+						},
+						Input = Input {
+							SourceOp = "Text4",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 935, 49.5 } },
+				},
+				Path4 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path4Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0.15, Y = 0, RX = -0.0166666666666667, RY = 0 },
+									{ Linear = true, LockY = true, X = 0.1, Y = 0, LX = 0.0166666666666667, LY = 0, RX = -0.0333333333333333, RY = 0 },
+									{ Linear = true, LockY = true, X = 0, Y = 0, LX = 0.0333333333333333, LY = -0 }
+								}
+							},
+						},
+					},
+				},
+				Path4Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					KeyFrames = {
+						[0] = { 0, RH = { 0.333333333333333, 0.111111111111111 }, Flags = { Linear = true, LockedY = true } },
+						[1] = { 0.333333333333334, LH = { 0.666666666666667, 0.222222222222222 }, RH = { 8.66666666666667, 0.555555555555556 }, Flags = { Linear = true, LockedY = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.777777777777778 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				Transform5 = Transform {
+					Inputs = {
+						Center = Input {
+							SourceOp = "Path5",
+							Source = "Position",
+						},
+						Input = Input {
+							SourceOp = "LineColor",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 49.5 } },
+				},
+				Path5 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path5Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0, Y = -0.5, RX = 0, RY = 0.166666666666667 },
+									{ Linear = true, LockY = true, X = 0, Y = 0, LX = 0, LY = -0.166666666666667 }
+								}
+							},
+						},
+					},
+				},
+				Path5Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					KeyFrames = {
+						[1] = { 0, RH = { 8.66666666666667, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				R1 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.75, 0.5 }, },
+						Height = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 715, -16.5 } },
+				},
+				XF3 = Transform {
+					NameSet = true,
+					Inputs = {
+						Center = Input {
+							SourceOp = "Path3",
+							Source = "Position",
+						},
+						Input = Input {
+							SourceOp = "Text3",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 825, 49.5 } },
+				},
+				Path3 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path3Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0.4, Y = 0, RX = -0.1, RY = 0 },
+									{ Linear = true, LockY = true, X = 0.1, Y = 0, LX = 0.1, LY = 0, RX = -0.0333333333333333, RY = 0 },
+									{ Linear = true, LockY = true, X = 0, Y = 0, LX = 0.0333333333333333, LY = -0 }
+								}
+							},
+						},
+					},
+				},
+				Path3Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					KeyFrames = {
+						[0] = { 0, RH = { 0.333333333333333, 0.25 }, Flags = { Linear = true, LockedY = true } },
+						[1] = { 0.75, LH = { 0.666666666666667, 0.5 }, RH = { 8.66666666666667, 0.833333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.916666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				M4 = Merge {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "R4",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "XF3",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 825, 82.5 } },
+				},
+				TimeSpeed1 = TimeSpeed {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						Speed = Input { Value = -1, },
+						Input = Input {
+							SourceOp = "M5",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 1155, 16.5 } },
+				},
+				Dissolve1 = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						Mix = Input {
+							Value = 0,
+							Expression = "iif((comp.RenderEnd-time)<(comp.RenderEnd/2),0,1)",
+						},
+						Background = Input {
+							SourceOp = "TimeSpeed1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "M5",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 1155, 82.5 } },
+				},
+				M5 = Merge {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "R4",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "M4",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "XF4",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 935, 82.5 } },
+				},
+				XF2 = Transform {
+					NameSet = true,
+					Inputs = {
+						Center = Input {
+							SourceOp = "Path2",
+							Source = "Position",
+						},
+						Input = Input {
+							SourceOp = "Text2",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 715, 49.5 } },
+				},
+				Path2 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path2Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0.05, Y = 0, RX = -0.0166666666666667, RY = 0 },
+									{ Linear = true, LockY = true, X = 0, Y = 0, LX = 0.0166666666666667, LY = 0 }
+								}
+							},
+						},
+					},
+				},
+				Path2Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					KeyFrames = {
+						[1] = { 0, RH = { 8.66666666666667, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				XF1 = Transform {
+					NameSet = true,
+					Inputs = {
+						Center = Input {
+							SourceOp = "Path1",
+							Source = "Position",
+						},
+						Input = Input {
+							SourceOp = "Text1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 605, 49.5 } },
+				},
+				Path1 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path1Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = -0.05, Y = 0, RX = 0.0166666666666667, RY = 0 },
+									{ Linear = true, LockY = true, X = 0, Y = 0, LX = -0.0166666666666667, LY = -0 }
+								}
+							},
+						},
+					},
+				},
+				Path1Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					KeyFrames = {
+						[0] = { 0, RH = { 8, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[24] = { 1, LH = { 16, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				M1 = Merge {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "R3",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "Plate",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform5",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 82.5 } },
+				},
+				Plate = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 82.5 } },
+				},
+				R4 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.841426927502877, 0.5 }, },
+						Width = Input { Value = 0.333, },
+						Height = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 880, 148.5 } },
+				},
+				R3 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.5, 0.0214723926380368 }, },
+						Width = Input { Value = 1.001726, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 115.5 } },
+				},
+				R2 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.674913693901036, 0.401076 }, },
+						Width = Input { Value = 0.003, },
+						Height = Input { Value = 0.254, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, -16.5 } },
+				},
+				M2 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "XF1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 605, 82.5 } },
+				},
+				M3 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "XF2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 715, 82.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "Lower12"
+}

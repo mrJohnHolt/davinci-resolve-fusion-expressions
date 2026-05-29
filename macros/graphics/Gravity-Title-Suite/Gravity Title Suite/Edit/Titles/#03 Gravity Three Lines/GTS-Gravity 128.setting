@@ -1,0 +1,671 @@
+{
+	Tools = ordered() {
+		GTS128 = GroupOperator {
+			Inputs = ordered() {
+				Input9 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "StyledText",
+					Name = "Upper Text",
+				},
+				Input10 = InstanceInput {
+					SourceOp = "IText2",
+					Source = "StyledText",
+					Name = "Middle Text",
+				},
+				Input11 = InstanceInput {
+					SourceOp = "iText3",
+					Source = "StyledText",
+					Name = "Lower Text",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Font",
+					ControlGroup = 1,
+					Name = "Upper/Middle Font",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Style",
+					ControlGroup = 1,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Red1Clone",
+					Name = "Upper/Middle Font Color",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Green1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Blue1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Alpha1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Size",
+					Default = 0.08,
+					Name = "Upper/Middle Text Size",
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+					Name = "Upper/Middle Tracking",
+				},
+				
+				Input12 = InstanceInput {
+					SourceOp = "iText3",
+					Source = "Font",
+					ControlGroup = 8,
+					Name = "Lower Font",
+				},
+				Input13 = InstanceInput {
+					SourceOp = "iText3",
+					Source = "Style",
+					ControlGroup = 8,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "iText3",
+					Source = "Red1Clone",
+					Name = "Lower Font Color",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "iText3",
+					Source = "Green1Clone",
+					ControlGroup = 9,
+					Default = 0,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "iText3",
+					Source = "Blue1Clone",
+					ControlGroup = 9,
+					Default = 0,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "iText3",
+					Source = "Size",
+					Default = 0.04,
+					Name = "Lower Text Size",
+				},
+				Input18 = InstanceInput {
+					SourceOp = "iText3",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+					Name = "Lower Tracking",
+				},
+				Input19 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Center",
+					Name = "Global Positioning",
+				},
+				Input20 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Size",
+					Default = 1,
+					Name = "Global Size",
+					
+				},
+				Input21 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Angle",
+					Default = 0,
+					Name = "Global Angle",
+				},
+			},
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "Path1",
+					Source = "Heading",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "Path2",
+					Source = "Heading",
+				},
+				Output3 = InstanceOutput {
+					SourceOp = "iText3Start",
+					Source = "Value",
+				},
+				Output4 = InstanceOutput {
+					SourceOp = "iText3End",
+					Source = "Value",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "GlobalPosition",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Text1 = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input {
+							SourceOp = "Path1",
+							Source = "Position",
+						},
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						StyledText = Input { Value = "VFXMOTION", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 660, 82.5 } },
+					UserControls = ordered() {
+						Label01 = {
+							LINKS_Name = "Label01",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 12,
+							INP_External = false,
+							INP_Passive = true,
+						},
+						StyledText = {
+							LINKS_Name = "Styled Text",
+							LINKID_DataType = "Text",
+							INPID_InputControl = "TextEditControl",
+							TEC_Lines = 1,
+							TEC_Wrap = false,
+							TEC_ReadOnly = false,
+						}
+					}
+				},
+				Path1 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path1Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0, Y = -0.1, RX = 0, RY = 0.05 },
+									{ Linear = true, LockY = true, X = 0, Y = 0.0500000000000001, LX = 0, LY = -0.05 }
+								}
+							},
+						},
+					},
+				},
+				Path1Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					KeyFrames = {
+						[0] = { 0, RH = { 25, 0 }, Flags = { LockedY = true } },
+						[30] = { 1, LH = { 20, 1 }, Flags = { LockedY = true } }
+					}
+				},
+				IText2 = TextPlus {
+					NameSet = true,
+					SourceOp = "Text1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						Layout = Input { },
+						Center = Input {
+							SourceOp = "Path2",
+							Source = "Position",
+						},
+						LayoutRotation = Input { },
+						Background = Input { },
+						TransformTransform = Input { },
+						TransformRotation = Input { },
+						TransformShear = Input { },
+						TransformSize = Input { },
+						Properties1 = Input { },
+						Softness1 = Input { },
+						Position1 = Input { },
+						Rotation1 = Input { },
+						Shear1 = Input { },
+						Size1 = Input { },
+						TextText = Input { },
+						AdvancedFontControls = Input { },
+						ClearManualKerningPlacementOnSelection = Input { },
+						ClearAllManualKerningPlacement = Input { },
+						Internal = Input { },
+						TabSpacing = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						StyledText = Input { Value = "PODCAST", }
+					},
+					ViewInfo = OperatorInfo { Pos = { 770, 82.5 } },
+					UserControls = ordered() {
+						StyledText = {
+							LINKS_Name = "Styled Text",
+							LINKID_DataType = "Text",
+							INPID_InputControl = "TextEditControl",
+							TEC_Lines = 1,
+							TEC_Wrap = false,
+							TEC_ReadOnly = false,
+						}
+					}
+				},
+				Path2 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path2Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0, Y = 0.0500000000000001, RX = 0, RY = -0.0333333333333333 },
+									{ Linear = true, LockY = true, X = 0, Y = -0.05, LX = 0, LY = 0.0333333333333333 }
+								}
+							},
+						},
+					},
+				},
+				Path2Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					KeyFrames = {
+						[0] = { 0, RH = { 25.15, 0 }, Flags = { LockedY = true } },
+						[30] = { 1, LH = { 20, 1 }, Flags = { LockedY = true } }
+					}
+				},
+				iText3 = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.5, 0.35 }, },
+						Green1 = Input { Value = 0, },
+						Blue1 = Input { Value = 0, },
+						StyledText = Input { Value = "Episode 01", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.04, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						Start = Input {
+							SourceOp = "iText3Start",
+							Source = "Value",
+						},
+						End = Input {
+							SourceOp = "iText3End",
+							Source = "Value",
+						},
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 935, 115.5 } },
+					UserControls = ordered() {
+						--StyleText Box Modifier
+						StyledText = {
+						TEC_ReadOnly = false, 
+						ICS_ControlPage = "Controls", 
+						LINKID_DataType = "Text", 
+						TEC_Wrap = false, 
+						INPID_InputControl = "TextEditControl", 
+						TEC_Lines = 1, 
+						LINKS_Name = "Main Text", 
+						INPS_DefaultText = "PlaceHolder",
+						INP_External = false,
+						INP_Passive = false,
+						ICD_Width = 1.0,
+						},
+						--End StyleText Box Modifier
+					}
+					
+				},
+				iText3Start = BezierSpline {
+					SplineColor = { Red = 232, Green = 6, Blue = 244 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 10, 0 } },
+						[30] = { 0, LH = { 20, 0 } }
+					}
+				},
+				iText3End = BezierSpline {
+					SplineColor = { Red = 72, Green = 233, Blue = 54 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 30.05, 0 } },
+						[30] = { 1, LH = { 20, 1 } }
+					}
+				},
+				GlobalPosition = Transform {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Dissolve1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 1320, 148.5 } },
+				},
+				Dissolve1 = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						Mix = Input { Expression = "iif((comp.RenderEnd-time)<(comp.RenderEnd/2),0,1)", },
+						Background = Input {
+							SourceOp = "TimeSpeed1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 1210, 181.5 } },
+				},
+				TimeSpeed1 = TimeSpeed {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						Speed = Input { Value = -1, },
+						Input = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 1210, 115.5 } },
+				},
+				M3 = Merge {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "TM3",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "iText3",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 935, 148.5 } },
+				},
+				TM3 = RectangleMask {
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						CapStyle = Input { Value = 2, },
+						WritePosition = Input { Value = 0.534, },
+						WriteLength = Input { Value = 0.49, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.5, 0.345794392523364 }, },
+						Width = Input {
+							Value = 0.169270833333333,
+							Expression = "((iText3.Output.DataWindow[3]-iText3.Output.DataWindow[1])/iText3.Output.Width) +WE",
+						},
+						Height = Input {
+							Value = 0.0944444444444444,
+							Expression = "((iText3.Output.DataWindow[4]-iText3.Output.DataWindow[2])/iText3.Output.Height)+HE",
+						},
+						WE = Input { Value = 0.05, },
+						HE = Input { Value = 0.05, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 935, 181.5 } },
+					UserControls = ordered() {
+						WE = {
+							INP_MaxAllowed = 1000000,
+							INP_Integer = false,
+							INPID_InputControl = "SliderControl",
+							INP_MaxScale = 0.100000001490116,
+							INP_Default = 0.0500000007450581,
+							INP_MinScale = 0,
+							INP_MinAllowed = -1000000,
+							LINKID_DataType = "Number",
+							ICS_ControlPage = "Controls",
+							LINKS_Name = "WE"
+						},
+						HE = {
+							INP_MaxAllowed = 1000000,
+							INP_Integer = false,
+							INPID_InputControl = "SliderControl",
+							INP_MaxScale = 0.100000001490116,
+							INP_Default = 0.0500000007450581,
+							INP_MinScale = 0,
+							INP_MinAllowed = -1000000,
+							LINKID_DataType = "Number",
+							ICS_ControlPage = "Controls",
+							LINKS_Name = "HE"
+						}
+					}
+				},
+				M2 = Merge {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "TM2",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "IText2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 770, 148.5 } },
+				},
+				M1 = Merge {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "TM1",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "Plate",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Text1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 660, 148.5 } },
+				},
+				TM2 = RectangleMask {
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						CapStyle = Input { Value = 2, },
+						WritePosition = Input { Value = 0.534, },
+						WriteLength = Input { Value = 0.49, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.5, 0.45 }, },
+						Width = Input {
+							Value = 0.213541666666667,
+							Expression = "((IText2.Output.DataWindow[3]-IText2.Output.DataWindow[1])/IText2.Output.Width) +WE",
+						},
+						Height = Input {
+							Value = 0.0638888888888889,
+							Expression = "((IText2.Output.DataWindow[4]-IText2.Output.DataWindow[2])/IText2.Output.Height)+HE",
+						},
+						WE = Input { Value = 0, },
+						HE = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 770, 214.5 } },
+					UserControls = ordered() {
+						WE = {
+							INP_MaxAllowed = 1000000,
+							INP_Integer = false,
+							INPID_InputControl = "SliderControl",
+							INP_MaxScale = 0.100000001490116,
+							INP_Default = 0.0500000007450581,
+							INP_MinScale = 0,
+							INP_MinAllowed = -1000000,
+							LINKID_DataType = "Number",
+							ICS_ControlPage = "Controls",
+							LINKS_Name = "WE"
+						},
+						HE = {
+							INP_MaxAllowed = 1000000,
+							INP_Integer = false,
+							INPID_InputControl = "SliderControl",
+							INP_MaxScale = 0.100000001490116,
+							INP_Default = 0.0500000007450581,
+							INP_MinScale = 0,
+							INP_MinAllowed = -1000000,
+							LINKID_DataType = "Number",
+							ICS_ControlPage = "Controls",
+							LINKS_Name = "HE"
+						}
+					}
+				},
+				TM1 = RectangleMask {
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						CapStyle = Input { Value = 2, },
+						WritePosition = Input { Value = 0.534, },
+						WriteLength = Input { Value = 0.49, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.5, 0.55 }, },
+						Width = Input {
+							Value = 0.283333333333333,
+							Expression = "((Text1.Output.DataWindow[3]-Text1.Output.DataWindow[1])/Text1.Output.Width) +WE",
+						},
+						Height = Input {
+							Value = 0.0638888888888889,
+							Expression = "((Text1.Output.DataWindow[4]-Text1.Output.DataWindow[2])/Text1.Output.Height)+HE",
+						},
+						WE = Input { Value = 0, },
+						HE = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 660, 214.5 } },
+					UserControls = ordered() {
+						WE = {
+							INP_MaxAllowed = 1000000,
+							INP_Integer = false,
+							INPID_InputControl = "SliderControl",
+							INP_MaxScale = 0.100000001490116,
+							INP_Default = 0.0500000007450581,
+							INP_MinScale = 0,
+							INP_MinAllowed = -1000000,
+							LINKID_DataType = "Number",
+							ICS_ControlPage = "Controls",
+							LINKS_Name = "WE"
+						},
+						HE = {
+							INP_MaxAllowed = 1000000,
+							INP_Integer = false,
+							INPID_InputControl = "SliderControl",
+							INP_MaxScale = 0.100000001490116,
+							INP_Default = 0.0500000007450581,
+							INP_MinScale = 0,
+							INP_MinAllowed = -1000000,
+							LINKID_DataType = "Number",
+							ICS_ControlPage = "Controls",
+							LINKS_Name = "HE"
+						}
+					}
+				},
+				Plate = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 148.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "GTS128"
+}

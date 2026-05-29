@@ -1,0 +1,570 @@
+{
+	Tools = ordered() {
+		BGLogoWall11 = GroupOperator {
+			Inputs = ordered() {
+				Input1 = InstanceInput {
+					SourceOp = "Loader1_1_1",
+					Source = "Clip",
+					Name = "Filename",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "TransformLogo",
+					Source = "Size",
+					Name = "Logo  Size",
+					Default = 0.77,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "TransformLogo",
+					Source = "Angle",
+					Name = "Logo Angle",
+					Default = 0,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "BrightnessContrast1_1_1",
+					Source = "Gain",
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "BrightnessContrast1_1_1",
+					Source = "Lift",
+					Default = 0,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "BrightnessContrast1_1_1",
+					Source = "Gamma",
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "BrightnessContrast1_1_1",
+					Source = "Contrast",
+					Default = 0,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "BrightnessContrast1_1_1",
+					Source = "Brightness",
+					Default = 0,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "BrightnessContrast1_1_1",
+					Source = "Saturation",
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "BrightnessContrast1_1_1",
+					Source = "Low",
+					ControlGroup = 10,
+					Default = 0,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "BrightnessContrast1_1_1",
+					Source = "High",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Move1",
+					Source = "Size",
+					Name = "Row Size",
+					Default = 0.19,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Move1",
+					Source = "Angle",
+					Name = "Movement Angle",
+					Default = 20.9,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "AnimCurves1_1_1",
+					Source = "Scale",
+					Name = "Speed",
+					Default = 0.255,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Publish2_1_1",
+					Source = "Value",
+					Name = "Offset Value",
+					Default = -0.25,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "SizeOverall",
+					Source = "Size",
+					Default = 1.5,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "Type",
+				},
+				Input18 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "TopLeftGreen",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "TopLeftBlue",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "TopLeftAlpha",
+					ControlGroup = 17,
+					Default = 1,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "TopRightSep",
+				},
+				Input23 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "TopRightRed",
+					Name = "Top Right",
+					ControlGroup = 19,
+					Default = 0,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "TopRightGreen",
+					ControlGroup = 19,
+					Default = 0,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "TopRightBlue",
+					ControlGroup = 19,
+					Default = 0,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "TopRightAlpha",
+					ControlGroup = 19,
+					Default = 1,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "BottomLeftSep",
+				},
+				Input28 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "BottomLeftRed",
+					Name = "Bottom Left",
+					ControlGroup = 21,
+					Default = 0,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "BottomLeftGreen",
+					ControlGroup = 21,
+					Default = 0,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "BottomLeftBlue",
+					ControlGroup = 21,
+					Default = 0,
+				},
+				Input31 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "BottomLeftAlpha",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input32 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "BottomRightSep",
+				},
+				Input33 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "BottomRightRed",
+					Name = "Bottom Right",
+					ControlGroup = 23,
+					Default = 0,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "BottomRightGreen",
+					ControlGroup = 23,
+					Default = 0,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "BottomRightBlue",
+					ControlGroup = 23,
+					Default = 0,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "BottomRightAlpha",
+					ControlGroup = 23,
+					Default = 1,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "GradientType",
+				},
+				Input38 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "Start",
+					DefaultX = 0,
+					DefaultY = 0.5,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "End",
+					DefaultX = 1,
+					DefaultY = 0.5,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "Gradient",
+				},
+				Input41 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "GradientInterpolationMethod",
+				},
+				Input42 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "Offset",
+					Default = 0,
+				},
+				Input43 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "Repeat",
+				},
+				Input44 = InstanceInput {
+					SourceOp = "Background1_2",
+					Source = "SubPixel",
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "SizeOverall",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Loader1_1_1 = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "H:\\MEINVIDEOSTUDIO\\CI\\mein video studio logo weiß.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 0,
+							Loop = 0,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 0
+						}
+					},
+					CtrlWShown = false,
+					Inputs = {
+						MissingFrames = Input { Value = 2, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3850, 1072.5 } },
+				},
+				TransformLogo = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Size = Input { Value = 0.77, },
+						Input = Input {
+							SourceOp = "Loader1_1_1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3850, 1105.5 } },
+				},
+				BrightnessContrast1_1_1 = BrightnessContrast {
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					Inputs = {
+						ClipBlack = Input { Value = 1, },
+						ClipWhite = Input { Value = 1, },
+						PreDividePostMultiply = Input { Value = 1, },
+						Input = Input {
+							SourceOp = "TransformLogo",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3850, 1138.5 } },
+				},
+				Move1 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Center = Input {
+							SourceOp = "Vector1_2_1",
+							Source = "Position",
+						},
+						Size = Input { Value = 0.19, },
+						Angle = Input { Value = 20.9, },
+						Edges = Input { Value = 1, },
+						Input = Input {
+							SourceOp = "Offset1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3960, 1270.5 } },
+				},
+				Vector1_2_1 = Vector {
+					Inputs = {
+						Distance = Input {
+							SourceOp = "AnimCurves1_1_1",
+							Source = "Value",
+						},
+						Angle = Input {
+							Value = 20.9,
+							Expression = "Move1.Angle",
+						},
+						ImageAspect = Input { Value = 1, },
+					},
+				},
+				AnimCurves1_1_1 = LUTLookup {
+					Inputs = {
+						Lookup = Input {
+							SourceOp = "AnimCurvesonVectoronMove1CenterLookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 0.255, },
+					},
+				},
+				AnimCurvesonVectoronMove1CenterLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				Move2 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Center = Input {
+							SourceOp = "Vector2_1_1",
+							Source = "Position",
+						},
+						Size = Input {
+							Value = 0.25,
+							Expression = "Move1.Size",
+						},
+						Angle = Input {
+							Value = 20.9,
+							Expression = "Move1.Angle",
+						},
+						Edges = Input { Value = 1, },
+						Input = Input {
+							SourceOp = "Offset2",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3740, 1270.5 } },
+				},
+				Vector2_1_1 = Vector {
+					CtrlWZoom = false,
+					Inputs = {
+						Distance = Input {
+							SourceOp = "AnimCurves2_1_1",
+							Source = "Value",
+						},
+						Angle = Input {
+							Value = 20.9,
+							Expression = "Move1.Angle",
+						},
+						ImageAspect = Input { Value = 1, },
+					},
+				},
+				AnimCurves2_1_1 = LUTLookup {
+					Inputs = {
+						Lookup = Input {
+							SourceOp = "AnimCurvesonVectoronMove2CenterLookup",
+							Source = "Value",
+						},
+						Scale = Input {
+							Value = -0.255,
+							Expression = "-AnimCurves1_1_1.Scale",
+						},
+					},
+				},
+				AnimCurvesonVectoronMove2CenterLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				Offset1 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Center = Input {
+							SourceOp = "Vector4_1_1",
+							Source = "Position",
+						},
+						Input = Input {
+							SourceOp = "Merge21",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3960, 1237.5 } },
+				},
+				Vector4_1_1 = Vector {
+					Inputs = {
+						Distance = Input {
+							SourceOp = "Publish2_1_1",
+							Source = "Value",
+						},
+						Angle = Input { Value = 90, },
+						ImageAspect = Input { Value = 1, },
+					},
+				},
+				Publish2_1_1 = PublishNumber {
+					Inputs = {
+						Value = Input { Value = -0.25, },
+					},
+				},
+				Offset2 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Center = Input {
+							SourceOp = "Vector5_1_1",
+							Source = "Position",
+						},
+						Input = Input {
+							SourceOp = "Merge21",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3740, 1237.5 } },
+				},
+				Vector5_1_1 = Vector {
+					Inputs = {
+						Distance = Input {
+							SourceOp = "Publish2_1_1",
+							Source = "Value",
+						},
+						Angle = Input { Value = -90, },
+						ImageAspect = Input { Value = 1, },
+					},
+				},
+				BackgroundAlpha = Background {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Width = Input {
+							Value = 1280,
+							Expression = "comp:GetPrefs(\"Comp.FrameFormat.Width\")",
+						},
+						Height = Input {
+							Value = 1280,
+							Expression = "comp:GetPrefs(\"Comp.FrameFormat.Width\")",
+						},
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3960, 1204.5 } },
+				},
+				Merge21 = Merge {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "BackgroundAlpha",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Resize1_1_1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3850, 1204.5 } },
+				},
+				Resize1_1_1 = BetterResize {
+					CtrlWShown = false,
+					Inputs = {
+						Width = Input {
+							Value = 1280,
+							Expression = "comp:GetPrefs(\"Comp.FrameFormat.Width\")",
+						},
+						Height = Input { Value = 613, },
+						KeepAspect = Input { Value = 1, },
+						HiQOnly = Input { Value = 0, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						Input = Input {
+							SourceOp = "BrightnessContrast1_1_1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3850, 1171.5 } },
+				},
+				Merge1 = Merge {
+					CtrlWShown = false,
+					Inputs = {
+						Background = Input {
+							SourceOp = "Move1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Move2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3850, 1336.5 } },
+				},
+				SizeOverall = Merge {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "Background1_2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+						Size = Input { Value = 1.5, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3850, 1402.5 } },
+				},
+				Background1_2 = Background {
+					CtrlWShown = false,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4015, 1402.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "BGLogoWall11"
+}

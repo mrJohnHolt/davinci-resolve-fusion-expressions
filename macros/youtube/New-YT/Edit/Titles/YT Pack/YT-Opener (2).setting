@@ -1,0 +1,1257 @@
+{
+	Tools = ordered() {
+		YTOpener = GroupOperator {
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "Path2",
+					Source = "Heading",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "Path3",
+					Source = "Heading",
+				},
+				Output3 = InstanceOutput {
+					SourceOp = "Path3_1",
+					Source = "Heading",
+				},
+				Output4 = InstanceOutput {
+					SourceOp = "Path4",
+					Source = "Heading",
+				},
+				Output5 = InstanceOutput {
+					SourceOp = "Path5",
+					Source = "Heading",
+				},
+				Output6 = InstanceOutput {
+					SourceOp = "Path5_1",
+					Source = "Heading",
+				},
+				Output7 = InstanceOutput {
+					SourceOp = "Path1",
+					Source = "Heading",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "Merge2",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				BG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -1100, -49.5 } },
+				},
+				Merge3 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Text1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -1045, 49.5 } },
+				},
+				Text1 = TextPlus {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle3",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						AngleZ = Input { Value = 0.7171871210726, },
+						Background = Input { Value = 0, },
+						Type1 = Input { Value = 2, },
+						ShadingGradient1 = Input {
+							Value = Gradient {
+								Colors = {
+									[0] = { 1, 0, 0, 1 },
+									[1] = { 1, 1, 1, 1 }
+								}
+							},
+						},
+						ShadingMappingAngle1 = Input {
+							SourceOp = "Text1ShadingMappingAngle",
+							Source = "Value",
+						},
+						ShadingMappingAspect1 = Input { Value = 0.491, },
+						ShadingMappingLevel1 = Input { Value = 0, },
+						StyledText = Input { Value = "NOW ON", },
+						Font = Input { Value = "Segoe UI", },
+						Style = Input { Value = "Regular", },
+						Size = Input { Value = 0.08, },
+						
+					
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -1045, 82.5 } },
+				},
+				Text1ShadingMappingAngle = BezierSpline {
+					SplineColor = { Red = 241, Green = 43, Blue = 85 },
+					NameSet = true,
+					KeyFrames = {
+						[27] = { 0, RH = { 37, -46.1 }, Flags = { Linear = true } },
+						[57] = { -138.3, LH = { 47, -92.2 }, Flags = { Linear = true } }
+					}
+				},
+				Text1Size = BezierSpline {
+					SplineColor = { Red = 225, Green = 0, Blue = 225 },
+					NameSet = true,
+					KeyFrames = {
+						[27] = { 0.08, RH = { 35.3333333333333, 0.12 }, Flags = { Linear = true } },
+						[52] = { 0.2, LH = { 43.6666666666667, 0.16 }, Flags = { Linear = true } }
+					}
+				},
+				Rectangle3 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Path2",
+							Source = "Position",
+						},
+						Width = Input {
+							SourceOp = "Rectangle3Width",
+							Source = "Value",
+						},
+						Height = Input {
+							SourceOp = "Rectangle3Height",
+							Source = "Value",
+						},
+						Angle = Input {
+							SourceOp = "Rectangle3Angle",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -1045, 148.5 } },
+				},
+				Path2 = PolyPath {
+					DrawMode = "InsertAndModify",
+					Inputs = {
+						ZRotation = Input { Value = -7.82852, },
+						Displacement = Input {
+							SourceOp = "Path2Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0, Y = 0, RX = 0, RY = 0 },
+									{ Linear = true, LockY = true, X = 0, Y = 0, LX = 0, LY = 0, RX = -0.141393012008951, RY = -0.0395400771897209 },
+									{ Linear = true, LockY = true, X = -0.424179036026854, Y = -0.118620231569163, LX = 0.141393012008951, LY = 0.0395400771897209, RX = 0.141233328875457, RY = 0.03455294849905 },
+									{ Linear = true, LockY = true, X = -0.000479049400482801, Y = -0.0149613860720127, LX = -0.141233328875457, LY = -0.03455294849905 }
+								}
+							},
+						},
+					},
+				},
+				Path2Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[23] = { 0, RH = { 35.3333333333333, 0 }, Flags = { Linear = true, LockedY = true } },
+						[60] = { 0, LH = { 47.6666666666667, 0 }, RH = { 62, 0.167475974188495 }, Flags = { Linear = true, LockedY = true } },
+						[66] = { 0.502427922565486, LH = { 64, 0.334951948376991 }, RH = { 69, 0.668285281710324 }, Flags = { Linear = true, LockedY = true } },
+						[75] = { 1, LH = { 72, 0.834142640855162 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				Rectangle3Width = BezierSpline {
+					SplineColor = { Red = 225, Green = 255, Blue = 0 },
+					NameSet = true,
+					KeyFrames = {
+						[23] = { 0.5, RH = { 35.3333333333333, 0.5 }, Flags = { Linear = true } },
+						[60] = { 0.5, LH = { 47.6666666666667, 0.5 }, RH = { 62, 0.645666666666667 }, Flags = { Linear = true } },
+						[66] = { 0.937, LH = { 64, 0.791333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				Rectangle3Height = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[23] = { 0.663665738054279, RH = { 26.3333333333333, 0.442443825369519 }, Flags = { Linear = true } },
+						[33] = { 0, LH = { 29.6666666666667, 0.22122191268476 }, RH = { 42, 0 }, Flags = { Linear = true } },
+						[60] = { 0, LH = { 51, 0 }, RH = { 62, 0 }, Flags = { Linear = true } },
+						[66] = { 0, LH = { 64, 0 }, RH = { 69, 0.333333333333333 }, Flags = { Linear = true } },
+						[75] = { 1, LH = { 72, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Rectangle3Angle = BezierSpline {
+					SplineColor = { Red = 14, Green = 221, Blue = 144 },
+					NameSet = true,
+					KeyFrames = {
+						[66] = { 123.4, Flags = { Linear = true } }
+					}
+				},
+				Paint1 = Paint {
+					Inputs = {
+						Input = Input {
+							SourceOp = "Merge3",
+							Source = "Output",
+						},
+						Paint = Input {
+							SourceOp = "PolylineStroke1",
+							Source = "Out",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -935, 49.5 } },
+				},
+				PolylineStroke1 = PolylineStroke {
+					Points = {
+					},
+					IsThreaded = false,
+					Brushes = { "SoftBrush" },
+					ApplyModes = { "PaintApplyColor" },
+					CtrlWZoom = false,
+					Inputs = {
+						["SoftBrush.Size"] = Input { Value = 0.003, },
+						ApplyControls = Input { Value = 0, },
+						StrokeControls = Input { Value = 1, },
+						StrokeAnimation = Input { Value = 4, },
+						WriteOnEnd = Input { Value = 0, },
+						Polyline = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, X = 0.0268032575805972, Y = 0.346345708322037, RX = -0.0810663758105699, RY = -0.147904709164139 },
+									{ Linear = true, X = -0.216395869851112, Y = -0.0973684191703796, LX = 0.0810663758105699, LY = 0.147904709164139 }
+								}
+							},
+						},
+					},
+				},
+				Merge4 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Paint1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Paint2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -825, 49.5 } },
+				},
+				Paint2 = Paint {
+					Inputs = {
+						Input = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Paint = Input {
+							SourceOp = "PolylineStroke2",
+							Source = "Out",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -880, -49.5 } },
+				},
+				PolylineStroke2 = PolylineStroke {
+					Points = {
+					},
+					IsThreaded = false,
+					Brushes = { "SoftBrush" },
+					ApplyModes = { "PaintApplyColor" },
+					CtrlWZoom = false,
+					Inputs = {
+						["SoftBrush.Size"] = Input { Value = 0.002, },
+						ApplyControls = Input { Value = 0, },
+						StrokeControls = Input { Value = 1, },
+						StrokeAnimation = Input { Value = 4, },
+						WriteOnEnd = Input { Value = 0, },
+						Polyline = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, X = -0.0952732638955292, Y = -0.43157893827087, RX = 0.0974281587513043, RY = 0.176708772761568 },
+									{ Linear = true, X = 0.197011212358384, Y = 0.0985473800138338, LX = -0.0974281587513043, LY = -0.176708772761568 }
+								}
+							},
+						},
+					},
+				},
+				Merge5 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge4",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Duplicate1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -715, 49.5 } },
+				},
+				Rectangle4 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Path3",
+							Source = "Position",
+						},
+						Height = Input { Value = 0.004, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -715, -82.5 } },
+				},
+				Path3 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path3Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0.767156116731518, Y = 0.1252900232019, RX = -0.51556420233463, RY = 0 },
+									{ Linear = true, LockY = true, X = -0.779536490272373, Y = 0.1252900232019, LX = 0.51556420233463, LY = 0 }
+								}
+							},
+						},
+					},
+				},
+				Path3Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[49] = { 0, RH = { 56, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[70] = { 1, LH = { 63, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				Rectangle5 = RectangleMask {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle4",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.0392561983471074, 0.600346020761245 }, },
+						Width = Input { Value = 0.3093385214008, },
+						Height = Input { Value = 1.198962, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -715, -49.5 } },
+				},
+				Duplicate1 = Fuse.Duplicate {
+					Inputs = {
+						Copies = Input { Value = 3, },
+						TimeOffset = Input { Value = -1, },
+						Center = Input { Value = { 0.504, 0.4815 }, },
+						RandomSeed = Input { Value = 26024, },
+						Background = Input {
+							SourceOp = "Background2",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -715, 16.5 } },
+				},
+				Background2 = Background {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle5",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Type = Input { Value = FuID { "Gradient" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+						Gradient = Input {
+							Value = Gradient {
+								Colors = {
+									[0] = { 1, 0, 0, 1 },
+									[1] = { 1, 1, 1, 1 }
+								}
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -715, -16.5 } },
+				},
+				Merge5_1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge5",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Duplicate1_1",
+							Source = "Output",
+						},
+						Center = Input { Value = { 0.5, 0.285467128027682 }, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, 49.5 } },
+				},
+				Duplicate1_1 = Fuse.Duplicate {
+					Inputs = {
+						Copies = Input { Value = 3, },
+						TimeOffset = Input { Value = -1, },
+						Center = Input { Value = { 0.504, 0.4815 }, },
+						RandomSeed = Input { Value = 26024, },
+						Background = Input {
+							SourceOp = "Background2_1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, 16.5 } },
+				},
+				Rectangle4_1 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Path3_1",
+							Source = "Position",
+						},
+						Height = Input { Value = 0.004, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, -82.5 } },
+				},
+				Path3_1 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path3_1Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0.767156116731518, Y = 0.1252900232019, RX = -0.51556420233463, RY = 0 },
+									{ Linear = true, LockY = true, X = -0.779536490272373, Y = 0.1252900232019, LX = 0.51556420233463, LY = 0 }
+								}
+							},
+						},
+					},
+				},
+				Path3_1Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[49] = { 1, RH = { 56, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } },
+						[70] = { 0, LH = { 63, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				Rectangle5_1 = RectangleMask {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle4_1",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 1, 0.600346020761245 }, },
+						Width = Input { Value = 0.3093385214008, },
+						Height = Input { Value = 1.198962, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, -49.5 } },
+				},
+				Background2_1 = Background {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle5_1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Type = Input { Value = FuID { "Gradient" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+						Gradient = Input {
+							Value = Gradient {
+								Colors = {
+									[0] = { 1, 0, 0, 1 },
+									[1] = { 1, 1, 1, 1 }
+								}
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, -16.5 } },
+				},
+				Merge6 = Merge {
+					Inputs = {
+						Blend = Input {
+							SourceOp = "Merge6Blend",
+							Source = "Value",
+						},
+						Background = Input {
+							SourceOp = "Merge5_1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Background3",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 49.5 } },
+				},
+				Merge6Blend = BezierSpline {
+					SplineColor = { Red = 205, Green = 205, Blue = 205 },
+					NameSet = true,
+					KeyFrames = {
+						[59] = { 0, RH = { 59.3333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+						[60] = { 1, LH = { 59.6666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Background3 = Background {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle6",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0.882, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 16.5 } },
+				},
+				Rectangle6 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						SoftEdge = Input { Value = 0.0189, },
+						BorderWidth = Input { Value = 0.006, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Path4",
+							Source = "Position",
+						},
+						Width = Input {
+							SourceOp = "Rectangle6Width",
+							Source = "Value",
+						},
+						Height = Input {
+							SourceOp = "Rectangle6Height",
+							Source = "Value",
+						},
+						Angle = Input { Value = 123.5, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, -16.5 } },
+				},
+				Path4 = PolyPath {
+					DrawMode = "InsertAndModify",
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path4Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = -0.698347097093409, Y = 0, RX = 0.472451790633609, RY = 0 },
+									{ Linear = true, LockY = true, X = 0.719008274807418, Y = 0, LX = -0.472451790633609, LY = 0, RX = 0.0041322314049587, RY = 0 },
+									{ Linear = true, LockY = true, X = 0.731404969022294, Y = 0, LX = -0.0041322314049587, LY = 0 }
+								}
+							},
+						},
+					},
+				},
+				Path4Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[62] = { 0, RH = { 68, 0.330443159922929 }, Flags = { Linear = true, LockedY = true } },
+						[80] = { 0.991329479768786, LH = { 74, 0.660886319845857 }, RH = { 91.6666666666667, 0.994219653179191 }, Flags = { Linear = true, LockedY = true } },
+						[115] = { 1, LH = { 103.333333333333, 0.997109826589595 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				Rectangle6Width = BezierSpline {
+					SplineColor = { Red = 225, Green = 255, Blue = 0 },
+					NameSet = true,
+					KeyFrames = {
+						[63] = { 0.7345, RH = { 68.6666666666667, 0.749733333333333 }, Flags = { Linear = true } },
+						[80] = { 0.7802, LH = { 74.3333333333333, 0.764966666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Rectangle6Height = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[63] = { 0.1016, RH = { 67.3333333333333, 0.0717666666666667 }, Flags = { Linear = true } },
+						[76] = { 0.0121, LH = { 71.6666666666667, 0.0419333333333333 }, RH = { 77.3333333333333, 0.00806666666666667 }, Flags = { Linear = true } },
+						[80] = { 0, LH = { 78.6666666666667, 0.00403333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				Merge7 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge6",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Duplicate2",
+							Source = "Output",
+						},
+						Angle = Input { Value = -13, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 49.5 } },
+				},
+				Duplicate2 = Fuse.Duplicate {
+					Inputs = {
+						Copies = Input { Value = 10, },
+						TimeOffset = Input { Value = 2, },
+						Angle = Input { Value = 36, },
+						RandomSeed = Input { Value = 26024, },
+						Background = Input {
+							SourceOp = "Background4",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, -16.5 } },
+				},
+				Background4 = Background {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Ellipse1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, -49.5 } },
+				},
+				Ellipse1 = EllipseMask {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle7",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Multiply" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input {
+							Value = 0.667584124321975,
+							Expression = "Height",
+						},
+						Height = Input {
+							SourceOp = "Ellipse1Height",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, -82.5 } },
+				},
+				Ellipse1Height = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[105] = { 0.2106, RH = { 111.666666666667, 0.362928041440658 }, Flags = { Linear = true } },
+						[125] = { 0.667584124321975, LH = { 118.333333333333, 0.515256082881317 }, Flags = { Linear = true } }
+					}
+				},
+				Rectangle7 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Path5",
+							Source = "Position",
+						},
+						Width = Input { Value = 0.1101, },
+						Height = Input { Value = 0.0038, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, -115.5 } },
+				},
+				Path5 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path5Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0, Y = 0, RX = 0.0716253443526171, RY = 0 },
+									{ Linear = true, LockY = true, X = 0.214876033057851, Y = 0, LX = -0.0716253443526171, LY = 0 }
+								}
+							},
+						},
+					},
+				},
+				Path5Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[94] = { 0, RH = { 97.3333333333333, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[104] = { 1, LH = { 100.666666666667, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				Duplicate2_1 = Fuse.Duplicate {
+					Inputs = {
+						Copies = Input { Value = 10, },
+						TimeOffset = Input { Value = 2, },
+						Angle = Input { Value = 36, },
+						RandomSeed = Input { Value = 26024, },
+						Background = Input {
+							SourceOp = "Background4_1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 16.5 } },
+				},
+				Rectangle7_1 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Path5_1",
+							Source = "Position",
+						},
+						Width = Input { Value = 0.1101, },
+						Height = Input { Value = 0.0038, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, -82.5 } },
+				},
+				Path5_1 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path5_1Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0, Y = 0, RX = 0.0716253443526171, RY = 0 },
+									{ Linear = true, LockY = true, X = 0.214876033057851, Y = 0, LX = -0.0716253443526171, LY = 0 }
+								}
+							},
+						},
+					},
+				},
+				Path5_1Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[94] = { 0, RH = { 97.3333333333333, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[104] = { 1, LH = { 100.666666666667, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				Ellipse1_1 = EllipseMask {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle7_1",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Multiply" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input {
+							Value = 0.62409007596815,
+							Expression = "Height",
+						},
+						Height = Input {
+							SourceOp = "Ellipse1_1Height",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, -49.5 } },
+				},
+				Ellipse1_1Height = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[105] = { 0.2106, RH = { 110, 0.348430025322717 }, Flags = { Linear = true } },
+						[120] = { 0.62409007596815, LH = { 115, 0.486260050645433 }, Flags = { Linear = true } }
+					}
+				},
+				Background4_1 = Background {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Ellipse1_1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, -16.5 } },
+				},
+				Merge8 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge7",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Duplicate2_1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 49.5 } },
+				},
+				Background7 = Background {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -110, 16.5 } },
+				},
+				Rectangle8 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input { Value = 0.15, },
+						Height = Input { Value = 0.181, },
+						CornerRadius = Input { Value = 0.638, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -110, -82.5 } },
+				},
+				Background5 = Background {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle8",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0.866, },
+						TopLeftGreen = Input { Value = 0.046764, },
+						TopLeftBlue = Input { Value = 0.046764, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -110, -49.5 } },
+				},
+				Merge9 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Background7",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Background5",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -110, -16.5 } },
+				},
+				Merge11 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge8",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge10",
+							Source = "Output",
+						},
+						Size = Input {
+							SourceOp = "Merge11Size",
+							Source = "Value",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 49.5 } },
+				},
+				Merge11Size = BezierSpline {
+					SplineColor = { Red = 225, Green = 0, Blue = 225 },
+					NameSet = true,
+					KeyFrames = {
+						[75] = { 0, RH = { 78.3333333333333, 0.2 }, Flags = { Linear = true } },
+						[85] = { 0.6, LH = { 81.6666666666667, 0.4 }, RH = { 87.3333333333333, 0.666666666666667 }, Flags = { Linear = true } },
+						[92] = { 0.8, LH = { 89.6666666666667, 0.733333333333333 }, RH = { 93.3333333333333, 0.766666666666667 }, Flags = { Linear = true } },
+						[96] = { 0.7, LH = { 94.6666666666667, 0.733333333333333 }, RH = { 97.3333333333333, 0.733333333333333 }, Flags = { Linear = true } },
+						[100] = { 0.8, LH = { 98.6666666666667, 0.766666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Merge10 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge9",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Background6",
+							Source = "Output",
+						},
+						Center = Input { Value = { 0.506, 0.5 }, },
+						Size = Input { Value = 0.08, },
+						Angle = Input { Value = -90, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, -16.5 } },
+				},
+				Background6 = Background {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Triangle1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, -49.5 } },
+				},
+				Triangle1 = TriangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, -82.5 } },
+				},
+				Text2 = TextPlus {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.5, 0.380668257756563 }, },
+						CharacterSpacing = Input { Value = 1.026, },
+						StyledText = Input { Value = "YouTube", },
+						Font = Input { Value = "Roboto Condensed", },
+						Style = Input { Value = "Bold", },
+						Size = Input {
+							SourceOp = "Text2Size",
+							Source = "Value",
+						},
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 16.5 } },
+				},
+				Text2Size = BezierSpline {
+					SplineColor = { Red = 225, Green = 0, Blue = 225 },
+					NameSet = true,
+					KeyFrames = {
+						[92] = { 0, RH = { 94.6666666666667, 0.0266666666666667 }, Flags = { Linear = true } },
+						[100] = { 0.08, LH = { 97.3333333333333, 0.0533333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				Merge12 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge11",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Text2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 49.5 } },
+				},
+				Diaganol = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 0.1960784313725, },
+						TopLeftBlue = Input { Value = 0.1960784313725, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 16.5 } },
+				},
+				Merge1 = Merge {
+					Inputs = {
+						Blend = Input {
+							SourceOp = "Merge1Blend",
+							Source = "Value",
+						},
+						Background = Input {
+							SourceOp = "Merge12",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Diaganol",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 49.5 } },
+				},
+				Merge1Blend = BezierSpline {
+					SplineColor = { Red = 205, Green = 205, Blue = 205 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+						[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Rectangle1 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						SoftEdge = Input { Value = 0.0157, },
+						BorderWidth = Input { Value = 0.016, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Path1",
+							Source = "Position",
+						},
+						Width = Input { Value = 1, },
+						Height = Input {
+							SourceOp = "Rectangle1Height",
+							Source = "Value",
+						},
+						Angle = Input { Value = 45, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, -16.5 } },
+				},
+				Path1 = PolyPath {
+					DrawMode = "InsertAndModify",
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path1Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = -0.536189069423929, Y = 0.534210526315789, RX = 0.351550960118168, RY = -0.351754385964912 },
+									{ Linear = true, LockY = true, X = 0.518463810930576, Y = -0.521052631578947, LX = -0.351550960118168, LY = 0.351754385964912 }
+								}
+							},
+						},
+					},
+				},
+				Path1Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 5, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[15] = { 1, LH = { 10, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				Rectangle1Height = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0.2, RH = { 5, 0.146666666666667 }, Flags = { Linear = true } },
+						[15] = { 0.04, LH = { 10, 0.0933333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				Rectangle2_1 = RectangleMask {
+					Inputs = {
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input {
+							SourceOp = "Rectangle2_1Width",
+							Source = "Value",
+						},
+						Height = Input {
+							SourceOp = "Rectangle2_1Height",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 115.5 } },
+				},
+				Rectangle2_1Width = BezierSpline {
+					SplineColor = { Red = 225, Green = 255, Blue = 0 },
+					NameSet = true,
+					KeyFrames = {
+						[20] = { 0, RH = { 22.3333333333333, 0.0950759128427667 }, Flags = { Linear = true } },
+						[27] = { 0.2852277385283, LH = { 24.6666666666667, 0.190151825685533 }, RH = { 31, 0.2852277385283 }, Flags = { Linear = true } },
+						[39] = { 0.2852277385283, LH = { 35, 0.2852277385283 }, RH = { 40.3333333333333, 0.331510357927611 }, Flags = { Linear = true } },
+						[43] = { 0.424075596726232, LH = { 41.6666666666667, 0.377792977326921 }, Flags = { Linear = true } }
+					}
+				},
+				Rectangle2_1Height = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[20] = { 0, RH = { 22.3333333333333, 0.16612464719978 }, Flags = { Linear = true } },
+						[27] = { 0.49837394159934, LH = { 24.6666666666667, 0.33224929439956 }, RH = { 31, 0.49837394159934 }, Flags = { Linear = true } },
+						[39] = { 0.49837394159934, LH = { 35, 0.49837394159934 }, RH = { 40.3333333333333, 0.582584467915129 }, Flags = { Linear = true } },
+						[43] = { 0.751005520546708, LH = { 41.6666666666667, 0.666794994230919 }, Flags = { Linear = true } }
+					}
+				},
+				Merge2 = Merge {
+					CtrlWZoom = false,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle2_1",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 49.5 } },
+				},
+				Transform1 = Transform {
+					Inputs = {
+						Size = Input {
+							SourceOp = "Transform1Size",
+							Source = "Value",
+						},
+						Input = Input {
+							SourceOp = "Background1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 16.5 } },
+				},
+				Transform1Size = BezierSpline {
+					SplineColor = { Red = 225, Green = 0, Blue = 225 },
+					NameSet = true,
+					KeyFrames = {
+						[11] = { 0, RH = { 15.6666666666667, 0.82 }, Flags = { Linear = true } },
+						[25] = { 2.46, LH = { 20.3333333333333, 1.64 }, Flags = { Linear = true } }
+					}
+				},
+				Background1 = Background {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle2",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 0.1960784313725, },
+						TopLeftBlue = Input { Value = 0.1960784313725, },
+						TopLeftAlpha = Input { Value = 0.6, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, -16.5 } },
+				},
+				Rectangle2 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Box" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input { Value = 0.1464856117177, },
+						Height = Input { Value = 0.2676408827466, },
+						Angle = Input {
+							SourceOp = "Rectangle2Angle",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, -49.5 } },
+				},
+				Rectangle2Angle = BezierSpline {
+					SplineColor = { Red = 14, Green = 221, Blue = 144 },
+					NameSet = true,
+					KeyFrames = {
+						[27] = { -45, RH = { 30.3333333333333, -30 }, Flags = { Linear = true } },
+						[37] = { 0, LH = { 33.6666666666667, -15 }, Flags = { Linear = true } }
+					}
+				}
+			},
+		}
+	},
+	ActiveTool = "YTOpener"
+}

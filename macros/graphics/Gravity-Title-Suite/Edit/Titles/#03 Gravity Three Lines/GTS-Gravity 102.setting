@@ -1,0 +1,743 @@
+{
+	Tools = ordered() {
+		GTS102 = GroupOperator {
+			Inputs = ordered() {
+				-- This code is for a label in the inspector
+				Label01 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label01", --Same as Label
+				Name = "Upper Text Controls", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input1 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "LineSpacingClone",
+					Default = 1,
+				},
+				-- Input11 = InstanceInput {
+				-- 	SourceOp = "Text2",
+				-- 	Source = "StyledText",
+				-- 	Expression = "Text1.StyledText.Value",
+				-- },
+				Input12 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "XTun",
+					MinScale = -0.0500000007451,
+					MaxScale = 0.0500000007451,
+					Default = -0.0391,
+					Name = "XAxis Fine Tuning",
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "YTun",
+					MinScale = -0.1000000014901,
+					MaxScale = 0.1000000014901,
+					Default = -0.073,
+					Name = "YAxis Fine Tuning",
+				},
+				Input14 = InstanceInput {
+					SourceOp = "XYPath1",
+					Source = "Center",
+					Name = "Text Positioning",
+				},
+				-- This code is for a label in the inspector
+				Label02 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label02", --Same as Label
+				Name = "Lower Text Controls", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input25 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "StyledText",
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Font",
+					ControlGroup = 11,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Style",
+					ControlGroup = 11,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 12,
+					Default = 1,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Green1Clone",
+					ControlGroup = 12,
+					Default = 1,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Blue1Clone",
+					ControlGroup = 12,
+					Default = 1,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Alpha1Clone",
+					ControlGroup = 12,
+					Default = 1,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Size",
+					Default = 0.0349,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "XTun",
+					Default = 0,
+					Name = "XAxis Fine Tuning",
+				},
+				Input24 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "YTun",
+					Default = 0,
+					Name = "YAxis Fine Tuning",
+				},
+				
+				Input26 = InstanceInput {
+					SourceOp = "XYPath2_1",
+					Source = "Center",
+					Name = "Text Positioning",
+				},
+				-- This code is for a label in the inspector
+				Label03 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label03", --Same as Label
+				Name = "Line Color", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input27 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 19,
+					Default = 1,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 19,
+					Default = 1,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 19,
+					Default = 1,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 19,
+					Default = 1,
+				},
+				-- This code is for a label in the inspector
+				Label04 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label04", --Same as Label
+				Name = "Global Position", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input31 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Center",
+				},
+				Input32 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Size",
+					Default = 1,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "XYPath1",
+					Source = "Heading",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "XYPath2_1",
+					Source = "Heading",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "GlobalPosition",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Text1 = TextPlus {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						Label01 = Input { Value = 0, },
+						StyledText = Input { Value = "We Can Offer\nFree Support.", },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 16.5 } },
+					UserControls = ordered() { 
+						Label01 = { 
+							LBLC_DropDownButton = true, 
+							INP_Integer = false, 
+							INP_External = false, 
+							LINKID_DataType = "Number", 
+							LBLC_NumInputs = 13, 
+							INP_Passive = true, 
+							INPID_InputControl = "LabelControl", LINKS_Name = "Label01", 
+						}, 
+						StyledText = { 
+							TEC_ReadOnly = false, 
+							LINKID_DataType = "Text", 
+							LINKS_Name = "Styled Text", 
+							INPID_InputControl = "TextEditControl", TEC_Lines = 2, 
+							TEC_Wrap = true, 
+						},
+						--This is the code for the label inside the node
+						Label02 = { --must match label in inspector section
+						INP_Integer = false,
+						LBLC_DropDownButton = true, --true = drop down, false = label
+						LINKID_DataType = "Number",
+						LBLC_NumInputs = 12,--No of controls from the macro editor
+						INP_External = false,
+						INPID_InputControl = "LabelControl",
+						LINKS_Name = "Label02",
+						},
+						--This is the code for the label inside the node
+						Label03 = { --must match label in inspector section
+						INP_Integer = false,
+						LBLC_DropDownButton = true, --true = drop down, false = label
+						LINKID_DataType = "Number",
+						LBLC_NumInputs = 4,--No of controls from the macro editor
+						INP_External = false,
+						INPID_InputControl = "LabelControl",
+						LINKS_Name = "Label03",
+						},
+						--This is the code for the label inside the node
+						Label04 = { --must match label in inspector section
+						INP_Integer = false,
+						LBLC_DropDownButton = true, --true = drop down, false = label
+						LINKID_DataType = "Number",
+						LBLC_NumInputs = 4,--No of controls from the macro editor
+						INP_External = false,
+						INPID_InputControl = "LabelControl",
+						LINKS_Name = "Label04",
+						},
+						
+					}
+				},
+				Text2 = TextPlus {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						},
+					},
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input {
+							SourceOp = "XYPath1",
+							Source = "Value",
+						},
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = -1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						Start = Input {
+							SourceOp = "Text2Start",
+							Source = "Value",
+						},
+						End = Input {
+							SourceOp = "Text2End",
+							Source = "Value",
+						},
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						StyledText = Input {
+							Value = "We Can Offer\nFree Support.",
+							Expression = "Text1.StyledText.Value",
+						},
+						XTun = Input { Value = -0.0391, },
+						YTun = Input { Value = -0.073, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 49.5 } },
+					UserControls = ordered() { StyledText = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "Styled Text", INPID_InputControl = "TextEditControl", TEC_Lines = 2, TEC_Wrap = false, }, XTun = {
+							LINKS_Name = "XTun",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "SliderControl",
+							INP_Default = 0,
+							INP_Integer = false,
+							INP_MinScale = -0.0500000007450581,
+							INP_MaxScale = 0.0500000007450581,
+							INP_MinAllowed = -1000000,
+							INP_MaxAllowed = 1000000,
+							ICD_Center = 0,
+						}, YTun = {
+							LINKS_Name = "YTun",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "SliderControl",
+							INP_Default = 0,
+							INP_Integer = false,
+							INP_MinScale = -0.100000001490116,
+							INP_MaxScale = 0.100000001490116,
+							INP_MinAllowed = -1000000,
+							INP_MaxAllowed = 1000000,
+							ICD_Center = 0,
+						} }
+				},
+				XYPath1 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CtrlWZoom = false,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						},
+					},
+					Inputs = {
+						X = Input {
+							Value = 0.284441666666667,
+							Expression = "(Rectangle1.Center.X-(Rectangle1.Width/2))+Text2.XTun ",
+						},
+						Y = Input {
+							Value = 0.577462962962963,
+							Expression = " (Rectangle1.Center.Y+(Rectangle1.Height/2))+Text2.YTun",
+						},
+					},
+				},
+				Text2Start = BezierSpline {
+					SplineColor = { Red = 232, Green = 6, Blue = 244 },
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					KeyFrames = {
+						[1] = { 0, RH = { 12.3333333333333, 0 }, Flags = { Linear = true } },
+						[35] = { 0, LH = { 23.6666666666667, 0 }, Flags = { Linear = true } }
+					}
+				},
+				Text2End = BezierSpline {
+					SplineColor = { Red = 72, Green = 233, Blue = 54 },
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					KeyFrames = {
+						[1] = { 0, RH = { 12.3333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+						[35] = { 1, LH = { 23.6666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Text3 = TextPlus {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input {
+							SourceOp = "XYPath2_1",
+							Source = "Value",
+						},
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.0349, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = -1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						Start = Input {
+							SourceOp = "Text3Start",
+							Source = "Value",
+						},
+						End = Input {
+							SourceOp = "Text3End",
+							Source = "Value",
+						},
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						StyledText = Input { Value = "vfxmotion.co.uk", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 49.5 } },
+					UserControls = ordered() { XTun = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0, INP_MinScale = -1, INP_MinAllowed = -1000000, LINKID_DataType = "Number", LINKS_Name = "XTun", }, YTun = { INP_Integer = false, LINKID_DataType = "Number", INP_Default = 0, INP_MinScale = -1, INPID_InputControl = "SliderControl", LINKS_Name = "YTun", }, StyledText = {
+							LINKS_Name = "Styled Text",
+							LINKID_DataType = "Text",
+							INPID_InputControl = "TextEditControl",
+							TEC_Lines = 1,
+							TEC_Wrap = false,
+							TEC_ReadOnly = false,
+						} }
+				},
+				XYPath2_1 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					Inputs = {
+						X = Input {
+							Value = 0.323541666666667,
+							Expression = "(Rectangle1.Center.X-(Rectangle1.Width/2))",
+						},
+						Y = Input {
+							Value = 0.349537037037037,
+							Expression = " (Rectangle1.Center.Y-(Rectangle1.Height/2))+Text3.YTun",
+						},
+						Center = Input { Value = { 0.47, 0.5 }, },
+					},
+				},
+				Text3Start = BezierSpline {
+					SplineColor = { Red = 232, Green = 6, Blue = 244 },
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					KeyFrames = {
+						[1] = { 0, RH = { 4, 0 }, Flags = { Linear = true } },
+						[10] = { 0, LH = { 7, 0 }, Flags = { Linear = true } }
+					}
+				},
+				Text3End = BezierSpline {
+					SplineColor = { Red = 72, Green = 233, Blue = 54 },
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					KeyFrames = {
+						[1] = { 0, RH = { 4, 0.333333333333333 }, Flags = { Linear = true } },
+						[10] = { 1, LH = { 7, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				LineColor = Background {
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 49.5 } },
+				},
+				GlobalPosition = Transform {
+					CtrlWZoom = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					Inputs = {
+						Input = Input {
+							SourceOp = "FontsSize",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 115.5 } },
+				},
+				XF3 = Transform {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						Input = Input {
+							SourceOp = "Text2",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 82.5 } },
+				},
+				FontsSize = Transform {
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						},
+					},
+					Inputs = {
+						Input = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 115.5 } },
+				},
+				Rectangle1 = RectangleMask {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.005, },
+						Solid = Input { Value = 0, },
+						CapStyle = Input { Value = 0, },
+						WritePosition = Input { Value = 0.465, },
+						WriteLength = Input {
+							SourceOp = "Rectangle1Length",
+							Source = "Value",
+						},
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input {
+							Value = 0.352916666666667,
+							Expression = "((Text1.Output.DataWindow[3]-Text1.Output.DataWindow[1])/Text1.Output.Width) +WE",
+						},
+						Height = Input {
+							Value = 0.300925925925926,
+							Expression = "((Text1.Output.DataWindow[4]-Text1.Output.DataWindow[2])/Text1.Output.Height)+HE",
+						},
+						WE = Input { Value = 0.0425, },
+						HE = Input { Value = 0.1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 49.5 } },
+					UserControls = ordered() { WE = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 0.100000001490116, INP_Default = 0.0500000007450581, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "WE" }, HE = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 0.100000001490116, INP_Default = 0.0500000007450581, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "HE" } }
+				},
+				Rectangle1Length = BezierSpline {
+					SplineColor = { Red = 141, Green = 167, Blue = 243 },
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					KeyFrames = {
+						[0] = { 0, RH = { 15.2183333333333, 0 } },
+						[23] = { 1, LH = { -0.153333333333332, 1 } }
+					}
+				},
+				M3 = Merge {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "XF3",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 115.5 } },
+				},
+				Plate = Background {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 115.5 } },
+				},
+				XF1 = Transform {
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						Size = Input { Value = 1.286, },
+						Input = Input {
+							SourceOp = "LineColor",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 82.5 } },
+				},
+				XF2 = Transform {
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						Input = Input {
+							SourceOp = "Text3",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 82.5 } },
+				},
+				M1 = Merge {
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						Background = Input {
+							SourceOp = "Plate",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "XF1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 115.5 } },
+				},
+				M2 = Merge {
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "XF2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 115.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "GTS102"
+}

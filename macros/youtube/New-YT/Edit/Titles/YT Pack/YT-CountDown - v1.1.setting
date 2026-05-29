@@ -1,0 +1,147 @@
+{
+	Tools = ordered() {
+		YtCountDown = MacroOperator {
+			Inputs = ordered() {
+				Input1 = InstanceInput {
+					SourceOp = "CountDown",
+					Source = "Font",
+					ControlGroup = 1,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "CountDown",
+					Source = "Style",
+					ControlGroup = 1,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "CountDown",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "CountDown",
+					Source = "Green1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "CountDown",
+					Source = "Blue1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "CountDown",
+					Source = "Alpha1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "CountDown",
+					Source = "Size",
+					Default = 0.25,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "CountDown",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "CountDown",
+					Source = "Center",
+					Name = "Position Timer",
+				},
+				Input10 = InstanceInput {
+					SourceOp = "CountDown",
+					Source = "FPS",
+					Name = "Enter Timeline FPS",
+					Default = 30,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "CountDown",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				CountDown = TextPlus {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						StyledText = Input {
+							SourceOp = "TextTimer1",
+							Source = "Time",
+						},
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.25, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						CommentsNest = Input { Value = 0, },
+						T1 = Input {
+							Value = 30,
+							Expression = "FPS",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 605, 115.5 } },
+					UserControls = ordered() {
+						MainText = {
+							INP_Integer = false,
+							LBLC_DropDownButton = false,
+							LINKID_DataType = "Number",
+							INP_External = false,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "MainText",
+						},
+						T1 = {
+							LINKS_Name = "T1",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Integer = false,
+							CBC_TriState = false,
+						},
+						FPS = {
+							LINKS_Name = "FPS",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "SliderControl",
+							INP_Default = 30,
+							INP_Integer = false,
+							INP_MaxScale = 60,
+						}
+					}
+				},
+				TextTimer1 = TextTimer {
+					CtrlWZoom = false,
+					Inputs = {
+						Mode = Input { Value = 1, },
+						HoursOn = Input { Value = 0, },
+						Mins = Input {
+							Value = 0,
+							Expression = "((comp.RenderEnd-time)/(CountDown.T1))/60",
+						},
+						Secs = Input {
+							Value = 5,
+							Expression = "(comp.RenderEnd-time)/(CountDown.T1)-(Mins*60)",
+						},
+					},
+				}
+			},
+		}
+	},
+	ActiveTool = "YtCountDown"
+}

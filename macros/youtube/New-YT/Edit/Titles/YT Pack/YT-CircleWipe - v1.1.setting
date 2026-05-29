@@ -1,0 +1,926 @@
+{
+	Tools = ordered() {
+		YTCircleWipe = GroupOperator {
+			CustomData = { HelpPage = "https://resolveassets.co.uk/knowledge-base/",},
+		
+			Inputs = ordered() {
+					-- label instance
+			MainText = InstanceInput {
+				SourceOp = "MainText",
+				Source = "MainText",
+			},
+		-- end of label instance
+				Input1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Size",
+					Default = 0.1201,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Center",
+					Name ="Text Position"
+				},
+				-- label instance
+			BGColor = InstanceInput {
+				SourceOp = "BGColor",
+				Source = "BGColor",
+			},
+		-- end of label instance
+				Input11 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				-- label instance
+			OutterRing = InstanceInput {
+				SourceOp = "OutterRing",
+				Source = "OutterRing",
+			},
+		-- end of label instance
+				Input15 = InstanceInput {
+					SourceOp = "OutterRing",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 8,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "OutterRing",
+					Source = "TopLeftGreen",
+					ControlGroup = 8,
+					Default = 1,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "OutterRing",
+					Source = "TopLeftBlue",
+					ControlGroup = 8,
+					Default = 1,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "OutterRing",
+					Source = "TopLeftAlpha",
+					ControlGroup = 8,
+					Default = 1,
+				},
+				-- label instance
+			InnerCircle = InstanceInput {
+				SourceOp = "InnerCircle",
+				Source = "InnerCircle",
+			},
+		-- end of label instance
+				Input19 = InstanceInput {
+					SourceOp = "InnerCircle",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 9,
+					Default = 0.5490196078431,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "InnerCircle",
+					Source = "TopLeftGreen",
+					ControlGroup = 9,
+					Default = 0,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "InnerCircle",
+					Source = "TopLeftBlue",
+					ControlGroup = 9,
+					Default = 0,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "InnerCircle",
+					Source = "TopLeftAlpha",
+					ControlGroup = 9,
+					Default = 0.5,
+				},
+				-- label instance
+			Wipe = InstanceInput {
+				SourceOp = "Wipe",
+				Source = "Wipe",
+			},
+		-- end of label instance
+				Input23 = InstanceInput {
+					SourceOp = "Wipe",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 10,
+					Default = 0.5490196078431,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "Wipe",
+					Source = "TopLeftGreen",
+					ControlGroup = 10,
+					Default = 0,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "Wipe",
+					Source = "TopLeftBlue",
+					ControlGroup = 10,
+					Default = 0,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "Wipe",
+					Source = "TopLeftAlpha",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Comments = Input { Value = "Title made by resolveassets.co.uk", },
+			},
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "WMask1Height",
+					Source = "Value",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "Polygon1Polyline",
+					Source = "Value",
+				},
+				Output3 = InstanceOutput {
+					SourceOp = "T1Angle",
+					Source = "Value",
+				},
+				Output4 = InstanceOutput {
+					SourceOp = "M1Blend",
+					Source = "Value",
+				},
+				Output5 = InstanceOutput {
+					SourceOp = "WMask2Height",
+					Source = "Value",
+				},
+				Output6 = InstanceOutput {
+					SourceOp = "M2Blend",
+					Source = "Value",
+				},
+				Output7 = InstanceOutput {
+					SourceOp = "M3Blend",
+					Source = "Value",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "M6",
+					Source = "Output",
+				},
+				Output8 = InstanceOutput {
+					SourceOp = "T4Size",
+					Source = "Value",
+				},
+				Output9 = InstanceOutput {
+					SourceOp = "T4Angle",
+					Source = "Value",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				MainText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.5, 0.159459459459459 }, },
+						StyledText = Input { Value = "Subscribe", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Regular", },
+						Size = Input { Value = 0.08, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3740, 280.5 } },
+					UserControls = ordered() {
+						MainText = {
+							LINKS_Name = "MAIN TEXT",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 10,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				BGColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Polygon1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4180, 247.5 } },
+					UserControls = ordered() {
+						BGColor = {
+							LINKS_Name = "BACKGROUND COLOR",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 4,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				OutterRing = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "ORMask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4070, 280.5 } },
+					UserControls = ordered() {
+						OutterRing = {
+							LINKS_Name = "BORDER COLOR",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 4,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				InnerCircle = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "ICMask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0.5490196078431, },
+						TopLeftAlpha = Input { Value = 0.5, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3960, 280.5 } },
+					UserControls = ordered() {
+						InnerCircle = {
+							LINKS_Name = "INNER CIRCLE COLOR",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 4,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				Wipe = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "WMask2",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0.5490196078431, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4125, 379.5 } },
+					UserControls = ordered() {
+						Wipe = {
+							LINKS_Name = "WIPE COLOR",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 4,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				WMask1 = EllipseMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.5, 0.0108108108108108 }, },
+						Width = Input {
+							Value = 2,
+							Expression = "Height",
+						},
+						Height = Input {
+							SourceOp = "WMask1Height",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -4345, 379.5 } },
+				},
+				WMask1Height = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 10, 0.666666666666667 }, Flags = { Linear = true } },
+						[30] = { 2, LH = { 20, 1.33333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				BG2 = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4290, 346.5 } },
+				},
+				Circles = GroupOperator {
+					NameSet = true,
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Polygon1",
+							Source = "Mask",
+						}
+					},
+					ViewInfo = GroupInfo { Pos = { -4180, 214.5 } },
+					Tools = ordered() {
+						Polygon1 = PolylineMask {
+							DrawMode = "InsertAndModify",
+							DrawMode2 = "InsertAndModify",
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Ellipse1_3",
+									Source = "Mask",
+								},
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								PaintMode = Input { Value = FuID { "Subtract" }, },
+								Invert = Input { Value = 1, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Polyline = Input {
+									SourceOp = "Polygon1Polyline",
+									Source = "Value",
+								},
+								Polyline2 = Input {
+									Value = Polyline {
+									},
+									Disabled = true,
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -4180, 214.5 } },
+						},
+						Ellipse1_3 = EllipseMask {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Ellipse1_2",
+									Source = "Mask",
+								},
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								BorderWidth = Input { Value = 0.002, },
+								Solid = Input { Value = 0, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Width = Input { Value = 0.4220398332515, },
+								Height = Input { Value = 0.4220398332515, },
+							},
+							ViewInfo = OperatorInfo { Pos = { -4180, 181.5 } },
+						},
+						Ellipse1_2 = EllipseMask {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Ellipse1_1",
+									Source = "Mask",
+								},
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								BorderWidth = Input { Value = 0.003, },
+								Solid = Input { Value = 0, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Width = Input { Value = 0.4701610596436, },
+								Height = Input { Value = 0.4701610596436, },
+							},
+							ViewInfo = OperatorInfo { Pos = { -4180, 148.5 } },
+						},
+						Ellipse1_1 = EllipseMask {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Ellipse1",
+									Source = "Mask",
+								},
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								PaintMode = Input { Value = FuID { "Subtract" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Width = Input { Expression = "Height", },
+							},
+							ViewInfo = OperatorInfo { Pos = { -4180, 115.5 } },
+						},
+						Ellipse1 = EllipseMask {
+							CtrlWShown = false,
+							Inputs = {
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								BorderWidth = Input { Value = 0.005, },
+								Solid = Input { Value = 0, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+							},
+							ViewInfo = OperatorInfo { Pos = { -4180, 82.5 } },
+						}
+					},
+				},
+				Polygon1Polyline = BezierSpline {
+					SplineColor = { Red = 173, Green = 255, Blue = 47 },
+					NameSet = true,
+					KeyFrames = {
+						[49] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+								Closed = true,
+								Points = {
+									{ Linear = true, X = -0.25074627995491, Y = 0.282493382692337, LX = 0.0412935342213408, LY = -0.0778072554911268, RX = -0.0139303444926419, RY = -0.0901856810565969 },
+									{ Linear = true, X = -0.292537301778793, Y = 0.0119363395497203, LX = 0.0139303444926419, LY = 0.0901856810565969, RX = 0.0552238748293018, RY = 0.0123784255564121 },
+									{ Linear = true, X = -0.126865677290888, Y = 0.0490716162189565, LX = -0.0552238748293018, LY = -0.0123784255564121, RX = -0.0412935342213408, RY = 0.0778072554911268 }
+								}
+							} }
+					}
+				},
+				D1 = Fuse.Duplicate {
+					NameSet = true,
+					Inputs = {
+						Copies = Input { Value = 6, },
+						Angle = Input { Value = -60.8, },
+						RandomSeed = Input { Value = 26024, },
+						Background = Input {
+							SourceOp = "BGColor",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -4180, 280.5 } },
+				},
+				T1 = Transform {
+					NameSet = true,
+					Inputs = {
+						Center = Input { Value = { 0.5, 0.01 }, },
+						Size = Input { Value = 1.2, },
+						Angle = Input {
+							SourceOp = "T1Angle",
+							Source = "Value",
+						},
+						Input = Input {
+							SourceOp = "D1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -4180, 313.5 } },
+				},
+				T1Angle = BezierSpline {
+					SplineColor = { Red = 14, Green = 221, Blue = 144 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 63.3333333333333, 60 }, Flags = { Linear = true, Loop = true } },
+						[190] = { 180, LH = { 126.666666666667, 120 }, Flags = { Linear = true, Loop = true } }
+					}
+				},
+				M1 = Merge {
+					NameSet = true,
+					Inputs = {
+						Blend = Input {
+							SourceOp = "M1Blend",
+							Source = "Value",
+						},
+						Background = Input {
+							SourceOp = "BG2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "T1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4180, 346.5 } },
+				},
+				M1Blend = BezierSpline {
+					SplineColor = { Red = 205, Green = 205, Blue = 205 },
+					NameSet = true,
+					KeyFrames = {
+						[10] = { 0, RH = { 11.6666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[15] = { 1, LH = { 13.3333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				WMask2 = EllipseMask {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "WMask1",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.5, 0.0108108108108108 }, },
+						Width = Input {
+							Value = 2,
+							Expression = "Height",
+						},
+						Height = Input {
+							SourceOp = "WMask2Height",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -4235, 379.5 } },
+				},
+				WMask2Height = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 5, 0 }, Flags = { Linear = true } },
+						[15] = { 0, LH = { 10, 0 }, RH = { 20, 0.666666666666667 }, Flags = { Linear = true } },
+						[30] = { 2, LH = { 25, 1.33333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				BG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4235, 412.5 } },
+				},
+				M5 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Wipe",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4125, 412.5 } },
+				},
+				M2 = Merge {
+					NameSet = true,
+					Inputs = {
+						Blend = Input {
+							SourceOp = "M2Blend",
+							Source = "Value",
+						},
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "T2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4070, 346.5 } },
+				},
+				M2Blend = BezierSpline {
+					SplineColor = { Red = 205, Green = 205, Blue = 205 },
+					NameSet = true,
+					KeyFrames = {
+						[10] = { 0, RH = { 11.6666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[15] = { 1, LH = { 13.3333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				T2 = Transform {
+					NameSet = true,
+					Inputs = {
+						Center = Input { Value = { 0.5, 0.012 }, },
+						Size = Input { Value = 1.3, },
+						Input = Input {
+							SourceOp = "OutterRing",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -4070, 313.5 } },
+				},
+				ORMask = EllipseMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.003, },
+						Solid = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4070, 247.5 } },
+				},
+				ICMask = EllipseMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.5030395136778, 0.01 }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3960, 247.5 } },
+				},
+				T3 = Transform {
+					NameSet = true,
+					Inputs = {
+						Center = Input { Value = { 0.5, 0.402702702702703 }, },
+						Size = Input { Value = 0.8, },
+						Input = Input {
+							SourceOp = "InnerCircle",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3960, 313.5 } },
+				},
+				M3 = Merge {
+					NameSet = true,
+					Inputs = {
+						Blend = Input {
+							SourceOp = "M3Blend",
+							Source = "Value",
+						},
+						Background = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "T3",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3960, 346.5 } },
+				},
+				M3Blend = BezierSpline {
+					SplineColor = { Red = 205, Green = 205, Blue = 205 },
+					NameSet = true,
+					KeyFrames = {
+						[10] = { 0, RH = { 11.6666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[15] = { 1, LH = { 13.3333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				M4 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "M5",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3850, 346.5 } },
+				},
+				M6 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M4",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "T4",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3740, 346.5 } },
+				},
+				T4 = Transform {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Size = Input {
+							SourceOp = "T4Size",
+							Source = "Value",
+						},
+						Angle = Input {
+							SourceOp = "T4Angle",
+							Source = "Value",
+						},
+						Input = Input {
+							SourceOp = "MainText",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3740, 313.5 } },
+				},
+				T4Size = BezierSpline {
+					SplineColor = { Red = 225, Green = 0, Blue = 225 },
+					NameSet = true,
+					KeyFrames = {
+						[22] = { 0, RH = { 22.3333333333333, 0.00157552083333333 }, Flags = { Linear = true } },
+						[23] = { 0.0047265625, LH = { 22.6666666666667, 0.00315104166666667 }, RH = { 23.3333333333333, 0.009453125 }, Flags = { Linear = true } },
+						[24] = { 0.01890625, LH = { 23.6666666666667, 0.0141796875 }, RH = { 24.3333333333333, 0.0267838541666667 }, Flags = { Linear = true } },
+						[25] = { 0.0425390625, LH = { 24.6666666666667, 0.0346614583333333 }, RH = { 25.3333333333333, 0.0535677083333333 }, Flags = { Linear = true } },
+						[26] = { 0.075625, LH = { 25.6666666666667, 0.0645963541666667 }, RH = { 26.3333333333333, 0.0898046875 }, Flags = { Linear = true } },
+						[27] = { 0.1181640625, LH = { 26.6666666666667, 0.103984375 }, RH = { 27.3333333333333, 0.135494791666667 }, Flags = { Linear = true } },
+						[28] = { 0.17015625, LH = { 27.6666666666667, 0.152825520833333 }, RH = { 28.3333333333333, 0.190638020833333 }, Flags = { Linear = true } },
+						[29] = { 0.2316015625, LH = { 28.6666666666667, 0.211119791666667 }, RH = { 29.3333333333333, 0.255234375 }, Flags = { Linear = true } },
+						[30] = { 0.3025, LH = { 29.6666666666667, 0.2788671875 }, RH = { 30.3333333333333, 0.329283854166667 }, Flags = { Linear = true } },
+						[31] = { 0.3828515625, LH = { 30.6666666666667, 0.356067708333333 }, RH = { 31.3333333333333, 0.412786458333333 }, Flags = { Linear = true } },
+						[32] = { 0.47265625, LH = { 31.6666666666667, 0.442721354166667 }, RH = { 32.3333333333333, 0.5057421875 }, Flags = { Linear = true } },
+						[33] = { 0.5719140625, LH = { 32.6666666666667, 0.538828125 }, RH = { 33.3333333333333, 0.608151041666667 }, Flags = { Linear = true } },
+						[34] = { 0.680625, LH = { 33.6666666666667, 0.644388020833333 }, RH = { 34.3333333333333, 0.720013020833333 }, Flags = { Linear = true } },
+						[35] = { 0.7987890625, LH = { 34.6666666666667, 0.759401041666667 }, RH = { 35.3333333333333, 0.841328125 }, Flags = { Linear = true } },
+						[36] = { 0.92640625, LH = { 35.6666666666667, 0.8838671875 }, RH = { 36.3333333333333, 0.940846354166667 }, Flags = { Linear = true } },
+						[37] = { 0.9697265625, LH = { 36.6666666666667, 0.955286458333333 }, RH = { 37.3333333333333, 0.949817708333333 }, Flags = { Linear = true } },
+						[38] = { 0.91, LH = { 37.6666666666667, 0.929908854166666 }, RH = { 38.3333333333333, 0.8932421875 }, Flags = { Linear = true } },
+						[39] = { 0.8597265625, LH = { 38.6666666666667, 0.876484375 }, RH = { 39.3333333333333, 0.846119791666667 }, Flags = { Linear = true } },
+						[40] = { 0.81890625, LH = { 39.6666666666667, 0.832513020833333 }, RH = { 40.3333333333333, 0.808450520833333 }, Flags = { Linear = true } },
+						[41] = { 0.7875390625, LH = { 40.6666666666667, 0.797994791666667 }, RH = { 41.3333333333333, 0.780234375 }, Flags = { Linear = true } },
+						[42] = { 0.765625, LH = { 41.6666666666667, 0.7729296875 }, RH = { 42.3333333333333, 0.761471354166667 }, Flags = { Linear = true } },
+						[43] = { 0.7531640625, LH = { 42.6666666666667, 0.757317708333333 }, RH = { 43.3333333333333, 0.752161458333333 }, Flags = { Linear = true } },
+						[44] = { 0.75015625, LH = { 43.6666666666667, 0.751158854166667 }, RH = { 44.3333333333333, 0.7523046875 }, Flags = { Linear = true } },
+						[45] = { 0.7566015625, LH = { 44.6666666666667, 0.754453125 }, RH = { 45.3333333333333, 0.761901041666667 }, Flags = { Linear = true } },
+						[46] = { 0.7725, LH = { 45.6666666666667, 0.767200520833333 }, RH = { 46.3333333333333, 0.780950520833333 }, Flags = { Linear = true } },
+						[47] = { 0.7978515625, LH = { 46.6666666666667, 0.789401041666667 }, RH = { 47.3333333333333, 0.809453125 }, Flags = { Linear = true } },
+						[48] = { 0.83265625, LH = { 47.6666666666667, 0.8210546875 }, RH = { 48.3333333333333, 0.847408854166667 }, Flags = { Linear = true } },
+						[49] = { 0.8769140625, LH = { 48.6666666666667, 0.862161458333333 }, RH = { 49.3333333333333, 0.894817708333333 }, Flags = { Linear = true } },
+						[50] = { 0.930625, LH = { 49.6666666666667, 0.912721354166667 }, RH = { 50.3333333333333, 0.9516796875 }, Flags = { Linear = true } },
+						[51] = { 0.9937890625, LH = { 50.6666666666667, 0.972734375 }, RH = { 51.3333333333333, 0.986744791666667 }, Flags = { Linear = true } },
+						[52] = { 0.97265625, LH = { 51.6666666666667, 0.979700520833333 }, RH = { 52.3333333333333, 0.965638020833333 }, Flags = { Linear = true } },
+						[53] = { 0.9516015625, LH = { 52.6666666666667, 0.958619791666667 }, RH = { 53.3333333333333, 0.947734375 }, Flags = { Linear = true } },
+						[54] = { 0.94, LH = { 53.6666666666667, 0.9438671875 }, RH = { 54.3333333333333, 0.939283854166667 }, Flags = { Linear = true } },
+						[55] = { 0.9378515625, LH = { 54.6666666666667, 0.938567708333333 }, RH = { 55.3333333333333, 0.940286458333333 }, Flags = { Linear = true } },
+						[56] = { 0.94515625, LH = { 55.6666666666667, 0.942721354166667 }, RH = { 56.3333333333333, 0.9507421875 }, Flags = { Linear = true } },
+						[57] = { 0.9619140625, LH = { 56.6666666666667, 0.956328125 }, RH = { 57.3333333333333, 0.970651041666667 }, Flags = { Linear = true } },
+						[58] = { 0.988125, LH = { 57.6666666666667, 0.979388020833333 }, RH = { 58.3333333333333, 0.989075520833333 }, Flags = { Linear = true } },
+						[59] = { 0.9909765625, LH = { 58.6666666666667, 0.990026041666667 }, RH = { 59.3333333333333, 0.988828125 }, Flags = { Linear = true } },
+						[60] = { 0.98453125, LH = { 59.6666666666667, 0.9866796875 }, RH = { 60.3333333333333, 0.985533854166667 }, Flags = { Linear = true } },
+						[61] = { 0.9875390625, LH = { 60.6666666666667, 0.986536458333333 }, RH = { 61.3333333333333, 0.991692708333333 }, Flags = { Linear = true } },
+						[62] = { 1, LH = { 61.6666666666667, 0.995846354166667 }, Flags = { Linear = true } }
+					}
+				},
+				T4Angle = BezierSpline {
+					SplineColor = { Red = 14, Green = 221, Blue = 144 },
+					NameSet = true,
+					KeyFrames = {
+						[22] = { 45, RH = { 22.3333333333333, 40.9235648634148 }, Flags = { Linear = true } },
+						[23] = { 32.7706945902443, LH = { 22.6666666666667, 36.8471297268296 }, RH = { 23.3333333333333, 27.1504305857287 }, Flags = { Linear = true } },
+						[24] = { 15.9099025766973, LH = { 23.6666666666667, 21.530166581213 }, RH = { 24.3333333333333, 10.6066017177982 }, Flags = { Linear = true } },
+						[25] = { 0, LH = { 24.6666666666667, 5.30330085889911 }, RH = { 25.3333333333333, -3.75 }, Flags = { Linear = true } },
+						[26] = { -11.25, LH = { 25.6666666666667, -7.5 }, RH = { 26.3333333333333, -12.9617824317074 }, Flags = { Linear = true } },
+						[27] = { -16.3853472951222, LH = { 26.6666666666667, -14.6735648634148 }, RH = { 27.3333333333333, -16.2268657223139 }, Flags = { Linear = true } },
+						[28] = { -15.9099025766973, LH = { 27.6666666666667, -16.0683841495056 }, RH = { 28.3333333333333, -14.4686651126241 }, Flags = { Linear = true } },
+						[29] = { -11.5861901844775, LH = { 28.6666666666667, -13.0274276485508 }, RH = { 29.3333333333333, -9.59912678965169 }, Flags = { Linear = true } },
+						[30] = { -5.625, LH = { 29.6666666666667, -7.61206339482585 }, RH = { 30.3333333333333, -3.75 }, Flags = { Linear = true } },
+						[31] = { 0, LH = { 30.6666666666667, -1.875 }, RH = { 31.3333333333333, 1.32582521472478 }, Flags = { Linear = true } },
+						[32] = { 3.97747564417433, LH = { 31.6666666666667, 2.65165042944955 }, RH = { 32.3333333333333, 4.58268212686247 }, Flags = { Linear = true } },
+						[33] = { 5.79309509223877, LH = { 32.6666666666667, 5.18788860955062 }, RH = { 33.3333333333333, 5.73706339482584 }, Flags = { Linear = true } },
+						[34] = { 5.625, LH = { 33.6666666666667, 5.68103169741292 }, RH = { 34.3333333333333, 5.11544560792685 }, Flags = { Linear = true } },
+						[35] = { 4.09633682378054, LH = { 34.6666666666667, 4.60589121585369 }, RH = { 35.3333333333333, 3.39380382321608 }, Flags = { Linear = true } },
+						[36] = { 1.98873782208717, LH = { 35.6666666666667, 2.69127082265162 }, RH = { 36.3333333333333, 1.32582521472478 }, Flags = { Linear = true } },
+						[37] = { 0, LH = { 36.6666666666667, 0.662912607362389 }, RH = { 37.3333333333333, -0.46875 }, Flags = { Linear = true } },
+						[38] = { -1.40625, LH = { 37.6666666666667, -0.9375 }, RH = { 38.3333333333333, -1.62022280396342 }, Flags = { Linear = true } },
+						[39] = { -2.04816841189027, LH = { 38.6666666666667, -1.83419560792685 }, RH = { 39.3333333333333, -2.02835821528924 }, Flags = { Linear = true } },
+						[40] = { -1.98873782208717, LH = { 39.6666666666667, -2.0085480186882 }, RH = { 40.3333333333333, -1.80858313907801 }, Flags = { Linear = true } },
+						[41] = { -1.4482737730597, LH = { 40.6666666666667, -1.62842845606885 }, RH = { 41.3333333333333, -1.19989084870646 }, Flags = { Linear = true } },
+						[42] = { -0.703125, LH = { 41.6666666666667, -0.951507924353232 }, RH = { 42.3333333333333, -0.46875 }, Flags = { Linear = true } },
+						[43] = { 0, LH = { 42.6666666666667, -0.234375 }, RH = { 43.3333333333333, 0.165728151840597 }, Flags = { Linear = true } },
+						[44] = { 0.49718445552179, LH = { 43.6666666666667, 0.331456303681193 }, RH = { 44.3333333333333, 0.572835265857809 }, Flags = { Linear = true } },
+						[45] = { 0.724136886529848, LH = { 44.6666666666667, 0.648486076193829 }, RH = { 45.3333333333333, 0.717132924353232 }, Flags = { Linear = true } },
+						[46] = { 0.703125, LH = { 45.6666666666667, 0.710128962176616 }, RH = { 46.3333333333333, 0.639430700990855 }, Flags = { Linear = true } },
+						[47] = { 0.512042102972565, LH = { 46.6666666666667, 0.57573640198171 }, RH = { 47.3333333333333, 0.424225477902008 }, Flags = { Linear = true } },
+						[48] = { 0.248592227760895, LH = { 47.6666666666667, 0.336408852831452 }, RH = { 48.3333333333333, 0.165728151840597 }, Flags = { Linear = true } },
+						[49] = { 0, LH = { 48.6666666666667, 0.0828640759202983 }, RH = { 49.3333333333333, -0.05859375 }, Flags = { Linear = true } },
+						[50] = { -0.17578125, LH = { 49.6666666666667, -0.1171875 }, RH = { 50.3333333333333, -0.202527850495429 }, Flags = { Linear = true } },
+						[51] = { -0.256021051486286, LH = { 50.6666666666667, -0.229274450990857 }, RH = { 51.3333333333333, -0.253544776911156 }, Flags = { Linear = true } },
+						[52] = { -0.248592227760895, LH = { 51.6666666666667, -0.251068502336025 }, RH = { 52.3333333333333, -0.226072892384749 }, Flags = { Linear = true } },
+						[53] = { -0.181034221632459, LH = { 52.6666666666667, -0.203553557008604 }, RH = { 53.3333333333333, -0.149986356088306 }, Flags = { Linear = true } },
+						[54] = { -0.087890625, LH = { 53.6666666666667, -0.118938490544153 }, RH = { 54.3333333333333, -0.05859375 }, Flags = { Linear = true } },
+						[55] = { 0, LH = { 54.6666666666667, -0.029296875 }, RH = { 55.3333333333333, 0.0207160189800746 }, Flags = { Linear = true } },
+						[56] = { 0.0621480569402237, LH = { 55.6666666666667, 0.0414320379601492 }, RH = { 56.3333333333333, 0.0716044082322256 }, Flags = { Linear = true } },
+						[57] = { 0.0905171108162293, LH = { 56.6666666666667, 0.0810607595242274 }, RH = { 57.3333333333333, 0.0896416155441528 }, Flags = { Linear = true } },
+						[58] = { 0.087890625, LH = { 57.6666666666667, 0.0887661202720764 }, RH = { 58.3333333333333, 0.079928837623856 }, Flags = { Linear = true } },
+						[59] = { 0.0640052628715679, LH = { 58.6666666666667, 0.071967050247712 }, RH = { 59.3333333333333, 0.0530281847377504 }, Flags = { Linear = true } },
+						[60] = { 0.0310740284701154, LH = { 59.6666666666667, 0.0420511066039329 }, RH = { 60.3333333333333, 0.0207160189800769 }, Flags = { Linear = true } },
+						[61] = { 0, LH = { 60.6666666666667, 0.0103580094900385 }, RH = { 61.3333333333333, 0 }, Flags = { Linear = true } },
+						[62] = { 0, LH = { 61.6666666666667, 0 }, Flags = { Linear = true } }
+					}
+				}
+			},
+		}
+	},
+	ActiveTool = "YTCircleWipe"
+}
+--[[
+	No Warranty Implied
+THE MACRO PACK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+]]

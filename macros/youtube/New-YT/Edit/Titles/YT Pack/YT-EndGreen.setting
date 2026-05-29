@@ -1,0 +1,2059 @@
+{
+	Tools = ordered() {
+		YTEndGreen111 = GroupOperator {
+			Inputs = ordered() {
+				-- label instance
+			MainText = InstanceInput {
+				SourceOp = "MainText",
+				Source = "MainText",
+			},
+		-- end of label instance
+				Input1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Size",
+					Default = 0.0551,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1.029,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Center",
+					Name = "Text Position",
+				},
+					-- label instance
+			SubText = InstanceInput {
+				SourceOp = "SubText",
+				Source = "SubText",
+			},
+		-- end of label instance
+				Input11 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "StyledText",
+				},
+				Input12 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Font",
+					ControlGroup = 8,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Style",
+					ControlGroup = 8,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Green1Clone",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Blue1Clone",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Alpha1Clone",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Size",
+					Default = 0.02,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Center",
+					Name = "Text Position",
+				},
+				-- label instance
+			TwitText = InstanceInput {
+				SourceOp = "TwitText",
+				Source = "TwitText",
+			},
+		-- end of label instance
+				Input21 = InstanceInput {
+					SourceOp = "TwitText",
+					Source = "StyledText",
+				},
+				Input22 = InstanceInput {
+					SourceOp = "TwitText",
+					Source = "Font",
+					ControlGroup = 14,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "TwitText",
+					Source = "Style",
+					ControlGroup = 14,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "TwitText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "TwitText",
+					Source = "Green1Clone",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "TwitText",
+					Source = "Blue1Clone",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "TwitText",
+					Source = "Alpha1Clone",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "TwitText",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "TwitText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "TwitText",
+					Source = "Center",
+					Name = "Text Position",
+				},
+				-- label instance
+			BGColor = InstanceInput {
+				SourceOp = "BGColor",
+				Source = "BGColor",
+			},
+		-- end of label instance
+				Input31 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Type",
+				},
+				Input32 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftRed",
+					Name = "Top Left",
+					ControlGroup = 20,
+					Default = 0.0627450980392,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 20,
+					Default = 0.7411764705882,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 20,
+					Default = 0.5058823529412,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 20,
+					Default = 1,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopRightRed",
+					Name = "Top Right",
+					ControlGroup = 21,
+					Default = 0,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopRightGreen",
+					ControlGroup = 21,
+					Default = 0,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopRightBlue",
+					ControlGroup = 21,
+					Default = 0,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopRightAlpha",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomLeftRed",
+					Name = "Bottom Left",
+					ControlGroup = 22,
+					Default = 0,
+				},
+				Input41 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomLeftGreen",
+					ControlGroup = 22,
+					Default = 0,
+				},
+				Input42 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomLeftBlue",
+					ControlGroup = 22,
+					Default = 0,
+				},
+				Input43 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomLeftAlpha",
+					ControlGroup = 22,
+					Default = 1,
+				},
+				Input44 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomRightRed",
+					Name = "Bottom Right",
+					ControlGroup = 23,
+					Default = 0,
+				},
+				Input45 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomRightGreen",
+					ControlGroup = 23,
+					Default = 0,
+				},
+				Input46 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomRightBlue",
+					ControlGroup = 23,
+					Default = 0,
+				},
+				Input47 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomRightAlpha",
+					ControlGroup = 23,
+					Default = 1,
+				},
+				Input48 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "GradientType",
+				},
+				Input49 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Start",
+					DefaultX = 0.0050761421319797,
+					DefaultY = 0.996987951807229,
+				},
+				Input50 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "End",
+					DefaultX = 0.996615905245347,
+					DefaultY = 0.0481927710843374,
+				},
+				Input51 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Gradient",
+				},
+				
+				
+				-- label instance
+			Label08 = InstanceInput {
+				SourceOp = "Rectangle1",
+				Source = "Label08",
+			},
+		-- end of label instance
+				Input56 = InstanceInput {
+					SourceOp = "Rectangle1",
+					Source = "Center",
+					Name = "Video Position",
+				},
+				Input57 = InstanceInput {
+					SourceOp = "Rectangle1",
+					Source = "Height",
+					Name = "Video Size",
+					Default = 0.32,
+				},
+				Input58 = InstanceInput {
+					SourceOp = "Pmask",
+					Source = "Center",
+					Name = "Profile Position",
+				},
+				Input59 = InstanceInput {
+					SourceOp = "Pmask",
+					Source = "Height",
+					Name = "Profile Size",
+					Default = 0.16,
+				},
+				Input60 = InstanceInput {
+					SourceOp = "MSwitch",
+					Source = "MSwitch",
+					Name = "Static/Animated",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "XYPath1",
+					Source = "Heading",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "XYPath2",
+					Source = "Heading",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "MSwitch",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Plate = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -715, 16.5 } },
+				},
+				Video = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "VMask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, -16.5 } },
+				},
+				VMask = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.736886632825719, 0.330765165926865 }, },
+						Width = Input { Value = 0.34, },
+						Height = Input { Value = 0.34, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, -82.5 } },
+				},
+				M2 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "Plate",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Video",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, 16.5 } },
+				},
+				BGColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Cutout",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Type = Input { Value = FuID { "Gradient" }, },
+						TopLeftRed = Input { Value = 0.0627450980392, },
+						TopLeftGreen = Input { Value = 0.7411764705882, },
+						TopLeftBlue = Input { Value = 0.5058823529412, },
+						Start = Input { Value = { 0.0050761421319797, 0.996987951807229 }, },
+						End = Input { Value = { 0.996615905245347, 0.0481927710843374 }, },
+						Gradient = Input {
+							Value = Gradient {
+								Colors = {
+									[0] = { 0.0627450980392157, 0.741176470588235, 0.505882352941176, 1 },
+									[0.582089552238806] = { 0.0822, 0.685, 0.475936416184971, 1 },
+									[1] = { 0.35422, 0.89, 0.6971192, 1 }
+								}
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, -16.5 } },
+					UserControls = ordered() {
+						BGColor = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 21,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "BGColor",
+							INP_Default = 0,
+						}
+					}
+				},
+				M3 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "BGColor",
+							Source = "Output",
+						},
+						Center = Input { Value = { 0.501692047377327, 0.5 }, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 16.5 } },
+				},
+				Instance_Cutout = EllipseMask {
+					NameSet = true,
+					SourceOp = "Cutout",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Width = Input {
+							Value = 0.6953417925285,
+							Expression = "Height"
+						},
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 49.5 } },
+				},
+				Cutout = EllipseMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.1227810650888, 0.5 }, },
+						Width = Input {
+							Value = 0.6953417925285,
+							Expression = "Height",
+						},
+						Height = Input { Value = 0.6953417925285, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, -82.5 } },
+				},
+				Instance_VMask = RectangleMask {
+					NameSet = true,
+					SourceOp = "VMask",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, 115.5 } },
+				},
+				Instance_Rectangle1 = RectangleMask {
+					SourceOp = "Rectangle1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Width = Input { Expression = "Height" },
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						Video = Input { Value = 1, }
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 115.5 } },
+					UserControls = ordered() { Label07 = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 4, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Video Controls", INP_Default = 0, } }
+				},
+				Merge1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Video01",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 16.5 } },
+				},
+				Rectangle1 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.76271186440678, 0.339195979899498 }, },
+						Width = Input {
+							Value = 0.32,
+							Expression = "Height",
+						},
+						Height = Input { Value = 0.32, },
+						Video = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, -49.5 } },
+					UserControls = ordered() { Label08 = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 4, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Video Controls", INP_Default = 0, } }
+				},
+				Video01 = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, -16.5 } },
+				},
+				Instance_Video01 = Background {
+					NameSet = true,
+					SourceOp = "Video01",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Instance_Rectangle1",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 148.5 } },
+				},
+				Instance_BGColor = Background {
+					NameSet = true,
+					SourceOp = "BGColor",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Instance_Cutout",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						Label4 = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 148.5 } },
+					UserControls = ordered() {
+						Label4 = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 25,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "BGColor",
+							INP_Default = 0,
+						}
+					}
+				},
+				Instance_Video = Background {
+					NameSet = true,
+					SourceOp = "Video",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Instance_VMask",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, 148.5 } },
+				},
+				Instance_Profile = Background {
+					NameSet = true,
+					SourceOp = "Profile",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Instance_Pmask",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 148.5 } },
+				},
+				M1 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Profile",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 16.5 } },
+				},
+				Profile = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Pmask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, -16.5 } },
+				},
+				Instance_Pmask = EllipseMask {
+					NameSet = true,
+					SourceOp = "Pmask",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Width = Input {
+							Value = 0.16,
+							Expression = "Height"
+						},
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 115.5 } },
+				},
+				Pmask = EllipseMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.8094362398842, 0.692337772141197 }, },
+						Width = Input {
+							Value = 0.16,
+							Expression = "Height",
+						},
+						Height = Input { Value = 0.16, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, -49.5 } },
+				},
+				Instance_SubText = TextPlus {
+					NameSet = true,
+					SourceOp = "SubText",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						Layout = Input { },
+						LayoutRotation = Input { Value = 1, },
+						Background = Input { Value = 0, },
+						TransformTransform = Input { },
+						TransformRotation = Input { },
+						TransformShear = Input { },
+						TransformSize = Input { },
+						Properties1 = Input { Value = 0, },
+						Softness1 = Input { },
+						Position1 = Input { },
+						Rotation1 = Input { },
+						Shear1 = Input { },
+						Size1 = Input { },
+						TextText = Input { },
+						AdvancedFontControls = Input { },
+						ClearManualKerningPlacementOnSelection = Input { },
+						ClearAllManualKerningPlacement = Input { },
+						Internal = Input { },
+						TabSpacing = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						Label2 = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 148.5 } },
+					UserControls = ordered() {
+						Label2 = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "SubText",
+						}
+					}
+				},
+				M4 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "SubText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 16.5 } },
+				},
+				SubText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.549890367344487, 0.326231240752484 }, },
+						LayoutRotation = Input { Value = 1, },
+						Background = Input { Value = 0, },
+						Properties1 = Input { Value = 0, },
+						StyledText = Input { Value = "NEXT VIDEO", },
+						Font = Input { Value = "Arial", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.02, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						Direction = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, -16.5 } },
+					UserControls = ordered() {
+						SubText = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "SubText",
+							INP_Default = 0,
+
+						}
+					}
+				},
+				Instance_MainText = TextPlus {
+					NameSet = true,
+					SourceOp = "MainText",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						Layout = Input { },
+						LayoutRotation = Input { },
+						Background = Input { },
+						TransformTransform = Input { },
+						TransformRotation = Input { },
+						TransformShear = Input { },
+						TransformSize = Input { },
+						Properties1 = Input { },
+						Softness1 = Input { },
+						Position1 = Input { },
+						Rotation1 = Input { },
+						Shear1 = Input { },
+						Size1 = Input { },
+						TextText = Input { },
+						AdvancedFontControls = Input { },
+						ClearManualKerningPlacementOnSelection = Input { },
+						ClearAllManualKerningPlacement = Input { },
+						Internal = Input { },
+						TabSpacing = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						Label1 = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 148.5 } },
+					UserControls = ordered() {
+						Label1 = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "MainText",
+							INP_Default = 0,
+						}
+					}
+				},
+				M5 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M4",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "MainText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 16.5 } },
+				},
+				MainText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.550761421319797, 0.775184950327626 }, },
+						LineSpacing = Input { Value = 1.064, },
+						CharacterSpacing = Input { Value = 1.029, },
+						StyledText = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = "The Super \nChannel"
+							},
+						},
+						Font = Input { Value = "Arial", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.0551, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, -16.5 } },
+					UserControls = ordered() {
+						MainText = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "MainText",
+							INP_Default = 0,
+						}
+					}
+				},
+				Instance_M4 = Merge {
+					NameSet = true,
+					Inputs = {
+						Blend = Input {
+							SourceOp = "Instance_M4Blend",
+							Source = "Value",
+						},
+						Background = Input {
+							SourceOp = "Instance_M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Instance_SubText",
+							Source = "Output",
+						},
+						Center = Input {
+							SourceOp = "XYPath1",
+							Source = "Value",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 181.5 } },
+				},
+				Instance_M4Blend = BezierSpline {
+					SplineColor = { Red = 205, Green = 205, Blue = 205 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 0.333333333333333, 0.416666666666667 }, Flags = { Linear = true } },
+						[1] = { 1.25, LH = { 0.666666666666667, 0.833333333333333 }, RH = { 1.33333333333333, 1.20833333333333 }, Flags = { Linear = true } },
+						[2] = { 1.125, LH = { 1.66666666666667, 1.16666666666667 }, RH = { 2.33333333333333, 1.04166666666667 }, Flags = { Linear = true } },
+						[3] = { 0.875, LH = { 2.66666666666667, 0.958333333333333 }, RH = { 3.33333333333333, 0.927083333333333 }, Flags = { Linear = true } },
+						[4] = { 1.03125, LH = { 3.66666666666667, 0.979166666666667 }, RH = { 4.33333333333333, 1.02604166666667 }, Flags = { Linear = true } },
+						[5] = { 1.015625, LH = { 4.66666666666667, 1.02083333333333 }, RH = { 5.33333333333333, 1.00520833333333 }, Flags = { Linear = true } },
+						[6] = { 0.984375, LH = { 5.66666666666667, 0.994791666666667 }, RH = { 6.33333333333333, 0.990885416666667 }, Flags = { Linear = true } },
+						[7] = { 1.00390625, LH = { 6.66666666666667, 0.997395833333333 }, RH = { 7.33333333333333, 1.00325520833333 }, Flags = { Linear = true } },
+						[8] = { 1.001953125, LH = { 7.66666666666667, 1.00260416666667 }, RH = { 8.33333333333333, 1.00065104166667 }, Flags = { Linear = true } },
+						[9] = { 0.998046875, LH = { 8.66666666666667, 0.999348958333333 }, RH = { 9.33333333333333, 0.998697916666667 }, Flags = { Linear = true } },
+						[10] = { 1, LH = { 9.66666666666667, 0.999348958333333 }, Flags = { Linear = true } }
+					}
+				},
+				XYPath1 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					Inputs = {
+						X = Input {
+							SourceOp = "Instance_M4CenterXYPath1X",
+							Source = "Value",
+						},
+						Y = Input {
+							SourceOp = "Instance_M4CenterXYPath1Y",
+							Source = "Value",
+						},
+					},
+				},
+				Instance_M4CenterXYPath1X = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 0 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[10] = { 1.50218818380744, RH = { 10.3333333333333, 1.20466907782562 } },
+						[11] = { 0.609630865861981, LH = { 10.6666666666667, 0.907149971843801 }, RH = { 11.3333333333333, 0.448509485505154 }, Flags = { Linear = true } },
+						[12] = { 0.126266724791501, LH = { 11.6666666666667, 0.287388105148328 }, RH = { 12.3333333333333, 0.209086642202357 }, Flags = { Linear = true } },
+						[13] = { 0.37472647702407, LH = { 12.6666666666667, 0.291906559613214 }, RH = { 13.3333333333333, 0.456787128712673 }, Flags = { Linear = true } },
+						[14] = { 0.620908432089878, LH = { 13.6666666666667, 0.538847780401275 }, RH = { 14.3333333333333, 0.605994801176556 }, Flags = { Linear = true } },
+						[15] = { 0.576167539349911, LH = { 14.6666666666667, 0.591081170263233 }, RH = { 15.3333333333333, 0.540338899318613 }, Flags = { Linear = true } },
+						[16] = { 0.468681619256017, LH = { 15.6666666666667, 0.504510259287315 }, RH = { 16.3333333333333, 0.46676140045773 }, Flags = { Linear = true } },
+						[17] = { 0.462920962861157, LH = { 16.6666666666667, 0.464841181659444 }, RH = { 17.3333333333333, 0.476719456861789 }, Flags = { Linear = true } },
+						[18] = { 0.504316444863053, LH = { 17.6666666666667, 0.490517950862421 }, RH = { 18.3333333333333, 0.508097360032699 }, Flags = { Linear = true } },
+						[19] = { 0.515659190371991, LH = { 18.6666666666667, 0.511878275202345 }, RH = { 19.3333333333333, 0.511010454341025 }, Flags = { Linear = true } },
+						[20] = { 0.501712982279094, LH = { 19.6666666666667, 0.50636171831006 }, RH = { 20.3333333333333, 0.499195460711018 }, Flags = { Linear = true } },
+						[21] = { 0.494160417574867, LH = { 20.6666666666667, 0.496677939142943 }, RH = { 21.3333333333333, 0.495454478784412 }, Flags = { Linear = true } },
+						[22] = { 0.498042601203501, LH = { 21.6666666666667, 0.496748539993956 }, RH = { 22.3333333333333, 0.499324798886135 }, Flags = { Linear = true } },
+						[23] = { 0.501889194251404, LH = { 22.6666666666667, 0.50060699656877 }, RH = { 23.3333333333333, 0.501656168768383 }, Flags = { Linear = true } },
+						[24] = { 0.501190117802342, LH = { 23.6666666666667, 0.501423143285363 }, RH = { 24.3333333333333, 0.500793411868228 }, Flags = { Linear = true } },
+						[25] = { 0.5, LH = { 24.6666666666667, 0.500396705934114 }, Flags = { Linear = true } }
+					}
+				},
+				Instance_M4CenterXYPath1Y = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 0 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[10] = { 0.5, RH = { 15, 0.5 } },
+						[25] = { 0.5, LH = { 20, 0.5 }, Flags = { Linear = true } }
+					}
+				},
+				Instance_M1 = Merge {
+					NameSet = true,
+					SourceOp = "M1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Background = Input {
+							SourceOp = "Instance_Merge1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Instance_Profile",
+							Source = "Output",
+						},
+						Merge = Input { },
+						Channels = Input { },
+						ReferenceSize = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 181.5 } },
+				},
+				Instance_Merge1 = Merge {
+					SourceOp = "Merge1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Background = Input {
+							SourceOp = "Instance_M3",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Instance_Video01",
+							Source = "Output",
+						},
+						Merge = Input { },
+						Channels = Input { },
+						ReferenceSize = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 181.5 } },
+				},
+				Instance_M5 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "Instance_M4",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Instance_MainText",
+							Source = "Output",
+						},
+						Size = Input {
+							SourceOp = "Instance_M5Size",
+							Source = "Value",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 181.5 } },
+				},
+				Instance_M5Size = BezierSpline {
+					SplineColor = { Red = 225, Green = 0, Blue = 225 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[10] = { 0, RH = { 10.3333333333333, 0.0112037037037037 }, Flags = { Linear = true } },
+						[11] = { 0.0336111111111111, LH = { 10.6666666666667, 0.0224074074074074 }, RH = { 11.3333333333333, 0.0672222222222221 }, Flags = { Linear = true } },
+						[12] = { 0.134444444444444, LH = { 11.6666666666667, 0.100833333333333 }, RH = { 12.3333333333333, 0.190462962962963 }, Flags = { Linear = true } },
+						[13] = { 0.3025, LH = { 12.6666666666667, 0.246481481481481 }, RH = { 13.3333333333333, 0.380925925925926 }, Flags = { Linear = true } },
+						[14] = { 0.537777777777778, LH = { 13.6666666666667, 0.459351851851852 }, RH = { 14.3333333333333, 0.638611111111111 }, Flags = { Linear = true } },
+						[15] = { 0.840277777777778, LH = { 14.6666666666667, 0.739444444444445 }, RH = { 15.3333333333333, 0.863518518518519 }, Flags = { Linear = true } },
+						[16] = { 0.91, LH = { 15.6666666666667, 0.886759259259259 }, RH = { 16.3333333333333, 0.872314814814815 }, Flags = { Linear = true } },
+						[17] = { 0.796944444444444, LH = { 16.6666666666667, 0.834629629629629 }, RH = { 17.3333333333333, 0.781666666666666 }, Flags = { Linear = true } },
+						[18] = { 0.751111111111111, LH = { 17.6666666666667, 0.766388888888889 }, RH = { 18.3333333333333, 0.758240740740741 }, Flags = { Linear = true } },
+						[19] = { 0.7725, LH = { 18.6666666666667, 0.76537037037037 }, RH = { 19.3333333333333, 0.802037037037037 }, Flags = { Linear = true } },
+						[20] = { 0.861111111111111, LH = { 19.6666666666667, 0.831574074074074 }, RH = { 20.3333333333333, 0.904722222222222 }, Flags = { Linear = true } },
+						[21] = { 0.991944444444445, LH = { 20.6666666666667, 0.948333333333334 }, RH = { 21.3333333333333, 0.97462962962963 }, Flags = { Linear = true } },
+						[22] = { 0.94, LH = { 21.6666666666667, 0.957314814814815 }, RH = { 22.3333333333333, 0.945092592592593 }, Flags = { Linear = true } },
+						[23] = { 0.955277777777778, LH = { 22.6666666666667, 0.950185185185185 }, RH = { 23.3333333333333, 0.966111111111111 }, Flags = { Linear = true } },
+						[24] = { 0.987777777777778, LH = { 23.6666666666667, 0.976944444444445 }, RH = { 24.3333333333333, 0.991851851851852 }, Flags = { Linear = true } },
+						[25] = { 1, LH = { 24.6666666666667, 0.995925925925926 }, Flags = { Linear = true } }
+					}
+				},
+				Instance_M3 = Merge {
+					NameSet = true,
+					SourceOp = "M3",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Background = Input {
+							SourceOp = "Instance_M2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Instance_BGColor",
+							Source = "Output",
+						},
+						Merge = Input { },
+						Channels = Input { },
+						ReferenceSize = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 181.5 } },
+				},
+				Instance_M2 = Merge {
+					NameSet = true,
+					SourceOp = "M2",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Background = Input {
+							SourceOp = "Instance_Plate",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Instance_Video",
+							Source = "Output",
+						},
+						Merge = Input { },
+						Channels = Input { },
+						ReferenceSize = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, 181.5 } },
+				},
+				Instance_Plate = Background {
+					NameSet = true,
+					SourceOp = "Plate",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -715, 181.5 } },
+				},
+				Instance_TwitterMask = RectangleMask {
+					NameSet = true,
+					SourceOp = "TwitterMask",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 115.5 } },
+				},
+				Instance_M6 = Merge {
+					NameSet = true,
+					Inputs = {
+						Blend = Input {
+							SourceOp = "Instance_M6Blend",
+							Source = "Value",
+						},
+						Background = Input {
+							SourceOp = "Instance_M5",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Instance_TwitterBK",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 181.5 } },
+				},
+				Instance_M6Blend = BezierSpline {
+					SplineColor = { Red = 205, Green = 205, Blue = 205 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 6.66666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[20] = { 1, LH = { 13.3333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Instance_TwitterBK = Background {
+					NameSet = true,
+					SourceOp = "TwitterBK",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Instance_TwitterMask",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 148.5 } },
+				},
+				M6 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M5",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "TwitterBK",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 16.5 } },
+				},
+				TwitterBK = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "TwitterMask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0.304, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, -16.5 } },
+				},
+				TwitterMask = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.183587140439932, 0.135542168674699 }, },
+						Width = Input { Value = 0.3409475465313, },
+						Height = Input { Value = 0.1084337349398, },
+						CornerRadius = Input { Value = 0.803, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, -49.5 } },
+				},
+				Instance_M7 = Merge {
+					NameSet = true,
+					Inputs = {
+						Blend = Input {
+							SourceOp = "Instance_M7Blend",
+							Source = "Value",
+						},
+						Background = Input {
+							SourceOp = "Instance_M6",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Instance_TwitterSize",
+							Source = "Output",
+						},
+						Angle = Input {
+							SourceOp = "Instance_M7Angle",
+							Source = "Value",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 181.5 } },
+				},
+				Instance_M7Blend = BezierSpline {
+					SplineColor = { Red = 205, Green = 205, Blue = 205 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 0.333333333333333, 0.052144821680077 }, Flags = { Linear = true } },
+						[1] = { 0.156434465040231, LH = { 0.666666666666667, 0.104289643360154 }, RH = { 1.33333333333333, 0.207295308151803 }, Flags = { Linear = true } },
+						[2] = { 0.309016994374947, LH = { 1.66666666666667, 0.258156151263375 }, RH = { 2.33333333333333, 0.357341496163147 }, Flags = { Linear = true } },
+						[3] = { 0.453990499739547, LH = { 2.66666666666667, 0.405665997951347 }, RH = { 3.33333333333333, 0.498588750590522 }, Flags = { Linear = true } },
+						[4] = { 0.587785252292473, LH = { 3.66666666666667, 0.543187001441498 }, RH = { 4.33333333333333, 0.627559095257165 }, Flags = { Linear = true } },
+						[5] = { 0.707106781186548, LH = { 4.66666666666667, 0.667332938221856 }, RH = { 5.33333333333333, 0.741076852249348 }, Flags = { Linear = true } },
+						[6] = { 0.809016994374947, LH = { 5.66666666666667, 0.775046923312147 }, RH = { 6.33333333333333, 0.836346837646087 }, Flags = { Linear = true } },
+						[7] = { 0.891006524188368, LH = { 6.66666666666667, 0.863676680917228 }, RH = { 7.33333333333333, 0.911023188223963 }, Flags = { Linear = true } },
+						[8] = { 0.951056516295154, LH = { 7.66666666666667, 0.931039852259559 }, RH = { 8.33333333333333, 0.963267124395149 }, Flags = { Linear = true } },
+						[9] = { 0.987688340595138, LH = { 8.66666666666667, 0.975477732495143 }, RH = { 9.33333333333333, 0.991792227063425 }, Flags = { Linear = true } },
+						[10] = { 1, LH = { 9.66666666666667, 0.995896113531713 }, Flags = { Linear = true } }
+					}
+				},
+				Instance_M7Angle = BezierSpline {
+					SplineColor = { Red = 14, Green = 221, Blue = 144 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[10] = { -23.5, RH = { 10.3333333333333, -23.0900350094303 }, Flags = { Linear = true } },
+						[11] = { -22.2701050282908, LH = { 10.6666666666667, -22.6800700188605 }, RH = { 11.3333333333333, -21.8612637232639 }, Flags = { Linear = true } },
+						[12] = { -21.0435811132101, LH = { 11.6666666666667, -21.452422418237 }, RH = { 12.3333333333333, -20.6369840993249 }, Flags = { Linear = true } },
+						[13] = { -19.8237900715546, LH = { 12.6666666666667, -20.2303870854398 }, RH = { 13.3333333333333, -19.420551802964 }, Flags = { Linear = true } },
+						[14] = { -18.6140752657827, LH = { 13.6666666666667, -19.0173135343733 }, RH = { 14.3333333333333, -18.2153009905521 }, Flags = { Linear = true } },
+						[15] = { -17.4177524400908, LH = { 14.6666666666667, -17.8165267153214 }, RH = { 15.3333333333333, -17.0245351707901 }, Flags = { Linear = true } },
+						[16] = { -16.2381006321887, LH = { 15.6666666666667, -16.6313179014894 }, RH = { 16.3333333333333, -15.8515181500209 }, Flags = { Linear = true } },
+						[17] = { -15.0783531856854, LH = { 16.6666666666667, -15.4649356678532 }, RH = { 17.3333333333333, -14.6994650863632 }, Flags = { Linear = true } },
+						[18] = { -13.9416888877187, LH = { 17.6666666666667, -14.3205769870409 }, RH = { 18.3333333333333, -13.571533677186 }, Flags = { Linear = true } },
+						[19] = { -12.8312232561207, LH = { 18.6666666666667, -13.2013784666534 }, RH = { 19.3333333333333, -12.4708155040805 }, Flags = { Linear = true } },
+						[20] = { -11.75, LH = { 19.6666666666667, -12.1104077520402 }, RH = { 20.3333333333333, -11.400327559049 }, Flags = { Linear = true } },
+						[21] = { -10.7009826771469, LH = { 20.6666666666667, -11.0506551180979 }, RH = { 21.3333333333333, -10.3630039751402 }, Flags = { Linear = true } },
+						[22] = { -9.68704657112688, LH = { 21.6666666666667, -10.0250252731336 }, RH = { 22.3333333333333, -9.36168798419419 }, Flags = { Linear = true } },
+						[23] = { -8.71097081032882, LH = { 22.6666666666667, -9.03632939726151 }, RH = { 23.3333333333333, -8.39912412374149 }, Flags = { Linear = true } },
+						[24] = { -7.77543075056683, LH = { 23.6666666666667, -8.08727743715416 }, RH = { 24.3333333333333, -7.4779507144166 }, Flags = { Linear = true } },
+						[25] = { -6.88299064211613, LH = { 24.6666666666667, -7.18047067826636 }, RH = { 25.3333333333333, -6.6006926285045 }, Flags = { Linear = true } },
+						[26] = { -6.03609660128124, LH = { 25.6666666666667, -6.31839461489287 }, RH = { 26.3333333333333, -5.76975436944122 }, Flags = { Linear = true } },
+						[27] = { -5.23706990576119, LH = { 26.6666666666667, -5.50341213760121 }, RH = { 27.3333333333333, -4.98741348123704 }, Flags = { Linear = true } },
+						[28] = { -4.48810063218874, LH = { 27.6666666666667, -4.73775705671289 }, RH = { 28.3333333333333, -4.25581430588667 }, Flags = { Linear = true } },
+						[29] = { -3.79124165328254, LH = { 28.6666666666667, -4.02352797958461 }, RH = { 29.3333333333333, -3.57696210587692 }, Flags = { Linear = true } },
+						[30] = { -3.14840301106569, LH = { 29.6666666666667, -3.36268255847131 }, RH = { 30.3333333333333, -2.95271756790158 }, Flags = { Linear = true } },
+						[31] = { -2.56134668157336, LH = { 30.6666666666667, -2.75703212473747 }, RH = { 31.3333333333333, -2.38479170284853 }, Flags = { Linear = true } },
+						[32] = { -2.03168174539888, LH = { 31.6666666666667, -2.20823672412371 }, RH = { 32.3333333333333, -1.87474115603784 }, Flags = { Linear = true } },
+						[33] = { -1.56085997731576, LH = { 32.6666666666667, -1.7178005666768 }, RH = { 33.3333333333333, -1.42396394056514 }, Flags = { Linear = true } },
+						[34] = { -1.15017186706389, LH = { 33.6666666666667, -1.28706790381451 }, RH = { 34.3333333333333, -1.03369560544489 }, Flags = { Linear = true } },
+						[35] = { -0.800743082206896, LH = { 34.6666666666667, -0.917219343825894 }, RH = { 35.3333333333333, -0.705005849056453 }, Flags = { Linear = true } },
+						[36] = { -0.513531382755566, LH = { 35.6666666666667, -0.609268615906009 }, RH = { 36.3333333333333, -0.438795587175131 }, Flags = { Linear = true } },
+						[37] = { -0.289323996014261, LH = { 36.6666666666667, -0.364059791594696 }, RH = { 37.3333333333333, -0.2357944836247 }, Flags = { Linear = true } },
+						[38] = { -0.128735458845579, LH = { 37.6666666666667, -0.18226497123514 }, RH = { 38.3333333333333, -0.096558950319558 }, Flags = { Linear = true } },
+						[39] = { -0.032205933267516, LH = { 38.6666666666667, -0.064382441793537 }, RH = { 39.3333333333333, -0.021470622178344 }, Flags = { Linear = true } },
+						[40] = { 0, LH = { 39.6666666666667, -0.010735311089172 }, Flags = { Linear = true } }
+					}
+				},
+				M7 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M6",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "TwitterSize",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 16.5 } },
+				},
+				Instance_TwitterBG = Background {
+					NameSet = true,
+					SourceOp = "TwitterBG",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Instance_Twitter",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 115.5 } },
+				},
+				TwitterSize = Transform {
+					NameSet = true,
+					Inputs = {
+						Center = Input { Value = { -2.22893401015228, -0.82289156626506 }, },
+						Size = Input { Value = 0.38, },
+						Input = Input {
+							SourceOp = "TwitterBG",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, -16.5 } },
+				},
+				Twitter = PolylineMask {
+					DrawMode = "ModifyOnly",
+					DrawMode2 = "InsertAndModify",
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Maximum" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Polyline = Input {
+							SourceOp = "TwitterPolyline",
+							Source = "Value",
+						},
+						Polyline2 = Input {
+							Value = Polyline {
+							},
+							Disabled = true,
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, -82.5 } },
+				},
+				TwitterPolyline = BezierSpline {
+					SplineColor = { Red = 173, Green = 255, Blue = 47 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[137] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+								Closed = true,
+								Points = {
+									{ Linear = true, X = 0.397206624348958, Y = 0.203679987589518, LX = 0, LY = 1.6954210035891e-008, RX = 0.000636666666666619, RY = -0.00888333333333335 },
+									{ X = 0.397843322753906, Y = 0.177029978434245, LX = 0, LY = 0.00888333320617674, RX = 0, RY = -0.270936666666667 },
+									{ X = -0.185279998779297, Y = -0.406093343098958, LX = 0.376906661987305, LY = 0, RX = -0.116116666666667, RY = 0 },
+									{ X = -0.499999998779297, Y = -0.314086659749349, LX = 0.0907366689046224, LY = -0.0583733304341634, RX = 0.0164966666666667, RY = -0.00190333333333337 },
+									{ X = -0.450506664911906, Y = -0.316623331705729, LX = -0.0171333328882853, LY = 0, RX = 0.09581, RY = 0 },
+									{ X = -0.196066665649414, Y = -0.229063313802083, LX = -0.07042999903361, LY = -0.0552033360799155, RX = -0.0901, RY = 0.00190666666666661 },
+									{ X = -0.387689997355143, Y = -0.0869299825032552, LX = 0.0260133330027262, LY = -0.0812199974060058, RX = 0.01269, RY = -0.00190333333333337 },
+									{ X = -0.348983332316081, Y = -0.0900999959309896, LX = -0.0133266663551331, LY = 0, RX = 0.0184, RY = 0 },
+									{ X = -0.295049997965495, Y = -0.0831233215332031, LX = -0.0171299997965494, LY = -0.00444000005722045, RX = -0.09391, RY = 0.0190366666666667 },
+									{ X = -0.459393332799276, Y = 0.11802001953125, LX = 0, LY = -0.0996199989318848, RX = 0, RY = 0.000845557318793377 },
+									{ Linear = true, X = -0.459393332799276, Y = 0.12055669148763, LX = 0, LY = -0.000845555563767753, RX = 0.0272833333333334, RY = -0.01523 },
+									{ X = -0.366753336588542, Y = 0.0945433553059896, LX = -0.033626667658488, LY = 0.00126666665077207, RX = -0.0552033333333333, RY = 0.0368033333333333 },
+									{ X = -0.458123337427775, Y = 0.265230026245117, LX = 0, LY = -0.0710666656494141, RX = 0, RY = 0.03807 },
+									{ X = -0.430206667582194, Y = 0.368653361002604, LX = -0.0177666664123535, LY = -0.0304566669464111, RX = 0.10089, RY = -0.124363333333333 },
+									{ X = -0.00761667887369788, Y = 0.154186706542969, LX = -0.170049997965495, LY = 0.00888666629791257, RX = -0.00317333333333331, RY = 0.01523 },
+									{ X = -0.0126933288574219, Y = 0.20114003499349, LX = 0, LY = -0.0158633327484131, RX = 0, RY = 0.112946666666667 },
+									{ X = 0.192256673177083, Y = 0.406090037027995, LX = -0.113580004374186, LY = 0, RX = 0.05901, RY = 0 },
+									{ X = 0.342003326416016, Y = 0.341370035807292, LX = -0.0374400011698406, LY = 0.0399733320871989, RX = 0.0463166666666666, RY = 0.00888333333333335 },
+									{ X = 0.472076619466146, Y = 0.390860036214193, LX = -0.0393400001525879, LY = -0.0234766674041748, RX = -0.0152300000000001, RY = -0.04759 },
+									{ X = 0.381976623535156, Y = 0.277916692097982, LX = 0.0425100008646647, LY = 0.025379999478658, RX = 0.0412433333333333, RY = 0.00444 },
+									{ X = 0.499996643066406, Y = 0.309643363952637, LX = -0.0367999998728434, LY = -0.0158633327484131, RX = -0.0279133333333335, RY = -0.0406066666666667 },
+									{ X = 0.397206624348958, Y = 0.203680038452148, LX = 0.0399733320871989, LY = 0.0291899998982747, RX = 0, RY = -1.69542100914022e-008 }
+								}
+							} }
+					}
+				},
+				TwitterBG = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Twitter",
+							Source = "Mask",
+						},
+						Width = Input { Value = 300, },
+						Height = Input { Value = 300, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0.0117647058824, },
+						TopLeftGreen = Input { Value = 0.6627450980392, },
+						TopLeftBlue = Input { Value = 0.956862745098, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, -49.5 } },
+				},
+				Instance_Twitter = PolylineMask {
+					DrawMode = "ModifyOnly",
+					DrawMode2 = "InsertAndModify",
+					NameSet = true,
+					SourceOp = "Twitter",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Polyline2 = Input {
+							Value = Polyline {
+							},
+							Disabled = true,
+						},
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 82.5 } },
+				},
+				Instance_TwitterSize = Transform {
+					NameSet = true,
+					SourceOp = "TwitterSize",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						TransformNest = Input { },
+						ReferenceSize = Input { },
+						Input = Input {
+							SourceOp = "Instance_TwitterBG",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 148.5 } },
+				},
+				M8 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M7",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "TwitText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 16.5 } },
+				},
+				TwitText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.217428087986464, 0.135542168674699 }, },
+						Background = Input { Value = 0, },
+						StyledText = Input {
+							Value = StyledText {
+								Array = {
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 0,
+										Last = 0,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 0,
+										Last = 0,
+										Value = -0.005,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 1,
+										Last = 1,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 1,
+										Last = 1,
+										Value = -0.005,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 2,
+										Last = 2,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 2,
+										Last = 2,
+										Value = -0.005,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 3,
+										Last = 3,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 3,
+										Last = 3,
+										Value = -0.005,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 4,
+										Last = 4,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 4,
+										Last = 4,
+										Value = -0.005,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 5,
+										Last = 5,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 5,
+										Last = 5,
+										Value = -0.005,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 6,
+										Last = 6,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 6,
+										Last = 6,
+										Value = -0.005,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 7,
+										Last = 7,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 7,
+										Last = 7,
+										Value = -0.005,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 0,
+										Last = 0,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 0,
+										Last = 0,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 1,
+										Last = 1,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 1,
+										Last = 1,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 2,
+										Last = 2,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 2,
+										Last = 2,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 3,
+										Last = 3,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 3,
+										Last = 3,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 4,
+										Last = 4,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 4,
+										Last = 4,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 5,
+										Last = 5,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 5,
+										Last = 5,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 6,
+										Last = 6,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 6,
+										Last = 6,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2710,
+										Index = 0,
+										First = 7,
+										Last = 7,
+										Value = 0,
+										String = ""
+									},
+									{
+										Parameter = 2711,
+										Index = 0,
+										First = 7,
+										Last = 7,
+										Value = 0,
+										String = ""
+									}
+								},
+								Value = "@Twitter"
+							},
+						},
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, -16.5 } },
+					UserControls = ordered() {
+						TwitText = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "TwitText",
+							INP_Default = 0,
+						}
+					}
+				},
+				Instance_M8 = Merge {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Blend = Input {
+							SourceOp = "Instance_M8Blend",
+							Source = "Value",
+						},
+						Background = Input {
+							SourceOp = "Instance_M7",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Instance_TwitText",
+							Source = "Output",
+						},
+						Center = Input {
+							SourceOp = "XYPath2",
+							Source = "Value",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 181.5 } },
+				},
+				Instance_M8Blend = BezierSpline {
+					SplineColor = { Red = 205, Green = 205, Blue = 205 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 0.333333333333333, 0.0252083333333333 }, Flags = { Linear = true } },
+						[1] = { 0.075625, LH = { 0.666666666666667, 0.0504166666666667 }, RH = { 1.33333333333333, 0.15125 }, Flags = { Linear = true } },
+						[2] = { 0.3025, LH = { 1.66666666666667, 0.226875 }, RH = { 2.33333333333333, 0.428541666666667 }, Flags = { Linear = true } },
+						[3] = { 0.680625, LH = { 2.66666666666667, 0.554583333333333 }, RH = { 3.33333333333333, 0.757083333333333 }, Flags = { Linear = true } },
+						[4] = { 0.91, LH = { 3.66666666666667, 0.833541666666667 }, RH = { 4.33333333333333, 0.861875 }, Flags = { Linear = true } },
+						[5] = { 0.765625, LH = { 4.66666666666667, 0.81375 }, RH = { 5.33333333333333, 0.767916666666667 }, Flags = { Linear = true } },
+						[6] = { 0.7725, LH = { 5.66666666666667, 0.770208333333333 }, RH = { 6.33333333333333, 0.825208333333333 }, Flags = { Linear = true } },
+						[7] = { 0.930625, LH = { 6.66666666666667, 0.877916666666667 }, RH = { 7.33333333333333, 0.93375 }, Flags = { Linear = true } },
+						[8] = { 0.94, LH = { 7.66666666666667, 0.936875 }, RH = { 8.33333333333333, 0.956041666666667 }, Flags = { Linear = true } },
+						[9] = { 0.988125, LH = { 8.66666666666667, 0.972083333333333 }, RH = { 9.33333333333333, 0.992083333333333 }, Flags = { Linear = true } },
+						[10] = { 1, LH = { 9.66666666666667, 0.996041666666667 }, Flags = { Linear = true } }
+					}
+				},
+				XYPath2 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					Inputs = {
+						X = Input {
+							SourceOp = "Instance_M8CenterXYPath2X",
+							Source = "Value",
+						},
+						Y = Input {
+							SourceOp = "Instance_M8CenterXYPath2Y",
+							Source = "Value",
+						},
+					},
+				},
+				Instance_M8CenterXYPath2X = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 0 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[10] = { 0.5, RH = { 20, 0.5 }, Flags = { Linear = true } },
+						[40] = { 0.5, LH = { 30, 0.5 }, Flags = { Linear = true } }
+					}
+				},
+				Instance_M8CenterXYPath2Y = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 0 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[10] = { 1.50354609929078, RH = { 10.3333333333333, 1.50073524100341 }, Flags = { Linear = true } },
+						[11] = { 1.49511352442868, LH = { 10.6666666666667, 1.49792438271605 }, RH = { 11.3333333333333, 1.48668094956659 }, Flags = { Linear = true } },
+						[12] = { 1.4698157998424, LH = { 11.6666666666667, 1.47824837470449 }, RH = { 12.3333333333333, 1.45576150840557 }, Flags = { Linear = true } },
+						[13] = { 1.42765292553192, LH = { 12.6666666666667, 1.44170721696875 }, RH = { 13.3333333333333, 1.40797691752036 }, Flags = { Linear = true } },
+						[14] = { 1.36862490149724, LH = { 13.6666666666667, 1.3883009095088 }, RH = { 14.3333333333333, 1.34332717691095 }, Flags = { Linear = true } },
+						[15] = { 1.29273172773838, LH = { 14.6666666666667, 1.31802945232467 }, RH = { 15.3333333333333, 1.26181228657736 }, Flags = { Linear = true } },
+						[16] = { 1.19997340425532, LH = { 15.6666666666667, 1.23089284541634 }, RH = { 16.3333333333333, 1.16343224651957 }, Flags = { Linear = true } },
+						[17] = { 1.09034993104807, LH = { 16.6666666666667, 1.12689108878382 }, RH = { 17.3333333333333, 1.04818705673759 }, Flags = { Linear = true } },
+						[18] = { 0.963861308116627, LH = { 17.6666666666667, 1.00602418242711 }, RH = { 18.3333333333333, 0.916076717231416 }, Flags = { Linear = true } },
+						[19] = { 0.820507535460993, LH = { 18.6666666666667, 0.868292126346204 }, RH = { 19.3333333333333, 0.767101228001051 }, Flags = { Linear = true } },
+						[20] = { 0.660288613081166, LH = { 19.6666666666667, 0.713694920541108 }, RH = { 20.3333333333333, 0.60962347320725 }, Flags = { Linear = true } },
+						[21] = { 0.508293193459417, LH = { 20.6666666666667, 0.558958333333333 }, RH = { 21.3333333333333, 0.535635178618335 }, Flags = { Linear = true } },
+						[22] = { 0.59031914893617, LH = { 21.6666666666667, 0.562977163777252 }, RH = { 22.3333333333333, 0.612039417520357 }, Flags = { Linear = true } },
+						[23] = { 0.655479954688731, LH = { 22.6666666666667, 0.633759686104544 }, RH = { 23.3333333333333, 0.671578506698187 }, Flags = { Linear = true } },
+						[24] = { 0.7037756107171, LH = { 23.6666666666667, 0.687677058707644 }, RH = { 24.3333333333333, 0.714252446151826 }, Flags = { Linear = true } },
+						[25] = { 0.735206117021277, LH = { 24.6666666666667, 0.724729281586551 }, RH = { 25.3333333333333, 0.740061235881272 }, Flags = { Linear = true } },
+						[26] = { 0.749771473601261, LH = { 25.6666666666667, 0.744916354741266 }, RH = { 26.3333333333333, 0.749004875886525 }, Flags = { Linear = true } },
+						[27] = { 0.747471680457053, LH = { 26.6666666666667, 0.748238278171789 }, RH = { 27.3333333333333, 0.741083366167586 }, Flags = { Linear = true } },
+						[28] = { 0.728306737588653, LH = { 27.6666666666667, 0.73469505187812 }, RH = { 28.3333333333333, 0.716296706724455 }, Flags = { Linear = true } },
+						[29] = { 0.69227664499606, LH = { 28.6666666666667, 0.704286675860258 }, RH = { 29.3333333333333, 0.674644897557132 }, Flags = { Linear = true } },
+						[30] = { 0.639381402679275, LH = { 29.6666666666667, 0.657013150118203 }, RH = { 30.3333333333333, 0.616127938665616 }, Flags = { Linear = true } },
+						[31] = { 0.569621010638298, LH = { 30.6666666666667, 0.592874474651957 }, RH = { 31.3333333333333, 0.549108714210665 }, Flags = { Linear = true } },
+						[32] = { 0.508084121355398, LH = { 31.6666666666667, 0.528596417783031 }, RH = { 32.3333333333333, 0.519583087076438 }, Flags = { Linear = true } },
+						[33] = { 0.542581018518518, LH = { 32.6666666666667, 0.531082052797478 }, RH = { 33.3333333333333, 0.548458267664828 }, Flags = { Linear = true } },
+						[34] = { 0.560212765957447, LH = { 33.6666666666667, 0.554335516811137 }, RH = { 34.3333333333333, 0.560468298529026 }, Flags = { Linear = true } },
+						[35] = { 0.560979363672183, LH = { 34.6666666666667, 0.560723831100604 }, RH = { 35.3333333333333, 0.555613179669031 }, Flags = { Linear = true } },
+						[36] = { 0.544880811662727, LH = { 35.6666666666667, 0.550246995665879 }, RH = { 36.3333333333333, 0.533892911084844 }, Flags = { Linear = true } },
+						[37] = { 0.511917109929078, LH = { 36.6666666666667, 0.522905010506961 }, RH = { 37.3333333333333, 0.512033261097977 }, Flags = { Linear = true } },
+						[38] = { 0.512265563435776, LH = { 37.6666666666667, 0.512149412266877 }, RH = { 38.3333333333333, 0.513032161150512 }, Flags = { Linear = true } },
+						[39] = { 0.514565356579984, LH = { 38.6666666666667, 0.513798758865248 }, RH = { 39.3333333333333, 0.509710237719989 }, Flags = { Linear = true } },
+						[40] = { 0.5, LH = { 39.6666666666667, 0.504855118859995 }, Flags = { Linear = true } }
+					}
+				},
+				Instance_TwitText = TextPlus {
+					NameSet = true,
+					SourceOp = "TwitText",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						Layout = Input { },
+						LayoutRotation = Input { },
+						Background = Input { Value = 0, },
+						TransformTransform = Input { },
+						TransformRotation = Input { },
+						TransformShear = Input { },
+						TransformSize = Input { },
+						Properties1 = Input { },
+						Softness1 = Input { },
+						Position1 = Input { },
+						Rotation1 = Input { },
+						Shear1 = Input { },
+						Size1 = Input { },
+						TextText = Input { },
+						AdvancedFontControls = Input { },
+						ClearManualKerningPlacementOnSelection = Input { },
+						ClearAllManualKerningPlacement = Input { },
+						Internal = Input { },
+						TabSpacing = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						Label3 = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 148.5 } },
+					UserControls = ordered() {
+						Label3 = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "TwitText",
+							INP_Default = 0,
+						}
+					}
+				},
+				MSwitch = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					NameSet = true,
+					Inputs = {
+						Mix = Input { Expression = "MSwitch", },
+						Background = Input {
+							SourceOp = "M8",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Instance_M8",
+							Source = "Output",
+						},
+						MSwitch = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 82.5 } },
+					UserControls = ordered() {
+						MSwitch = {
+							CBC_TriState = false,
+							INP_Integer = false,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							INP_Passive = true,
+							INPID_InputControl = "CheckboxControl",
+							LINKS_Name = "MSwitch",
+						}
+					}
+				}
+			},
+		}
+	},
+	ActiveTool = "YTEndGreen111"
+}

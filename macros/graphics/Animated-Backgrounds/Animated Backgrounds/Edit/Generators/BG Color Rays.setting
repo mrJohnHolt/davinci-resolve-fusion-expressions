@@ -1,0 +1,237 @@
+{
+	Tools = ordered() {
+		BGColorRays = GroupOperator {
+			Inputs = ordered() {
+				Input1 = InstanceInput {
+					SourceOp = "FastNoise5",
+					Source = "Contrast",
+					Default = 2.65,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "FastNoise5",
+					Source = "Brightness",
+					Default = -0.09,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "FastNoise5",
+					Source = "LockXY",
+					Default = 0,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "FastNoise5",
+					Source = "XScale",
+					Default = 15.43,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "FastNoise5",
+					Source = "YScale",
+					Default = 0,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "FastNoise5",
+					Source = "Angle",
+					Default = -41.7,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "FastNoise5",
+					Source = "SeetheRate",
+					Name = "Speed",
+					Default = 0.134,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Type",
+					Default = 1,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Color1Red",
+					Name = "Color 1",
+					ControlGroup = 9,
+					Default = 0,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Color1Green",
+					ControlGroup = 9,
+					Default = 0,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Color1Blue",
+					ControlGroup = 9,
+					Default = 0,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Color1Alpha",
+					ControlGroup = 9,
+					Default = 0,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Color2Red",
+					Name = "Color 2",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Color2Green",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Color2Blue",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Color2Alpha",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "GradientType",
+					Default = 1,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Start",
+					DefaultX = 0.5,
+					DefaultY = 0.992,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Gradient",
+				},
+				Input20 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "GradientInterpolationMethod",
+				},
+				Input21 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Offset",
+					Default = 0,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "Repeat",
+					Default = 0,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "FastNoise6",
+					Source = "SubPixel",
+					Default = 0,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "Vector6",
+					Source = "Distance",
+					Name = "Color Length",
+					Default = 0.52,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "SoftGlow2",
+					Source = "Threshold",
+					Default = 0.709,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "SoftGlow2",
+					Source = "Gain",
+					Default = 0.63,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "SoftGlow2",
+					Source = "XGlowSize",
+					Default = 26.8,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "SoftGlow2",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				FastNoise5 = FastNoise {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Contrast = Input { Value = 2.65, },
+						Brightness = Input { Value = -0.09, },
+						LockXY = Input { Value = 0, },
+						XScale = Input { Value = 15.43, },
+						YScale = Input { Value = 0, },
+						Angle = Input { Value = -41.7, },
+						SeetheRate = Input { Value = 0.134, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -1100, 709.5 } },
+				},
+				FastNoise6 = FastNoise {
+					CtrlWZoom = false,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "FastNoise5",
+							Source = "Output",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Detail = Input { Value = 0, },
+						XScale = Input { Value = 11.97, },
+						SeetheRate = Input { Value = 0.11, },
+						Type = Input { Value = 1, },
+						GradientType = Input { Value = 1, },
+						Start = Input { Value = { 0.5, 0.992 }, },
+						End = Input {
+							SourceOp = "Vector6",
+							Source = "Position",
+						},
+						Gradient = Input {
+							Value = Gradient {
+								Colors = {
+									[0] = { 1, 0, 0, 1 },
+									[1] = { 0.368627450980392, 0.0784313725490196, 1, 1 }
+								}
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -990, 709.5 } },
+				},
+				Vector6 = Vector {
+					CtrlWZoom = false,
+					Inputs = {
+						Distance = Input { Value = 0.52, },
+						Angle = Input {
+							Value = -37.9,
+							Expression = "FastNoise5.Angle-90",
+						},
+						ImageAspect = Input { Value = 1.777778, },
+					},
+				},
+				SoftGlow2 = SoftGlow {
+					CtrlWZoom = false,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Threshold = Input { Value = 0.709, },
+						Gain = Input { Value = 0.63, },
+						XGlowSize = Input { Value = 26.8, },
+						Input = Input {
+							SourceOp = "FastNoise6",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -880, 709.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "BGColorRays"
+}

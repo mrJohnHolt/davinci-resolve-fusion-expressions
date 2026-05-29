@@ -1,0 +1,885 @@
+-- Gravity Title Suite
+-- Effects Library Entry: Gravity Thirty Nine
+-- Build Version 1.0
+-- Default Font: Open Sans
+-- Tested on DaVinci Resolve Version 17.3 Studio
+{
+	Tools = ordered() {
+		GTS39 = GroupOperator {
+			
+			Inputs = ordered() {
+				-- label instance
+				Label1 = InstanceInput {
+					SourceOp = "LeftText",
+					Source = "Label1",
+				},
+				-- end of label instance
+				Input1 = InstanceInput {
+					SourceOp = "LeftText",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "LeftText",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "LeftText",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "LeftText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "LeftText",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "LeftText",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "LeftText",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "LeftText",
+					Source = "Size",
+					Default = 0.1378,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "LeftText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1.291,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "LeftText",
+					Source = "TextOutline",
+				},
+				Input11 = InstanceInput {
+					SourceOp = "LeftText",
+					Source = "TextShadow",
+					Default = 1,
+				},
+				-- label instance
+				Label2 = InstanceInput {
+					SourceOp = "RightText",
+					Source = "Label2",
+				},
+				-- end of label instance
+				Input12 = InstanceInput {
+					SourceOp = "RightText",
+					Source = "StyledText",
+				},
+				Input13 = InstanceInput {
+					SourceOp = "RightText",
+					Source = "Font",
+					ControlGroup = 9,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "RightText",
+					Source = "Style",
+					ControlGroup = 9,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "RightText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "RightText",
+					Source = "Green1Clone",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "RightText",
+					Source = "Blue1Clone",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "RightText",
+					Source = "Alpha1Clone",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "RightText",
+					Source = "Size",
+					Default = 0.1378,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "RightText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1.291,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "RightText",
+					Source = "TextOutline",
+				},
+				Input22 = InstanceInput {
+					SourceOp = "RightText",
+					Source = "TextShadow",
+				},
+				-- label instance
+				Label3 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "Label3",
+				},
+				-- end of label instance
+				Input23 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "Type",
+				},
+				Input24 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 16,
+					Default = 1,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 16,
+					Default = 0,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 16,
+					Default = 0,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 16,
+					Default = 1,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "TopRightRed",
+					Name = "Top Right",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "TopRightGreen",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "TopRightBlue",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input31 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "TopRightAlpha",
+					ControlGroup = 17,
+					Default = 1,
+				},
+				Input32 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "BottomLeftRed",
+					Name = "Bottom Left",
+					ControlGroup = 18,
+					Default = 0,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "BottomLeftGreen",
+					ControlGroup = 18,
+					Default = 0,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "BottomLeftBlue",
+					ControlGroup = 18,
+					Default = 0,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "BottomLeftAlpha",
+					ControlGroup = 18,
+					Default = 1,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "BottomRightRed",
+					Name = "Bottom Right",
+					ControlGroup = 19,
+					Default = 0,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "BottomRightGreen",
+					ControlGroup = 19,
+					Default = 0,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "BottomRightBlue",
+					ControlGroup = 19,
+					Default = 0,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "BottomRightAlpha",
+					ControlGroup = 19,
+					Default = 1,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "GradientType",
+				},
+				Input41 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "Start",
+					DefaultX = 0,
+					DefaultY = 0.5,
+				},
+				Input42 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "End",
+					DefaultX = 1,
+					DefaultY = 0.5,
+				},
+				Input43 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "Gradient",
+				},
+				Input44 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "GradientInterpolationMethod",
+				},
+				Input45 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "Offset",
+					Default = 0,
+				},
+				Input46 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "Repeat",
+				},
+				Input47 = InstanceInput {
+					SourceOp = "FrameColor",
+					Source = "SubPixel",
+				},
+				Comments = Input { Value = "Title made by vfxmotion.co.uk", },
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "KeyframeStretcher1",
+					Source = "Result",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				LeftText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						MotionBlur = Input { Value = 0, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.305500982318271, 0.5 }, },
+						LayoutSize = Input {
+							SourceOp = "LeftTextSize",
+							Source = "Value",
+						},
+						CharacterSpacing = Input { Value = 1.291, },
+						SelectElement = Input { Value = 2, },
+						Select = Input { Value = 2, },
+						Enabled3 = Input {
+							Value = 1,
+							Expression = "TextShadow",
+						},
+						ElementShape1 = Input { Expression = "TextOutline", },
+						StyledText = Input { Value = "DRAG", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Light", },
+						Size = Input { Value = 0.1378, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						Label1 = Input { Value = 0, },
+						TextShadow = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4895, 16.5 } },
+					UserControls = ordered() {
+						Label1 = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 11,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Left Text",
+						},
+						TextOutline = {
+							LINKS_Name = "TextOutline",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Integer = false,
+							CBC_TriState = false,
+							INP_External = false,
+							INP_Passive = true,
+						},
+						TextShadow = {
+							LINKS_Name = "TextShadow",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Integer = false,
+							CBC_TriState = false,
+							INP_External = false,
+							INP_Passive = true,
+						},
+						--StyleText Box Modifier
+						StyledText = {
+						TEC_ReadOnly = false, 
+						ICS_ControlPage = "Controls", 
+						LINKID_DataType = "Text", 
+						TEC_Wrap = false, 
+						INPID_InputControl = "TextEditControl", 
+						TEC_Lines = 1, 
+						LINKS_Name = "Left Text", 
+						INPS_DefaultText = "PlaceHolder",
+						INP_External = false,
+						INP_Passive = false,
+						ICD_Width = 1.0,
+						},
+						--End StyleText Box Modifier
+					}
+				},
+				LeftTextSize = BezierSpline {
+					SplineColor = { Red = 225, Green = 0, Blue = 225 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[57] = { 1, RH = { 58.6666666666667, 1 }, Flags = { Linear = true } },
+						[62] = { 0, LH = { 60.3333333333333, 0 } }
+					}
+				},
+				RightText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.707589624121993, 0.5 }, },
+						LayoutSize = Input {
+							SourceOp = "RightTextSize",
+							Source = "Value",
+						},
+						CharacterSpacing = Input { Value = 1.291, },
+						SelectElement = Input { Value = 2, },
+						Select = Input { Value = 2, },
+						Enabled3 = Input { Expression = "TextShadow", },
+						ElementShape1 = Input { Expression = "TextOutline", },
+						StyledText = Input { Value = "DROP", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Light", },
+						Size = Input { Value = 0.1378, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -4565, 16.5 } },
+					UserControls = ordered() {
+						Label2 = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 11,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Right Text",
+						},
+						TextOutline = {
+							LINKS_Name = "TextOutline",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Integer = false,
+							CBC_TriState = false,
+							INP_External = false,
+						},
+						TextShadow = {
+							LINKS_Name = "TextShadow",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Integer = false,
+							CBC_TriState = false,
+							INP_External = false,
+							INP_Passive = true,
+						},
+						--StyleText Box Modifier
+						StyledText = {
+						TEC_ReadOnly = false, 
+						ICS_ControlPage = "Controls", 
+						LINKID_DataType = "Text", 
+						TEC_Wrap = false, 
+						INPID_InputControl = "TextEditControl", 
+						TEC_Lines = 1, 
+						LINKS_Name = "Right Text", 
+						INPS_DefaultText = "PlaceHolder",
+						INP_External = false,
+						INP_Passive = false,
+						ICD_Width = 1.0,
+						},
+						--End StyleText Box Modifier
+					}
+				},
+				RightTextSize = BezierSpline {
+					SplineColor = { Red = 225, Green = 0, Blue = 225 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[58] = { 1, RH = { 59.3333333333333, 1 }, Flags = { Linear = true } },
+						[62] = { 0, LH = { 60.6666666666667, 0 } }
+					}
+				},
+				FrameColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "LMask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -5060, 16.5 } },
+					UserControls = ordered() {
+						Label3 = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 25,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Border Color",
+						}
+					}
+				},
+				LMask = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						MotionBlur = Input { Value = 0, },
+						ShutterAngle = Input { Value = 100, },
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.0111, },
+						Solid = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.295677799607073, 0.5 }, },
+						Width = Input {
+							SourceOp = "LMaskWidth",
+							Source = "Value",
+						},
+						Height = Input {
+							SourceOp = "LMaskHeight",
+							Source = "Value",
+						},
+						CornerRadius = Input {
+							SourceOp = "LMaskCornerRadius",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -5060, -16.5 } },
+				},
+				LMaskWidth = BezierSpline {
+					SplineColor = { Red = 225, Green = 255, Blue = 0 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[58] = { 0.409, RH = { 59.3333333333333, 0.409 }, Flags = { Linear = true } },
+						[62] = { 0, LH = { 60.6666666666667, 0 } }
+					}
+				},
+				LMaskHeight = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[58] = { 0.189, RH = { 59.3333333333333, 0.189 }, Flags = { Linear = true } },
+						[62] = { 0, LH = { 60.6666666666667, 0 } }
+					}
+				},
+				LMaskCornerRadius = BezierSpline {
+					SplineColor = { Red = 34, Green = 185, Blue = 239 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[25] = { 1, RH = { 26.3333333333333, 1 }, Flags = { Linear = true } },
+						[29] = { 0, LH = { 27.6666666666667, 0 }, RH = { 37.6666666666667, 0 } },
+						[55] = { 0, LH = { 46.3333333333333, 0 }, RH = { 56, 0 } },
+						[58] = { 1, LH = { 57, 1 } }
+					}
+				},
+				BG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -5060, 115.5 } },
+				},
+				Merge1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "FrameColor",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "LeftText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4895, 49.5 } },
+				},
+				Transform1 = Transform {
+					Inputs = {
+						MotionBlur = Input { Value = 0, },
+						Size = Input {
+							SourceOp = "Transform1Size",
+							Source = "Value",
+						},
+						Angle = Input {
+							SourceOp = "Transform1Angle",
+							Source = "Value",
+						},
+						Input = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -4895, 82.5 } },
+				},
+				Transform1Size = BezierSpline {
+					SplineColor = { Red = 225, Green = 0, Blue = 225 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[12] = { 0, RH = { 15, 0 }, Flags = { Linear = true } },
+						[21] = { 1, LH = { 18, 1 } }
+					}
+				},
+				Transform1Angle = BezierSpline {
+					SplineColor = { Red = 14, Green = 221, Blue = 144 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[12] = { -190, RH = { 15, -190 }, Flags = { Linear = true } },
+						[21] = { 0, LH = { 18, 0 }, RH = { 22.3333333333333, 0 } },
+						[25] = { 5.76, LH = { 23.6666666666667, 5.76 }, RH = { 26, 5.76 } },
+						[28] = { 0, LH = { 27, 0 } }
+					}
+				},
+				Merge2 = Merge {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "CMask",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4895, 115.5 } },
+				},
+				CMask = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.500191006330496, 0.5 }, },
+						Width = Input { Value = 0.02, },
+						Height = Input {
+							SourceOp = "CMaskHeight",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -4895, 148.5 } },
+				},
+				CMaskHeight = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[27] = { 0, RH = { 27.3333333333333, 0 }, Flags = { Linear = true } },
+						[28] = { 0.1683, LH = { 27.6666666666667, 0.1683 }, RH = { 37, 0.1683 } },
+						[55] = { 0.1683, LH = { 46, 0.1683 }, RH = { 55.6666666666667, 0.1683 } },
+						[57] = { 0, LH = { 56.3333333333333, 0 } }
+					}
+				},
+				RMask = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						MotionBlur = Input { Value = 0, },
+						ShutterAngle = Input { Value = 100, },
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.0111, },
+						Solid = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.704946810011915, 0.5 }, },
+						Width = Input {
+							SourceOp = "RMaskWidth",
+							Source = "Value",
+						},
+						Height = Input {
+							SourceOp = "RMaskHeight",
+							Source = "Value",
+						},
+						CornerRadius = Input {
+							SourceOp = "RMaskCornerRadius",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -4785, -16.5 } },
+				},
+				RMaskWidth = BezierSpline {
+					SplineColor = { Red = 225, Green = 255, Blue = 0 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[58] = { 0.409, RH = { 59.3333333333333, 0.409 }, Flags = { Linear = true } },
+						[62] = { 0, LH = { 60.6666666666667, 0 } }
+					}
+				},
+				RMaskHeight = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[58] = { 0.189, RH = { 59.3333333333333, 0.189 }, Flags = { Linear = true } },
+						[62] = { 0, LH = { 60.6666666666667, 0 } }
+					}
+				},
+				RMaskCornerRadius = BezierSpline {
+					SplineColor = { Red = 34, Green = 185, Blue = 239 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[25] = { 1, RH = { 26.3333333333333, 1 }, Flags = { Linear = true } },
+						[29] = { 0, LH = { 27.6666666666667, 0 }, RH = { 37.6666666666667, 0 } },
+						[55] = { 0, LH = { 46.3333333333333, 0 }, RH = { 56, 0 } },
+						[58] = { 1, LH = { 57, 1 } }
+					}
+				},
+				Instance_LeftFrame = Background {
+					NameSet = true,
+					SourceOp = "FrameColor",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "RMask",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4785, 16.5 } },
+					UserControls = ordered() {
+						Label2 = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 24,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Left Color",
+						}
+					}
+				},
+				Merge1_1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Instance_LeftFrame",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "RightText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4675, 49.5 } },
+				},
+				Transform1_1 = Transform {
+					Inputs = {
+						MotionBlur = Input { Value = 0, },
+						Size = Input {
+							SourceOp = "Transform1_1Size",
+							Source = "Value",
+						},
+						Angle = Input {
+							SourceOp = "Transform1_1Angle",
+							Source = "Value",
+						},
+						Input = Input {
+							SourceOp = "Merge1_1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -4675, 82.5 } },
+				},
+				Transform1_1Size = BezierSpline {
+					SplineColor = { Red = 225, Green = 0, Blue = 225 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[12] = { 0, RH = { 15, 0 }, Flags = { Linear = true } },
+						[21] = { 1, LH = { 18, 1 } }
+					}
+				},
+				Transform1_1Angle = BezierSpline {
+					SplineColor = { Red = 14, Green = 221, Blue = 144 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[12] = { -263, RH = { 15, -263 }, Flags = { Linear = true } },
+						[21] = { 0, LH = { 18, 0 }, RH = { 22.3333333333333, 0 } },
+						[25] = { 5.76, LH = { 23.6666666666667, 5.76 }, RH = { 26, 5.76 } },
+						[28] = { 0, LH = { 27, 0 } }
+					}
+				},
+				Merge2_2 = Merge {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "CenterMask",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "Merge2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform1_1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4675, 115.5 } },
+				},
+				Merge2_1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge2_2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4675, 148.5 } },
+				},
+				KeyframeStretcher1 = KeyStretcher {
+					Inputs = {
+						Keyframes = Input {
+							SourceOp = "Merge2_1",
+							Source = "Output",
+						},
+						SourceEnd = Input { Value = 70, },
+						StretchStart = Input { Value = 30, },
+						StretchEnd = Input { Value = 62, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4510, 148.5 } },
+				},
+				CenterMask = RectangleMask {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.500191006330496, 0.5 }, },
+						Width = Input { Value = 0.02, },
+						Height = Input {
+							SourceOp = "CenterMaskHeight",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -4510, 115.5 } },
+				},
+				CenterMaskHeight = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[27] = { 0, RH = { 27.3333333333333, 0 }, Flags = { Linear = true } },
+						[28] = { 0.1683, LH = { 27.6666666666667, 0.1683 }, RH = { 37, 0.1683 } },
+						[55] = { 0.1683, LH = { 46, 0.1683 }, RH = { 55.6666666666667, 0.1683 } },
+						[57] = { 0, LH = { 56.3333333333333, 0 } }
+					}
+				}
+			},
+		}
+	},
+	ActiveTool = "GTS3901"
+}
+--[[
+	No Warranty Implied
+THE MACRO PACK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+]]

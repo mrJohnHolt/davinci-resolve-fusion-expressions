@@ -1,0 +1,316 @@
+{
+	Tools = ordered() {
+		YTSubscribe = GroupOperator {
+			CustomData = { HelpPage = "https://resolveassets.co.uk/knowledge-base/",},
+			Inputs = ordered() {
+				-- label instance
+			MainText = InstanceInput {
+				SourceOp = "MainText",
+				Source = "MainText",
+			},
+		-- end of label instance
+				Input1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Font",
+					ControlGroup = 1,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Style",
+					ControlGroup = 1,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Size",
+					Default = 0.0634,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Center",
+				},
+				-- label instance
+			Position = InstanceInput {
+				SourceOp = "Position",
+				Source = "Position",
+			},
+		-- end of label instance
+				Input5 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Center",
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Pivot",
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Position",
+					Source = "UseSizeAndAspect",
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Size",
+					Default = 1,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Position",
+					Source = "XSize",
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Position",
+					Source = "YSize",
+					Default = 1,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "Position",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				MainText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Offset5 = Input {
+							Value = Point {
+								X = -0.175,
+								Y = -0.0033
+							},
+						},
+						Offset4 = Input {
+							Value = Point {
+								X = -0.045,
+								Y = -0.002
+							},
+						},
+						Level5 = Input { Value = 1, },
+						Round5 = Input { Value = 0.189, },
+						ExtendVertical4 = Input { Value = 0.25, },
+						Red5 = Input { Value = 0.976, },
+						Red4 = Input { Value = 0.835, },
+						ExtendVertical5 = Input { Value = -0.0528, },
+						Blue4 = Input { Value = 0.210972481203007, },
+						ExtendHorizontal4 = Input { Value = 0.7, },
+						Blue5 = Input { Value = 0.976, },
+						Green4 = Input { Value = 0.206245, },
+						Green5 = Input { Value = 0.976, },
+						PriorityBack5 = Input { Value = 5.51, },
+						Position5 = Input { Value = 1, },
+						ExtendHorizontal5 = Input { Value = -1.272, },
+						Position4 = Input { Value = 1, },
+						Round4 = Input { Value = 0.2, },
+						ElementShape5 = Input { Value = 2, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.516707707659376, 0.5 }, },
+						LayoutRotation = Input { Value = 1, },
+						Background = Input { Value = 0, },
+						SelectElement = Input { Value = 3, },
+						Select = Input { Value = 3, },
+						Name4 = Input { Value = "Background", },
+						Name5 = Input { Value = "Button", },
+						StyledText = Input { Value = "SUBSCRIBE", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Regular", },
+						Size = Input { Value = 0.0634, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3960, 247.5 } },
+					UserControls = ordered() { MainText = { INP_MaxAllowed = 1000000, INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 4, INP_MaxScale = 1, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", INP_Passive = true, INP_External = false, LINKS_Name = "MainText", } }
+				},
+				Position = Transform {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3630, 346.5 } },
+					UserControls = ordered() { Position = { INP_MaxAllowed = 1000000, INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 8, INP_MaxScale = 1, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", INP_Passive = true, INP_External = false, LINKS_Name = "Position", } }
+				},
+				BG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4290, 346.5 } },
+				},
+				BGMask = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.475838926174497, 0.5 }, },
+						Width = Input { Value = 0.35, },
+						Height = Input { Value = 0.1229116945107, },
+						CornerRadius = Input { Value = 0.3, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4180, 280.5 } },
+				},
+				BGColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BGMask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0.7098039215686, },
+						TopLeftGreen = Input { Value = 0.0235294117647, },
+						TopLeftBlue = Input { Value = 0.0235294117647, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4180, 313.5 } },
+				},
+				M1 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "BGColor",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4180, 346.5 } },
+				},
+				BMask = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.494845637583893, 0.5 }, },
+						Width = Input { Value = 0.306, },
+						Height = Input { Value = 0.2, },
+						CornerRadius = Input { Value = 0.3, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4070, 247.5 } },
+				},
+				TMask = TriangleMask {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BMask",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						JoinStyle = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Point1 = Input { Value = { 0.433929148199816, 0.424956306974052 }, },
+						Point2 = Input { Value = { 0.593277216315611, 0.503935325921324 }, },
+						Point3 = Input { Value = { 0.4347545024732, 0.566959254448433 }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4070, 280.5 } },
+				},
+				Button = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "TMask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 500, },
+						Height = Input { Value = 500, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4070, 313.5 } },
+				},
+				M2 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Button",
+							Source = "Output",
+						},
+						Center = Input { Value = { 0.352348993288591, 0.5 }, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -4070, 346.5 } },
+				},
+				M6 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "MainText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3960, 280.5 } },
+				},
+				T1 = Transform {
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "M6",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3960, 313.5 } },
+				},
+				M3 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "T1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3960, 346.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "YTSubscribe"
+}

@@ -1,0 +1,178 @@
+{
+	Tools = ordered() {
+		YTElementTool01 = MacroOperator {
+			Inputs = ordered() {
+				Input1 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Clip",
+					Name = "Filename",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Reverse",
+					Default = 0,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Loop",
+					Default = 1,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Resize",
+					Source = "UseFrameFormatSettings",
+					Default = 0,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Resize",
+					Source = "ResetSize",
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Center",
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Pivot",
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Position",
+					Source = "UseSizeAndAspect",
+					Default = 1,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Size",
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Position",
+					Source = "XSize",
+					Default = 1,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Position",
+					Source = "YSize",
+					Default = 1,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "M1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Loader1 = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "E:\\Davinci Pack Production\\Mega Pack\\YouTube End Screens\\YouTubeBugs\\YT-png-Overlays\\6 line pop 4\\6 line pop 4_01.png",
+							FormatID = "PNGFormat",
+							StartFrame = 1,
+							Length = 24,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 23,
+							ExtendFirst = 0,
+							ExtendLast = 0,
+							Loop = 0,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 23
+						}
+					},
+					Inputs = {
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, },
+						Loader = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 16.5 } },
+					UserControls = ordered() {
+						Loader = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 3,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "PNG Loader",
+						}
+					}
+				},
+				Resize = BetterResize {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 976, },
+						Height = Input { Value = 1080, },
+						HiQOnly = Input { Value = 0, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						Input = Input {
+							SourceOp = "Loader1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 49.5 } },
+				},
+				Position = Transform {
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Resize",
+							Source = "Output",
+						},
+						Position = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 82.5 } },
+					UserControls = ordered() {
+						Position = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 7,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Global Position",
+						}
+					}
+				},
+				M1 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Position",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 115.5 } },
+				},
+				BG = Background {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 115.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "YTElementTool01"
+}

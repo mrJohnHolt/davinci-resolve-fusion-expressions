@@ -1,0 +1,768 @@
+{
+	Tools = ordered() {
+		GTS107 = GroupOperator {
+			Inputs = ordered() {
+				Input1 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "StyledText",
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Font",
+					ControlGroup = 6,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Style",
+					ControlGroup = 6,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Green1Clone",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Blue1Clone",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Alpha1Clone",
+					ControlGroup = 7,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Size",
+					Default = 0.03,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "XTun",
+					Default = 0.0714,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "YTun",
+					Default = -0.038,
+				},
+				
+				Input20 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 12,
+					Default = 1,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 12,
+					Default = 1,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 12,
+					Default = 1,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 12,
+					Default = 1,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Center",
+				},
+				Input25 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Size",
+					Default = 1,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				MainOutput2 = InstanceOutput {
+					SourceOp = "Text1",
+					Source = "Output",
+				},
+				Output1 = InstanceOutput {
+					SourceOp = "XYPath2",
+					Source = "Heading",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "GlobalPosition",
+					Source = "Output",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "XYPath4",
+					Source = "Heading",
+				},
+				Output3 = InstanceOutput {
+					SourceOp = "XYPath3",
+					Source = "Heading",
+				},
+				Output4 = InstanceOutput {
+					SourceOp = "XYPath1_1",
+					Source = "Heading",
+				},
+				Output5 = InstanceOutput {
+					SourceOp = "XYPath1",
+					Source = "Heading",
+				},
+				MainOutput3 = InstanceOutput {
+					SourceOp = "Rectangle1",
+					Source = "Mask",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Text1 = TextPlus {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						StyledText = Input { Value = "HIDDEN IN\nPLAIN SIGHT", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = -1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, -49.5 } },
+					UserControls = ordered() {
+						--StyleText Box Modifier
+						StyledText = {
+						TEC_ReadOnly = false, 
+						ICS_ControlPage = "Controls", 
+						LINKID_DataType = "Text", 
+						TEC_Wrap = false, 
+						INPID_InputControl = "TextEditControl", 
+						TEC_Lines = 2, 
+						LINKS_Name = "Main Text", 
+						INPS_DefaultText = "PlaceHolder",
+						INP_External = false,
+						INP_Passive = false,
+						ICD_Width = 1.0,
+						},
+						--End StyleText Box Modifier
+					}
+					
+				},
+				Text2 = TextPlus {
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input {
+							SourceOp = "XYPath2",
+							Source = "Value",
+						},
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.03, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						XTun = Input { Value = 0.0714, },
+						YTun = Input { Value = -0.038, },
+						StyledText = Input { Value = "vfxmotion.co.uk", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, -49.5 } },
+					UserControls = ordered() {
+						XTun = {
+							LINKS_Name = "XTun",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "SliderControl",
+							INP_Default = 0.0500000007450581,
+							INP_Integer = false,
+							INP_MinScale = 0,
+							INP_MaxScale = 0.5,
+							INP_MinAllowed = -1000000,
+							INP_MaxAllowed = 1000000,
+							ICD_Center = 0.25,
+						},
+						YTun = {
+							LINKS_Name = "YTun",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "SliderControl",
+							INP_Default = -0.025000000372529,
+							INP_Integer = false,
+							INP_MinScale = -0.5,
+							INP_MaxScale = 0.5,
+							INP_MinAllowed = -1000000,
+							INP_MaxAllowed = 1000000,
+							ICD_Center = 0,
+						},
+						StyledText = {
+							LINKS_Name = "Styled Text",
+							LINKID_DataType = "Text",
+							INPID_InputControl = "TextEditControl",
+							TEC_Lines = 1,
+							TEC_Wrap = false,
+							TEC_ReadOnly = false,
+						}
+					}
+				},
+				XYPath2 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CtrlWZoom = false,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						X = Input {
+							Value = 0.40186875,
+							Expression = "(Rectangle1.Center.X-(Rectangle1.Width/2))+Text2.XTun",
+						},
+						Y = Input {
+							Value = 0.348574074074074,
+							Expression = " (Rectangle1.Center.Y-(Rectangle1.Height/2))+Text2.YTun",
+						},
+					},
+				},
+				LineColor = Background {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "XF1",
+							Source = "Output",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -440, -16.5 } },
+				},
+				GlobalPosition = Transform {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Dissolve1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 16.5 } },
+				},
+				Dissolve1 = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\" } } },
+					Inputs = {
+						Mix = Input { Expression = "iif((comp.RenderEnd-time)<(comp.RenderEnd/2),0,1)", },
+						Background = Input {
+							SourceOp = "TimeSpeed1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 16.5 } },
+				},
+				Transform1 = Transform {
+					Inputs = {
+						Center = Input {
+							SourceOp = "XYPath4",
+							Source = "Value",
+						},
+						Input = Input {
+							SourceOp = "Text2",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, -16.5 } },
+				},
+				XYPath4 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CtrlWZoom = false,
+					Inputs = {
+						X = Input { Value = 0.5, },
+						Y = Input {
+							SourceOp = "Transform1CenterXYPath4Y",
+							Source = "Value",
+						},
+					},
+				},
+				Transform1CenterXYPath4Y = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 0 },
+					KeyFrames = {
+						[0] = { 0.4, RH = { 23.3, 0.4 } },
+						[30] = { 0.5, LH = { 9.55, 0.5 } }
+					}
+				},
+				iText1 = TextPlus {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					SourceOp = "Text1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						Layout = Input { },
+						Center = Input {
+							SourceOp = "XYPath3",
+							Source = "Value",
+						},
+						LayoutRotation = Input { },
+						Background = Input { },
+						TransformTransform = Input { },
+						TransformRotation = Input { },
+						TransformShear = Input { },
+						TransformSize = Input { },
+						Properties1 = Input { },
+						Softness1 = Input { },
+						Position1 = Input { },
+						Rotation1 = Input { },
+						Shear1 = Input { },
+						Size1 = Input { },
+						TextText = Input { },
+						HorizontalLeftCenterRight = Input { Value = -1, },
+						Start = Input {
+							SourceOp = "iText1Start",
+							Source = "Value",
+						},
+						End = Input {
+							SourceOp = "iText1End",
+							Source = "Value",
+						},
+						AdvancedFontControls = Input { },
+						ClearManualKerningPlacementOnSelection = Input { },
+						ClearAllManualKerningPlacement = Input { },
+						Internal = Input { },
+						TabSpacing = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, -16.5 } },
+					UserControls = ordered() {
+						StyledText = {
+							LINKS_Name = "Styled Text",
+							LINKID_DataType = "Text",
+							INPID_InputControl = "TextEditControl",
+							TEC_Lines = 2,
+							TEC_Wrap = true,
+							TEC_ReadOnly = false,
+						}
+					}
+				},
+				XYPath3 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						X = Input {
+							Value = 0.33046875,
+							Expression = "(Rectangle1.Center.X-(Rectangle1.Width/2))",
+						},
+						Y = Input { Value = 0.5, },
+					},
+				},
+				iText1Start = BezierSpline {
+					SplineColor = { Red = 232, Green = 6, Blue = 244 },
+					KeyFrames = {
+						[0] = { 0, RH = { 10, 0 }, Flags = { Linear = true } },
+						[30] = { 0, LH = { 20, 0 }, Flags = { Linear = true } }
+					}
+				},
+				iText1End = BezierSpline {
+					SplineColor = { Red = 72, Green = 233, Blue = 54 },
+					KeyFrames = {
+						[0] = { 0, RH = { 29.8, 0 } },
+						[30] = { 1, LH = { 9.85, 1 } }
+					}
+				},
+				Instance_Background1 = Background {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					SourceOp = "LineColor",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "XF2",
+							Source = "Output",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, -16.5 } },
+				},
+				XF1 = Transform {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						Center = Input { Expression = "Rectangle1.Center", },
+						Input = Input {
+							SourceOp = "R2",
+							Source = "Mask",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -440, -49.5 } },
+				},
+				XF2 = Transform {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						Center = Input { Expression = "Rectangle1.Center", },
+						Input = Input {
+							SourceOp = "R3",
+							Source = "Mask",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, -49.5 } },
+				},
+				M2 = Merge {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Instance_Background1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 16.5 } },
+				},
+				R3 = RectangleMask {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.003, },
+						Solid = Input { Value = 0, },
+						CapStyle = Input { Value = 0, },
+						WritePosition = Input { Value = 0.472, },
+						WriteLength = Input { Expression = "R2.WriteLength", },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "XYPath1_1",
+							Source = "Value",
+						},
+						Width = Input {
+							Value = 0.3390625,
+							Expression = "Rectangle1.Width",
+						},
+						Height = Input {
+							Value = 0.113425925925926,
+							Expression = "Rectangle1.Height/2",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, -82.5 } },
+				},
+				XYPath1_1 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						X = Input { Value = 0.5, },
+						Y = Input {
+							Value = 0.443287037037037,
+							Expression = ".5-(Rectangle1.Height/4)",
+						},
+					},
+				},
+				R2 = RectangleMask {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					Inputs = {
+						ShowViewControls = Input { Value = 0, },
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.003, },
+						Solid = Input { Value = 0, },
+						CapStyle = Input { Value = 0, },
+						WritePosition = Input { Value = 0.307, },
+						WriteLength = Input {
+							SourceOp = "R2Length",
+							Source = "Value",
+						},
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "XYPath1",
+							Source = "Value",
+						},
+						Width = Input {
+							Value = 0.3390625,
+							Expression = "Rectangle1.Width",
+						},
+						Height = Input {
+							Value = 0.113425925925926,
+							Expression = "Rectangle1.Height/2",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -440, -82.5 } },
+				},
+				R2Length = BezierSpline {
+					SplineColor = { Red = 141, Green = 167, Blue = 243 },
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					KeyFrames = {
+						[0] = { 0, RH = { 10, 0 } },
+						[30] = { 1, LH = { 20, 1 } }
+					}
+				},
+				XYPath1 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					Inputs = {
+						X = Input { Value = 0.5, },
+						Y = Input {
+							Value = 0.556712962962963,
+							Expression = "(Rectangle1.Height/4)+.5",
+						},
+					},
+				},
+				M3 = Merge {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "iText1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 16.5 } },
+				},
+				Rectangle1 = RectangleMask {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						CapStyle = Input { Value = 2, },
+						WritePosition = Input { Value = 0.534, },
+						WriteLength = Input { Value = 0.49, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input {
+							Value = 0.3390625,
+							Expression = "((Text1.Output.DataWindow[3]-Text1.Output.DataWindow[1])/Text1.Output.Width) +WE",
+						},
+						Height = Input {
+							Value = 0.226851851851852,
+							Expression = "((Text1.Output.DataWindow[4]-Text1.Output.DataWindow[2])/Text1.Output.Height)+HE",
+						},
+						WE = Input { Value = 0.05, },
+						HE = Input { Value = 0.05, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, -82.5 } },
+					UserControls = ordered() { WE = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 0.100000001490116, INP_Default = 0.0500000007450581, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "WE" }, HE = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 0.100000001490116, INP_Default = 0.0500000007450581, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "HE" } }
+				},
+				Merge1 = Merge {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle2",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 16.5 } },
+				},
+				Rectangle2 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							Value = { 0.40186875, 0.348574074074074 },
+							Expression = "Text2.Center",
+						},
+						Width = Input {
+							Value = 0.144791666666667,
+							Expression = "((Text2.Output.DataWindow[3]-Text2.Output.DataWindow[1])/Text2.Output.Width) ",
+						},
+						Height = Input {
+							Value = 0.0268518518518519,
+							Expression = "((Text2.Output.DataWindow[4]-Text2.Output.DataWindow[2])/Text2.Output.Height)",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 49.5 } },
+				},
+				TimeSpeed1 = TimeSpeed {
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\" } } },
+					Inputs = {
+						Speed = Input { Value = -1, },
+						Input = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, -49.5 } },
+				},
+				M1 = Merge {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "Plate",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "LineColor",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -440, 16.5 } },
+				},
+				Plate = Background {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -550, 16.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "GTS107"
+}

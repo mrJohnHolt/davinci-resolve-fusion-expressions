@@ -1,0 +1,218 @@
+{
+	Tools = ordered() {
+		YTColorElementTool = MacroOperator {
+			Inputs = ordered() {
+				Input1 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Clip",
+					Name = "Filename",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Reverse",
+					Default = 0,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Loop",
+					Default = 0,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Resize1",
+					Source = "UseFrameFormatSettings",
+					Default = 0,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Resize1",
+					Source = "ResetSize",
+					Name = "Reset Clip Size",
+					Default = 0,
+				},
+				-- label instance
+			BGColor = InstanceInput {
+				SourceOp = "BGColor",
+				Source = "BGColor",
+			},
+		-- end of label instance
+				Input6 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 6,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 6,
+					Default = 0,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 6,
+					Default = 0,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 6,
+					Default = 1,
+				},-- label instance
+				Position = InstanceInput {
+					SourceOp = "Position",
+					Source = "Position",
+				},
+			-- end of label instance
+				Input10 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Center",
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Pivot",
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Position",
+					Source = "UseSizeAndAspect",
+					Default = 1,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Size",
+					Default = 1,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "Position",
+					Source = "XSize",
+					Default = 1,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Position",
+					Source = "YSize",
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "Position",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Loader1 = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "E:\\Davinci Pack Production\\Mega Pack\\YouTube End Screens\\YouTubeBugs\\YT-png-Overlays\\Element 01\\Element 01.png",
+							FormatID = "PNGFormat",
+							StartFrame = 1,
+							Length = 51,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 50,
+							ExtendFirst = 0,
+							ExtendLast = 0,
+							Loop = 1,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 50
+						}
+					},
+					Inputs = {
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 49.5 } },
+					UserControls = ordered() { Loader = { INP_MaxAllowed = 1000000, INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 3, INP_MaxScale = 1, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", INP_Passive = true, INP_External = false, LINKS_Name = "Loader", } }
+				},
+				Resize1 = BetterResize {
+					Inputs = {
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1080, },
+						HiQOnly = Input { Value = 0, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						Input = Input {
+							SourceOp = "Loader1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 82.5 } },
+				},
+				BGColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 550, 115.5 } },
+					UserControls = ordered() { BGColor = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 4, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Element Color", } }
+				},
+				Position = Transform {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "BGColor",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 660, 115.5 } },
+					UserControls = ordered() {
+						Position = {
+							LINKS_Name = "Global Element Position",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 7,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				BG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 115.5 } },
+				},
+				Merge1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Resize1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 115.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "YTColorElementTool"
+}

@@ -1,0 +1,355 @@
+{
+	Tools = ordered() {
+		GTS08 = GroupOperator {
+			Inputs = ordered() {
+				Input1 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Red1Clone",
+					Name = "Font Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Size",
+					Default = 0.05,
+					Name = "Font Size",
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftRed",
+					Name = "Line Color",
+					ControlGroup = 6,
+					Default = 1,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 6,
+					Default = 0,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 6,
+					Default = 0,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 6,
+					Default = 1,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Center",
+					Name = "Position",
+				},
+				Input15 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Size",
+					Default = 1,
+					Name = "Global Size",
+				},
+				Input16 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "GlobalPosition",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Text1 = TextPlus {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						StyledText = Input { Value = "STRATERGY FOR DATABASE VERSIONS.", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.05, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 16.5 } },
+					UserControls = ordered() {
+						--StyleText Box Modifier
+						StyledText = {
+						TEC_ReadOnly = false, 
+						ICS_ControlPage = "Controls", 
+						LINKID_DataType = "Text", 
+						TEC_Wrap = true, 
+						INPID_InputControl = "TextEditControl", 
+						TEC_Lines = 2, 
+						LINKS_Name = "Main Text", 
+						INPS_DefaultText = "PlaceHolder",
+						INP_External = false,
+						INP_Passive = false,
+						ICD_Width = 1.0,
+						},
+						--End StyleText Box Modifier
+
+					}
+					
+				},
+				LineColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 715, 16.5 } },
+				},
+				GlobalPosition = Transform {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Dissolve1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 1155, 49.5 } },
+				},
+				Dissolve1 = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						Mix = Input { Expression = "iif((comp.RenderEnd-time)<(comp.RenderEnd/2),0,1)", },
+						Background = Input {
+							SourceOp = "TimeSpeed1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 1045, 49.5 } },
+				},
+				Rectangle1 = RectangleMask {
+					Inputs = {
+						ShowViewControls = Input { Value = 0, },
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.003, },
+						Solid = Input { Value = 0, },
+						CapStyle = Input { Value = 0, },
+						WritePosition = Input { Value = 0.228, },
+						WriteLength = Input {
+							SourceOp = "Rectangle1Length",
+							Source = "Value",
+						},
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Expression = "Text1.Center", },
+						Width = Input {
+							Value = 0.567708333333333,
+							Expression = "((Text1.Output.DataWindow[3]-Text1.Output.DataWindow[1])/Text1.Output.Width) +.025",
+						},
+						Height = Input {
+							Value = 0.0657407407407407,
+							Expression = "((Text1.Output.DataWindow[4]-Text1.Output.DataWindow[2])/Text1.Output.Height)+.025",
+						},
+						CornerRadius = Input { Value = 0.772, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 715, -16.5 } },
+				},
+				Rectangle1Length = BezierSpline {
+					SplineColor = { Red = 141, Green = 167, Blue = 243 },
+					KeyFrames = {
+						[0] = { 0, RH = { 0.333333333333333, 0.0174453187476479 } },
+						[1] = { 0.0523359562429438, LH = { 0.666666666666667, 0.0348906374952959 }, RH = { 1.33333333333333, 0.0697334585845137 }, Flags = { Linear = true } },
+						[2] = { 0.104528463267653, LH = { 1.66666666666667, 0.0871309609260836 }, RH = { 2.33333333333333, 0.121830463858513 }, Flags = { Linear = true } },
+						[3] = { 0.156434465040231, LH = { 2.66666666666667, 0.139132464449372 }, RH = { 3.33333333333333, 0.173593540299407 }, Flags = { Linear = true } },
+						[4] = { 0.207911690817759, LH = { 3.66666666666667, 0.190752615558583 }, RH = { 4.33333333333333, 0.22488080891268 }, Flags = { Linear = true } },
+						[5] = { 0.258819045102521, LH = { 4.66666666666667, 0.2418499270076 }, RH = { 5.33333333333333, 0.275551694859996 }, Flags = { Linear = true } },
+						[6] = { 0.309016994374947, LH = { 5.66666666666667, 0.292284344617472 }, RH = { 6.33333333333333, 0.325467312765065 }, Flags = { Linear = true } },
+						[7] = { 0.3583679495453, LH = { 6.66666666666667, 0.341917631155183 }, RH = { 7.33333333333333, 0.3744908473888 }, Flags = { Linear = true } },
+						[8] = { 0.4067366430758, LH = { 7.66666666666667, 0.3906137452323 }, RH = { 8.33333333333333, 0.422487928630382 }, Flags = { Linear = true } },
+						[9] = { 0.453990499739547, LH = { 8.66666666666667, 0.438239214184965 }, RH = { 9.33333333333333, 0.469326999826364 }, Flags = { Linear = true } },
+						[10] = { 0.5, LH = { 9.66666666666667, 0.484663499913182 }, RH = { 10.3333333333333, 0.514879678338342 }, Flags = { Linear = true } },
+						[11] = { 0.544639035015027, LH = { 10.6666666666667, 0.529759356676685 }, RH = { 11.3333333333333, 0.559021107440842 }, Flags = { Linear = true } },
+						[12] = { 0.587785252292473, LH = { 11.6666666666667, 0.573403179866658 }, RH = { 12.3333333333333, 0.601630298544928 }, Flags = { Linear = true } },
+						[13] = { 0.629320391049838, LH = { 12.6666666666667, 0.615475344797383 }, RH = { 13.3333333333333, 0.642590462819511 }, Flags = { Linear = true } },
+						[14] = { 0.669130606358858, LH = { 13.6666666666667, 0.655860534589185 }, RH = { 14.3333333333333, 0.681789331301421 }, Flags = { Linear = true } },
+						[15] = { 0.707106781186548, LH = { 14.6666666666667, 0.694448056243984 }, RH = { 15.3333333333333, 0.71911946261683 }, Flags = { Linear = true } },
+						[16] = { 0.743144825477394, LH = { 15.6666666666667, 0.731132144047112 }, RH = { 16.3333333333333, 0.754478537470586 }, Flags = { Linear = true } },
+						[17] = { 0.777145961456971, LH = { 16.6666666666667, 0.765812249463779 }, RH = { 17.3333333333333, 0.787769639096296 }, Flags = { Linear = true } },
+						[18] = { 0.809016994374947, LH = { 17.6666666666667, 0.798393316735622 }, RH = { 18.3333333333333, 0.81890151889844 }, Flags = { Linear = true } },
+						[19] = { 0.838670567945424, LH = { 18.6666666666667, 0.828786043421932 }, RH = { 19.3333333333333, 0.847788846558429 }, Flags = { Linear = true } },
+						[20] = { 0.866025403784439, LH = { 19.6666666666667, 0.856907125171434 }, RH = { 20.3333333333333, 0.874352443919082 }, Flags = { Linear = true } },
+						[21] = { 0.891006524188368, LH = { 20.6666666666667, 0.882679484053725 }, RH = { 21.3333333333333, 0.898519502006445 }, Flags = { Linear = true } },
+						[22] = { 0.913545457642601, LH = { 21.6666666666667, 0.906032479824523 }, RH = { 22.3333333333333, 0.920223780594134 }, Flags = { Linear = true } },
+						[23] = { 0.933580426497202, LH = { 22.6666666666667, 0.926902103545668 }, RH = { 23.3333333333333, 0.939405789763186 }, Flags = { Linear = true } },
+						[24] = { 0.951056516295154, LH = { 23.6666666666667, 0.94523115302917 }, RH = { 24.3333333333333, 0.956012952959792 }, Flags = { Linear = true } },
+						[25] = { 0.965925826289068, LH = { 24.6666666666667, 0.96096938962443 }, RH = { 25.3333333333333, 0.969999751103981 }, Flags = { Linear = true } },
+						[26] = { 0.978147600733806, LH = { 25.6666666666667, 0.974073675918893 }, RH = { 26.3333333333333, 0.98132784735425 }, Flags = { Linear = true } },
+						[27] = { 0.987688340595138, LH = { 26.6666666666667, 0.984508093974694 }, RH = { 27.3333333333333, 0.989966192186183 }, Flags = { Linear = true } },
+						[28] = { 0.994521895368273, LH = { 27.6666666666667, 0.992244043777228 }, RH = { 28.3333333333333, 0.99589110849704 }, Flags = { Linear = true } },
+						[29] = { 0.998629534754574, LH = { 28.6666666666667, 0.997260321625807 }, RH = { 29.3333333333333, 0.999086356503049 }, Flags = { Linear = true } },
+						[30] = { 1, LH = { 29.6666666666667, 0.999543178251525 }, Flags = { Linear = true } }
+					}
+				},
+				TimeSpeed1 = TimeSpeed {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						},
+					},
+					Inputs = {
+						Speed = Input { Value = -1, },
+						Input = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 1045, -16.5 } },
+				},
+				IText1 = TextPlus {
+					NameSet = true,
+					SourceOp = "Text1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						Layout = Input { },
+						LayoutRotation = Input { },
+						Background = Input { },
+						TransformTransform = Input { },
+						TransformRotation = Input { },
+						TransformShear = Input { },
+						TransformSize = Input { },
+						Properties1 = Input { },
+						Softness1 = Input { },
+						Position1 = Input { },
+						Rotation1 = Input { },
+						Shear1 = Input { },
+						Size1 = Input { },
+						TextText = Input { },
+						Start = Input {
+							SourceOp = "IText1Start",
+							Source = "Value",
+						},
+						End = Input {
+							SourceOp = "IText1End",
+							Source = "Value",
+						},
+						AdvancedFontControls = Input { },
+						ClearManualKerningPlacementOnSelection = Input { },
+						ClearAllManualKerningPlacement = Input { },
+						Internal = Input { },
+						TabSpacing = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 49.5 } },
+				},
+				IText1Start = BezierSpline {
+					SplineColor = { Red = 232, Green = 6, Blue = 244 },
+					KeyFrames = {
+						[0] = { 0, RH = { 10, 0 }, Flags = { Linear = true } },
+						[30] = { 0, LH = { 20, 0 }, Flags = { Linear = true } }
+					}
+				},
+				IText1End = BezierSpline {
+					SplineColor = { Red = 72, Green = 233, Blue = 54 },
+					KeyFrames = {
+						[0] = { 0, RH = { 10, 0.333333333333333 }, Flags = { Linear = true } },
+						[30] = { 1, LH = { 20, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Merge1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "IText1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "LineColor",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 715, 49.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "GTS08"
+}

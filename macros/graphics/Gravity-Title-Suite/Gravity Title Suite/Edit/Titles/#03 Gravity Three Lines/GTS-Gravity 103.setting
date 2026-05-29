@@ -1,0 +1,604 @@
+{
+	Tools = ordered() {
+		GTS103 = GroupOperator {
+			Inputs = ordered() {
+				-- This code is for a label in the inspector
+				Label01 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label01", --Same as Label
+				Name = "Text Controls", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input11 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "StyledText",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Font",
+					ControlGroup = 1,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Style",
+					ControlGroup = 1,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Red1Clone",
+					Name = "Font Color",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Green1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Blue1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Alpha1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "LineSpacingClone",
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Center",
+					Name = "Text Positioning",
+				},
+				-- This code is for a label in the inspector
+				Label02 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label02", --Same as Label
+				Name = "Line Color Controls", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input12 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftRed",
+					Name = "Line Color",
+					ControlGroup = 8,
+					Default = 1,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 8,
+					Default = 0,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 8,
+					Default = 0,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 8,
+					Default = 1,
+				},
+				-- This code is for a label in the inspector
+				Label03 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label03", --Same as Label
+				Name = "Global Position", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input16 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Center",
+				},
+				Input17 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Size",
+					Default = 1,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "GlobalPosition",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Text1 = TextPlus {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						Label01 = Input { Value = 1, },
+						StyledText = Input { Value = "DEBUNKING MYTHS\nABOUT LIFE\nAND OTHER STUFF!", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, -49.5 } },
+					UserControls = ordered() {
+						Label01 = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = false,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Label01",
+						},
+						StyledText = {
+							TEC_ReadOnly = false,
+							LINKID_DataType = "Text",
+							TEC_Wrap = true,
+							INPID_InputControl = "TextEditControl",
+							TEC_Lines = 3,
+							LINKS_Name = "Styled Text",
+						},
+							--This is the code for the label inside the node
+							Label02 = { --must match label in inspector section
+							INP_Integer = false,
+							LBLC_DropDownButton = false, --true = drop down, false = label
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 4,--No of controls from the macro editor
+							INP_External = false,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Label02",
+							},
+							--This is the code for the label inside the node
+							Label03 = { --must match label in inspector section
+							INP_Integer = false,
+							LBLC_DropDownButton = false, --true = drop down, false = label
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 4,--No of controls from the macro editor
+							INP_External = false,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Label03",
+							},
+							
+					}
+				},
+				BGColor = Background {
+					ExtentSet = true,
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						},
+					},
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle1",
+							Source = "Mask",
+						},
+						GlobalIn = Input { Value = 1, },
+						GlobalOut = Input { Value = 149, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, -16.5 } },
+				},
+				GlobalPosition = Transform {
+					CtrlWZoom = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } }, },
+					Inputs = {
+						Input = Input {
+							SourceOp = "Dissolve1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 770, 49.5 } },
+				},
+				XF = Transform {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						Input = Input {
+							SourceOp = "Text1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, -16.5 } },
+				},
+				Rectangle1 = RectangleMask {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						},
+					},
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.003, },
+						Solid = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input {
+							Value = 0.505729166666667,
+							Expression = "((Text1.Output.DataWindow[3]-Text1.Output.DataWindow[1])/Text1.Output.Width) +WE",
+						},
+						Height = Input {
+							Value = 0.341666666666667,
+							Expression = "((Text1.Output.DataWindow[4]-Text1.Output.DataWindow[2])/Text1.Output.Height)+HE",
+						},
+						CornerRadius = Input { Value = 0.05, },
+						Angle = Input {
+							SourceOp = "Rectangle1Angle",
+							Source = "Value",
+						},
+						HE = Input {
+							SourceOp = "Calculation2",
+							Source = "Result",
+						},
+						WE = Input {
+							SourceOp = "Calculation1",
+							Source = "Result",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, -49.5 } },
+					UserControls = ordered() { HE = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 0.100000001490116, INP_Default = 0.0500000007450581, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "HE" }, WE = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 0.100000001490116, INP_Default = 0.0500000007450581, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "WE" } }
+				},
+				Rectangle1Angle = BezierSpline {
+					SplineColor = { Red = 14, Green = 221, Blue = 144 },
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					KeyFrames = {
+						[0] = { 720, RH = { 3.33333333333333, 720 } },
+						[10] = { 0, LH = { 1.04, 0 } }
+					}
+				},
+				Calculation2 = Calculation {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						FirstOperand = Input { Value = 0.05, },
+						SecondOperand = Input {
+							SourceOp = "CalculationonRectangle1SecondOperand1",
+							Source = "Value",
+						},
+					},
+				},
+				CalculationonRectangle1SecondOperand1 = BezierSpline {
+					SplineColor = { Red = 241, Green = 192, Blue = 193 },
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					KeyFrames = {
+						[0] = { -0.25, RH = { 3.33333333333333, -0.166666666666667 }, Flags = { Linear = true } },
+						[10] = { 0, LH = { 6.66666666666667, -0.0833333333333333 }, RH = { 10.3333333333333, 0 }, Flags = { Linear = true } },
+						[11] = { 0, LH = { 10.6666666666667, 0 }, RH = { 17.3333333333333, 0 }, Flags = { Linear = true } },
+						[30] = { 0, LH = { 23.6666666666667, 0 }, Flags = { Linear = true } }
+					}
+				},
+				Calculation1 = Calculation {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						FirstOperand = Input { Value = 0.05, },
+						SecondOperand = Input {
+							SourceOp = "CalculationonRectangle1SecondOperand",
+							Source = "Value",
+						},
+					},
+				},
+				CalculationonRectangle1SecondOperand = BezierSpline {
+					SplineColor = { Red = 241, Green = 192, Blue = 193 },
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					KeyFrames = {
+						[10] = { -0.505, RH = { 10.3333333333333, -0.505 } },
+						[11] = { -0.505, LH = { 10.6668062045415, -0.513413143335327 }, RH = { 17.3326998949051, -0.345099327653646 } },
+						[30] = { 0, LH = { 23.6666666666667, 0 } }
+					}
+				},
+				TimeSpeed1 = TimeSpeed {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						Speed = Input { Value = -1, },
+						Input = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 550, -16.5 } },
+				},
+				Transform1 = Transform {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						Input = Input {
+							SourceOp = "BGColor",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 16.5 } },
+				},
+				Dissolve1 = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						Mix = Input {
+							Value = 0,
+							Expression = "iif((comp.RenderEnd-time)<(comp.RenderEnd/2),0,1)",
+						},
+						Background = Input {
+							SourceOp = "TimeSpeed1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 550, 49.5 } },
+				},
+				Merge1 = Merge {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						Background = Input {
+							SourceOp = "Plate",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 49.5 } },
+				},
+				M1 = Merge {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle1_1",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "XF",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 49.5 } },
+				},
+				Plate = Background {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Visual Fx Macros\\" } } },
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 49.5 } },
+				},
+				Rectangle1_1 = RectangleMask {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input {
+							Value = 0.505729166666667,
+							Expression = "((Text1.Output.DataWindow[3]-Text1.Output.DataWindow[1])/Text1.Output.Width) +WE",
+						},
+						Height = Input {
+							Value = 0.341666666666667,
+							Expression = "((Text1.Output.DataWindow[4]-Text1.Output.DataWindow[2])/Text1.Output.Height)+HE",
+						},
+						CornerRadius = Input { Value = 0.05, },
+						Angle = Input {
+							SourceOp = "Rectangle1_1Angle",
+							Source = "Value",
+						},
+						HE = Input {
+							SourceOp = "Calculation2_1",
+							Source = "Result",
+						},
+						WE = Input {
+							SourceOp = "Calculation1_1",
+							Source = "Result",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 82.5 } },
+					UserControls = ordered() { HE = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 0.100000001490116, INP_Default = 0.0500000007450581, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "HE" }, WE = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 0.100000001490116, INP_Default = 0.0500000007450581, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "WE" } }
+				},
+				Rectangle1_1Angle = BezierSpline {
+					SplineColor = { Red = 14, Green = 221, Blue = 144 },
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					KeyFrames = {
+						[0] = { 720, RH = { 3.33333333333333, 720 } },
+						[10] = { 0, LH = { 1.04, 0 } }
+					}
+				},
+				Calculation2_1 = Calculation {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						FirstOperand = Input { Value = 0.05, },
+						SecondOperand = Input {
+							SourceOp = "CalculationonRectangle1_1SecondOperand",
+							Source = "Value",
+						},
+					},
+				},
+				CalculationonRectangle1_1SecondOperand = BezierSpline {
+					SplineColor = { Red = 241, Green = 192, Blue = 193 },
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					KeyFrames = {
+						[0] = { -0.25, RH = { 3.33333333333333, -0.166666666666667 }, Flags = { Linear = true } },
+						[10] = { 0, LH = { 6.66666666666667, -0.0833333333333333 }, RH = { 10.3333333333333, 0 }, Flags = { Linear = true } },
+						[11] = { 0, LH = { 10.6666666666667, 0 }, RH = { 17.3333333333333, 0 }, Flags = { Linear = true } },
+						[30] = { 0, LH = { 23.6666666666667, 0 }, Flags = { Linear = true } }
+					}
+				},
+				Calculation1_1 = Calculation {
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					Inputs = {
+						FirstOperand = Input { Value = 0.05, },
+						SecondOperand = Input {
+							SourceOp = "CalculationonRectangle1_1SecondOperand1",
+							Source = "Value",
+						},
+					},
+				},
+				CalculationonRectangle1_1SecondOperand1 = BezierSpline {
+					SplineColor = { Red = 241, Green = 192, Blue = 193 },
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "D:\\Visual Fx Macros\\"
+							}
+						}
+					},
+					KeyFrames = {
+						[10] = { -0.505, RH = { 10.3333333333333, -0.505 } },
+						[11] = { -0.505, LH = { 10.6668062045415, -0.513413143335327 }, RH = { 17.3326998949051, -0.345099327653646 } },
+						[30] = { 0, LH = { 23.6666666666667, 0 } }
+					}
+				}
+			},
+		}
+	},
+	ActiveTool = "GTS103"
+}

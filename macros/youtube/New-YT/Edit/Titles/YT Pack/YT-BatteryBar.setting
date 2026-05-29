@@ -1,0 +1,303 @@
+{
+	Tools = ordered() {
+		YTBatteryBar = GroupOperator {
+			CustomData = { HelpPage = "https://resolveassets.co.uk/knowledge-base/",},
+			Inputs = ordered() {
+				-- label instance
+			Position = InstanceInput {
+				SourceOp = "Position",
+				Source = "Position",
+			},
+		-- end of label instance
+				Input1 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Center",
+				},
+			
+				Input3 = InstanceInput {
+					SourceOp = "Position",
+					Source = "UseSizeAndAspect",
+					Default = 1,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Size",
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Position",
+					Source = "XSize",
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Position",
+					Source = "YSize",
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Angle",
+					Default = 0,
+				},
+				-- label instance
+			BGColor = InstanceInput {
+				SourceOp = "BGColor",
+				Source = "BGColor",
+			},
+		-- end of label instance
+				Input8 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 8,
+					Default = 0.661,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 8,
+					Default = 0.087913,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 8,
+					Default = 0.087913,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 8,
+					Default = 1,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "Position",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Position = Transform {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "BGColor",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -110, 214.5 } },
+					UserControls = ordered() {
+						Position = {
+							LINKS_Name = "Position",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 6,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				BGColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Merge2",
+							Source = "Output",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0.661, },
+						TopLeftGreen = Input { Value = 0.087913, },
+						TopLeftBlue = Input { Value = 0.087913, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 214.5 } },
+					UserControls = ordered() {
+						BGColor = {
+							LINKS_Name = "Battery Color",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 4,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				BattAcid1 = PolylineMask {
+					DrawMode = "ModifyOnly",
+					DrawMode2 = "InsertAndModify",
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Maximum" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Polyline = Input {
+							SourceOp = "BattAcid1Polyline",
+							Source = "Value",
+						},
+						Polyline2 = Input {
+							Value = Polyline {
+							},
+							Disabled = true,
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 115.5 } },
+				},
+				BattAcid1Polyline = BezierSpline {
+					SplineColor = { Red = 96, Green = 255, Blue = 47 },
+					NameSet = true,
+					KeyFrames = {
+						[103] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+								Closed = true,
+								Points = {
+									{ Linear = true, X = 0.3, Y = 0.125, LX = 0, LY = -0.0833333358168602, RX = -0.216666666666667, RY = 0 },
+									{ Linear = true, X = -0.35, Y = 0.125, LX = 0.216666674613953, LY = 0, RX = 0, RY = -0.0833333333333333 },
+									{ Linear = true, X = -0.35, Y = -0.125, LX = 0, LY = 0.0833333358168602, RX = 0.216666666666667, RY = 0 },
+									{ Linear = true, X = 0.3, Y = -0.125, LX = -0.216666674613953, LY = 0, RX = 0, RY = 0.0833333333333334 }
+								}
+							} }
+					}
+				},
+				AcidLevel1 = Transform {
+					NameSet = true,
+					Inputs = {
+						Center = Input { Value = { 0.494, 0.5 }, },
+						Pivot = Input { Value = { 0.154, 0.5 }, },
+						UseSizeAndAspect = Input { Value = 0, },
+						XSize = Input {
+							Value = 0,
+							Expression = "(comp.RenderEnd-time)/comp.RenderEnd",
+						},
+						Input = Input {
+							SourceOp = "BattAcid1",
+							Source = "Mask",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 148.5 } },
+				},
+				Polygon16 = PolylineMask {
+					DrawMode = "ModifyOnly",
+					DrawMode2 = "InsertAndModify",
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.04, },
+						PaintMode = Input { Value = FuID { "Invert" }, },
+						Solid = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Polyline = Input {
+							SourceOp = "Polygon16Polyline",
+							Source = "Value",
+						},
+						Polyline2 = Input {
+							Value = Polyline {
+							},
+							Disabled = true,
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 82.5 } },
+				},
+				Polygon16Polyline = BezierSpline {
+					SplineColor = { Red = 173, Green = 255, Blue = 47 },
+					NameSet = true,
+					KeyFrames = {
+						[103] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+								Closed = true,
+								Points = {
+									{ Linear = true, X = 0.35, Y = 0.1875, LX = 0, LY = 0, RX = 0, RY = -0.0416666666666667 },
+									{ Linear = true, X = 0.35, Y = 0.0625, LX = 0, LY = 0.0416666679084301, RX = 0.0166666666666666, RY = 0 },
+									{ Linear = true, X = 0.4, Y = 0.0625, LX = -0.0166666671633721, LY = 0, RX = 0, RY = -0.0416666666666667 },
+									{ Linear = true, X = 0.4, Y = -0.0625, LX = 0, LY = 0.0416666679084301, RX = -0.0166666666666666, RY = 0 },
+									{ Linear = true, X = 0.35, Y = -0.0625, LX = 0.016666667163372, LY = 0, RX = 0, RY = -0.0416666666666666 },
+									{ Linear = true, X = 0.35, Y = -0.1875, LX = 0, LY = 0.0416666679084301, RX = -0.25, RY = 0 },
+									{ Linear = true, X = -0.4, Y = -0.1875, LX = 0.25, LY = 0, RX = 0, RY = 0.125 },
+									{ Linear = true, X = -0.4, Y = 0.1875, LX = 0, LY = -0.125, RX = 0.25, RY = 0 },
+									{ Linear = true, X = 0.35, Y = 0.1875, LX = -0.25, LY = 0, RX = 0, RY = 0 }
+								}
+							} }
+					}
+				},
+				Polygon17 = PolylineMask {
+					DrawMode = "ModifyOnly",
+					DrawMode2 = "InsertAndModify",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Polygon16",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Maximum" }, },
+						Solid = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Polyline = Input {
+							SourceOp = "Polygon17Polyline",
+							Source = "Value",
+						},
+						Polyline2 = Input {
+							Value = Polyline {
+							},
+							Disabled = true,
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 115.5 } },
+				},
+				Polygon17Polyline = BezierSpline {
+					SplineColor = { Red = 96, Green = 255, Blue = 47 },
+					NameSet = true,
+					KeyFrames = {
+						[103] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+								Closed = true,
+								Points = {
+									{ X = 0.375, Y = 0.3125, LX = 0.0414218753576279, LY = 0, RX = -0.266666666666667, RY = 0 },
+									{ Linear = true, X = -0.425, Y = 0.3125, LX = 0.266666674613953, LY = 0, RX = -0.041421875, RY = 0 },
+									{ X = -0.5, Y = 0.21875, LX = 0, LY = 0.0517773441970348, RX = 0, RY = -0.145833333333333 },
+									{ Linear = true, X = -0.5, Y = -0.21875, LX = 0, LY = 0.14583332836628, RX = 0, RY = -0.05177734375 },
+									{ X = -0.425, Y = -0.3125, LX = -0.0414218753576279, LY = 0, RX = 0.266666666666667, RY = 0 },
+									{ Linear = true, X = 0.375, Y = -0.3125, LX = -0.266666674613953, LY = 0, RX = 0.0414218750000001, RY = 0 },
+									{ X = 0.45, Y = -0.21875, LX = 0, LY = -0.0517773441970348, RX = 0, RY = 0.0104166666666666 },
+									{ Linear = true, X = 0.45, Y = -0.1875, LX = 0, LY = -0.0104166669771075, RX = 0.00416666666666654, RY = 0 },
+									{ Linear = true, X = 0.4625, Y = -0.1875, LX = -0.00416666679084299, LY = 0, RX = 0.0207109375, RY = 0 },
+									{ X = 0.5, Y = -0.140625, LX = 0, LY = -0.0258886720985174, RX = 0, RY = 0.09375 },
+									{ Linear = true, X = 0.5, Y = 0.140625, LX = 0, LY = -0.09375, RX = 0, RY = 0.025888671875 },
+									{ X = 0.4625, Y = 0.1875, LX = 0.0207109376788139, LY = 0, RX = -0.00416666666666654, RY = 0 },
+									{ Linear = true, X = 0.45, Y = 0.1875, LX = 0.00416666679084299, LY = 0, RX = 0, RY = 0.0104166666666667 },
+									{ Linear = true, X = 0.45, Y = 0.21875, LX = 0, LY = -0.0104166669771075, RX = 0, RY = 0.05177734375 }
+								}
+							} }
+					}
+				},
+				Merge2 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Polygon17",
+							Source = "Mask",
+						},
+						Foreground = Input {
+							SourceOp = "AcidLevel1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 148.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "YTBatteryBar"
+}

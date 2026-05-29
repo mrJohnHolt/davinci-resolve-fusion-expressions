@@ -1,0 +1,451 @@
+{
+	Tools = ordered() {
+		BGColorRipples = GroupOperator {
+			Inputs = ordered() {
+				C1 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "C1",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Center",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Detail",
+					Default = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Contrast",
+					Default = 3.1,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Brightness",
+					Default = -0.83,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "LockXY",
+					Default = 0,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "XScale",
+					Default = 2,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "YScale",
+					Default = 17.8,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Angle",
+					Default = -36.5,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Seethe",
+					Default = 0,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "SeetheRate",
+					Default = 0.276,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Discontinuous",
+					Default = 1,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Inverted",
+					Default = 1,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Type",
+					Default = 0,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Color1Red",
+					Name = "Color 1",
+					ControlGroup = 14,
+					Default = 0,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Color1Green",
+					ControlGroup = 14,
+					Default = 0,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Color1Blue",
+					ControlGroup = 14,
+					Default = 0,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Color1Alpha",
+					ControlGroup = 14,
+					Default = 0,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Color2Red",
+					Name = "Color 2",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Color2Green",
+					ControlGroup = 15,
+					Default = 0,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Color2Blue",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Color2Alpha",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "GradientType",
+				},
+				Input23 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Start",
+					DefaultX = 0,
+					DefaultY = 0.5,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "End",
+					DefaultX = 1,
+					DefaultY = 0.5,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Gradient",
+				},
+				Input26 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "GradientInterpolationMethod",
+				},
+				Input27 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Offset",
+					Default = 0,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Repeat",
+					Default = 0,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "SubPixel",
+					Default = 0,
+				},
+				C2 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "C2",
+				},
+				Input30 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Center",
+				},
+				Input31 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Detail",
+					Default = 2,
+				},
+				Input32 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Contrast",
+					Default = 3.1,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Brightness",
+					Default = -0.83,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "LockXY",
+					Default = 0,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "XScale",
+					Default = 18.58,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "YScale",
+					Default = 1.73,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Angle",
+					Default = -133.1,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Seethe",
+					Default = 0.457,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "SeetheRate",
+					Default = 0.299,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Discontinuous",
+					Default = 1,
+				},
+				Input41 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Inverted",
+					Default = 1,
+				},
+				Input42 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Type",
+					Default = 0,
+				},
+				Input43 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Color1Red",
+					Name = "Color 1",
+					ControlGroup = 37,
+					Default = 0,
+				},
+				Input44 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Color1Green",
+					ControlGroup = 37,
+					Default = 0,
+				},
+				Input45 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Color1Blue",
+					ControlGroup = 37,
+					Default = 0,
+				},
+				Input46 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Color1Alpha",
+					ControlGroup = 37,
+					Default = 0,
+				},
+				Input47 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Color2Red",
+					Name = "Color 2",
+					ControlGroup = 38,
+					Default = 0.5,
+				},
+				Input48 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Color2Green",
+					ControlGroup = 38,
+					Default = 0.5,
+				},
+				Input49 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Color2Blue",
+					ControlGroup = 38,
+					Default = 1,
+				},
+				Input50 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Color2Alpha",
+					ControlGroup = 38,
+					Default = 1,
+				},
+				Input51 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "GradientType",
+				},
+				Input52 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Start",
+					DefaultX = 0,
+					DefaultY = 0.5,
+				},
+				Input53 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "End",
+					DefaultX = 1,
+					DefaultY = 0.5,
+				},
+				Input54 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Gradient",
+				},
+				Input55 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "GradientInterpolationMethod",
+				},
+				Input56 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Offset",
+					Default = 0,
+				},
+				Input57 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "Repeat",
+					Default = 0,
+				},
+				Input58 = InstanceInput {
+					SourceOp = "FastNoise1_1",
+					Source = "SubPixel",
+					Default = 0,
+				},
+				Input59 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "Threshold",
+					Default = 0.102,
+				},
+				Input60 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "Gain",
+					Default = 2.362,
+				},
+				Input61 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "LockXY",
+					Default = 1,
+				},
+				Input62 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "XGlowSize",
+					Default = 3.9,
+				},
+				Input63 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "YGlowSize",
+					Default = 10,
+				},
+				Input64 = InstanceInput {
+					SourceOp = "SoftGlow1",
+					Source = "ClippingMode",
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "SoftGlow1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				FastNoise1 = FastNoise {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Contrast = Input { Value = 3.1, },
+						Brightness = Input { Value = -0.83, },
+						LockXY = Input { Value = 0, },
+						YScale = Input { Value = 17.8, },
+						Angle = Input { Value = -36.5, },
+						SeetheRate = Input { Value = 0.276, },
+						Discontinuous = Input { Value = 1, },
+						Inverted = Input { Value = 1, },
+						Color2Green = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, -115.5 } },
+					UserControls = ordered() {
+						C1 = {
+							LINKS_Name = "Color 1",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 29,
+							ICS_ControlPage = "Controls",
+						}
+					}
+				},
+				FastNoise1_1 = FastNoise {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Contrast = Input { Value = 3.1, },
+						Brightness = Input { Value = -0.83, },
+						LockXY = Input { Value = 0, },
+						XScale = Input { Value = 18.58, },
+						YScale = Input { Value = 1.73, },
+						Angle = Input { Value = -133.1, },
+						Seethe = Input { Value = 0.457, },
+						SeetheRate = Input { Value = 0.299, },
+						Discontinuous = Input { Value = 1, },
+						Inverted = Input { Value = 1, },
+						Color2Red = Input { Value = 0.5, },
+						Color2Green = Input { Value = 0.5, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, -82.5 } },
+					UserControls = ordered() {
+						C2 = {
+							LINKS_Name = "Color 2",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 29,
+							ICS_ControlPage = "Controls",
+						}
+					}
+				},
+				ChannelBooleans1 = ChannelBoolean {
+					Inputs = {
+						Operation = Input { Value = 8, },
+						Background = Input {
+							SourceOp = "FastNoise1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "FastNoise1_1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -440, -82.5 } },
+				},
+				SoftGlow1 = SoftGlow {
+					CtrlWZoom = false,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Alpha = Input { Value = 0, },
+						Threshold = Input { Value = 0.102, },
+						Gain = Input { Value = 2.362, },
+						XGlowSize = Input { Value = 3.9, },
+						Input = Input {
+							SourceOp = "ChannelBooleans1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, -82.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "BGColorRipples"
+}

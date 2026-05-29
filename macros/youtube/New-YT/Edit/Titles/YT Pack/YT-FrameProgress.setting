@@ -1,0 +1,414 @@
+{
+	Tools = ordered() {
+		YTFrameProgress = GroupOperator {
+			CustomData = { HelpPage = "https://resolveassets.co.uk/knowledge-base/",},
+			Inputs = ordered() {
+				-- label instance
+			MainText = InstanceInput {
+				SourceOp = "MainText",
+				Source = "MainText",
+			},
+		-- end of label instance
+				Input1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Font",
+					ControlGroup = 1,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Style",
+					ControlGroup = 1,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Green1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Blue1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Alpha1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Size",
+					Default = 0.15,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Center",
+				},
+				-- label instance
+			ColourChanger = InstanceInput {
+				SourceOp = "ColourChanger",
+				Source = "ColourChanger",
+			},
+		-- end of label instance
+				Input9 = InstanceInput {
+					SourceOp = "ColourChanger",
+					Source = "WheelHue1",
+					ControlGroup = 5,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "ColourChanger",
+					Source = "WheelSaturation1",
+					ControlGroup = 5,
+					Default = 1,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "ColourChanger",
+					Source = "WheelTintAngle1",
+					ControlGroup = 5,
+					Default = 1.823792,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "ColourChanger",
+					Source = "WheelTintLength1",
+					ControlGroup = 5,
+					Default = 0.0012,
+				},
+				-- label instance
+			Position = InstanceInput {
+				SourceOp = "Position",
+				Source = "Position",
+			},
+		-- end of label instance
+				Input13 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Center",
+				},
+				Input14 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Pivot",
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Position",
+					Source = "UseSizeAndAspect",
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Size",
+					Default = 1,
+				},
+				
+				Input18 = InstanceInput {
+					SourceOp = "Position",
+					Source = "XSize",
+					Default = 1,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "Position",
+					Source = "YSize",
+					Default = 1,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Angle",
+					Default = 0,
+				},
+				-- label instance
+			LineColor = InstanceInput {
+				SourceOp = "LineColor",
+				Source = "LineColor",
+			},
+		-- end of label instance
+				Input21 = InstanceInput {
+					SourceOp = "PolylineStroke1",
+					Source = "PaintApplyColor.Red",
+					Name = "Color",
+					ControlGroup = 14,
+					Default = 0.898,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "PolylineStroke1",
+					Source = "PaintApplyColor.Green",
+					Name = "Color",
+					ControlGroup = 14,
+					Default = 0.254134,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "PolylineStroke1",
+					Source = "PaintApplyColor.Blue",
+					Name = "Color",
+					ControlGroup = 14,
+					Default = 0.470472976,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "PolylineStroke1",
+					Source = "PaintApplyColor.Alpha",
+					Name = "Color",
+					ControlGroup = 14,
+					Default = 1,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "KeyframeStretcher1",
+					Source = "Result",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				MainText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						StyledText = Input {
+							Value = "80%",
+							Expression = "math.floor(PolylineStroke1.WriteOnEnd*100)..\"%\"",
+						},
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold Italic", },
+						Size = Input { Value = 0.15, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3630, 1105.5 } },
+					UserControls = ordered() {
+						MainText = {
+							LINKS_Name = "MainText",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 8,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				ColourChanger = ColorCorrector {
+					NameSet = true,
+					Inputs = {
+						WheelTintAngle1 = Input { Value = 1.823792, },
+						WheelTintLength1 = Input { Value = 0.0012, },
+						ColorRanges = Input {
+							Value = ColorCurves {
+								Curves = {
+									{
+										Points = {
+											{ 0, 1 },
+											{ 0.4, 0.2 },
+											{ 0.6, 0 },
+											{ 1, 0 }
+										}
+									},
+									{
+										Points = {
+											{ 0, 0 },
+											{ 0.4, 0 },
+											{ 0.6, 0.2 },
+											{ 1, 1 }
+										}
+									}
+								}
+							},
+						},
+						HistogramIgnoreTransparent = Input { Value = 1, },
+						Input = Input {
+							SourceOp = "LineColor",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3740, 1138.5 } },
+					UserControls = ordered() {
+						ColourChanger = {
+							LINKS_Name = "ColourChanger",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 4,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				Position = Transform {
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3520, 1138.5 } },
+					UserControls = ordered() {
+						Position = {
+							LINKS_Name = "Position",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 7,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				LineColor = Paint {
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Paint = Input {
+							SourceOp = "PolylineStroke2",
+							Source = "Out",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3850, 1138.5 } },
+					UserControls = ordered() {
+						LineColor = {
+							LINKS_Name = "LineColor",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 4,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				PolylineStroke2 = PolylineStroke {
+					Points = {
+					},
+					IsThreaded = false,
+					Brushes = { "SoftBrush" },
+					ApplyModes = { "PaintApplyColor" },
+					CtrlWZoom = false,
+					Inputs = {
+						Paint = Input {
+							SourceOp = "PolylineStroke1",
+							Source = "Out",
+						},
+						["PaintApplyColor.Red"] = Input { Value = 0.615135184, },
+						["PaintApplyColor.Green"] = Input { Value = 0.874, },
+						["PaintApplyColor.Blue"] = Input { Value = 0.121486, },
+						Polyline = Input {
+							Value = Polyline {
+							},
+						},
+					},
+				},
+				PolylineStroke1 = PolylineStroke {
+					Points = {
+					},
+					IsThreaded = false,
+					Brushes = { "SoftBrush" },
+					ApplyModes = { "PaintApplyColor" },
+					Inputs = {
+						["PaintApplyColor.Red"] = Input { Value = 0.898, },
+						["PaintApplyColor.Green"] = Input { Value = 0.254134, },
+						["PaintApplyColor.Blue"] = Input { Value = 0.470472976, },
+						StrokeControls = Input { Value = 1, },
+						WriteOnStart = Input {
+							SourceOp = "PolylineStroke1Start",
+							Source = "Value",
+						},
+						WriteOnEnd = Input {
+							SourceOp = "PolylineStroke1End",
+							Source = "Value",
+						},
+						Polyline = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, X = -0.444594591856003, Y = -0.447115391492844, RX = 0.297297296384433, RY = 0 },
+									{ Linear = true, X = 0.447297297297297, Y = -0.447115391492844, LX = -0.297297296384433, LY = 0, RX = 0, RY = 0.266026848616349 },
+									{ Linear = true, X = 0.447297297297297, Y = 0.350965154356204, LX = 0, LY = -0.266026848616349, RX = -0.297748089918365, RY = -1.29526019539602e-016 },
+									{ Linear = true, X = -0.445946972457797, Y = 0.350965154356204, LX = 0.297748089918365, LY = 1.29526019539602e-016, RX = 5.55111512312578e-017, RY = -0.252405051452801 },
+									{ Linear = true, X = -0.445946972457797, Y = -0.406250000002199, LX = -5.55111512312578e-017, LY = 0.252405051452801 }
+								}
+							},
+						},
+					},
+				},
+				PolylineStroke1Start = BezierSpline {
+					SplineColor = { Red = 232, Green = 6, Blue = 244 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 48, 0 }, Flags = { Linear = true } },
+						[144] = { 0, LH = { 96, 0 }, Flags = { Linear = true } }
+					}
+				},
+				PolylineStroke1End = BezierSpline {
+					SplineColor = { Red = 72, Green = 233, Blue = 54 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 1, RH = { 48, 0.666666666666667 }, Flags = { Linear = true } },
+						[144] = { 0, LH = { 96, 0.333333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				BG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3960, 1138.5 } },
+				},
+				Merge1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "ColourChanger",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "MainText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3630, 1138.5 } },
+				},
+				KeyframeStretcher1 = KeyStretcher {
+					CtrlWZoom = false,
+					Inputs = {
+						Keyframes = Input {
+							SourceOp = "Position",
+							Source = "Output",
+						},
+						SourceEnd = Input { Value = 149, },
+						StretchStart = Input { Value = 0, },
+						StretchEnd = Input { Value = 149, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3355, 1138.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "YTFrameProgress"
+}

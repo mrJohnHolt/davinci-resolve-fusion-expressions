@@ -1,0 +1,1617 @@
+{
+	Tools = ordered() {
+		YTEndCardv111 = GroupOperator {
+			Inputs = ordered() {
+				-- label instance
+			MainText = InstanceInput {
+				SourceOp = "MainText",
+				Source = "MainText",
+			},
+		-- end of label instance
+				Input1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 0.7019607843137,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 0.1803921568627,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 0.5058823529412,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Size",
+					Default = 0.025,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "CharacterSpacingClone",
+					Name = "Text Tracking",
+					Default = 1.1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Center",
+					Name = "Text Positioning",
+				},
+				-- label instance
+			SubText = InstanceInput {
+				SourceOp = "SubText",
+				Source = "SubText",
+			},
+		-- end of label instance
+				Input11 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "StyledText",
+				},
+				Input12 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Font",
+					ControlGroup = 8,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Style",
+					ControlGroup = 8,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 9,
+					Default = 0.7019607843137,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Green1Clone",
+					ControlGroup = 9,
+					Default = 0.1803921568627,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Blue1Clone",
+					ControlGroup = 9,
+					Default = 0.5058823529412,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Alpha1Clone",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Size",
+					Default = 0.025,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "CharacterSpacingClone",
+					Name = "Text Tracking",
+					Default = 1.1,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Center",
+					Name = "Text Positioning",
+				},
+				-- label instance
+			BGRH = InstanceInput {
+				SourceOp = "BGRH",
+				Source = "BGRH",
+			},
+		-- end of label instance
+				Input21 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "Type",
+				},
+				Input22 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 14,
+					Default = 0.7019607843137,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "TopLeftGreen",
+					ControlGroup = 14,
+					Default = 0.1803921568627,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "TopLeftBlue",
+					ControlGroup = 14,
+					Default = 0.5058823529412,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "TopLeftAlpha",
+					ControlGroup = 14,
+					Default = 1,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "TopRightRed",
+					Name = "Top Right",
+					ControlGroup = 15,
+					Default = 0,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "TopRightGreen",
+					ControlGroup = 15,
+					Default = 0,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "TopRightBlue",
+					ControlGroup = 15,
+					Default = 0,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "TopRightAlpha",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "BottomLeftRed",
+					Name = "Bottom Left",
+					ControlGroup = 16,
+					Default = 0,
+				},
+				Input31 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "BottomLeftGreen",
+					ControlGroup = 16,
+					Default = 0,
+				},
+				Input32 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "BottomLeftBlue",
+					ControlGroup = 16,
+					Default = 0,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "BottomLeftAlpha",
+					ControlGroup = 16,
+					Default = 1,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "BottomRightRed",
+					Name = "Bottom Right",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "BottomRightGreen",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "BottomRightBlue",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "BottomRightAlpha",
+					ControlGroup = 17,
+					Default = 1,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "GradientType",
+				},
+				Input39 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "Start",
+					DefaultX = 0,
+					DefaultY = 0.5,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "End",
+					DefaultX = 1,
+					DefaultY = 0.5,
+				},
+				Input41 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "Gradient",
+				},
+				Input42 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "GradientInterpolationMethod",
+				},
+				Input43 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "Offset",
+					Default = 0,
+				},
+				Input44 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "Repeat",
+				},
+				Input45 = InstanceInput {
+					SourceOp = "BGRH",
+					Source = "SubPixel",
+				},
+				-- label instance
+			BGLH = InstanceInput {
+				SourceOp = "BGLH",
+				Source = "BGLH",
+			},
+		-- end of label instance
+				Input46 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "Type",
+				},
+				Input47 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 27,
+					Default = 0,
+				},
+				Input48 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "TopLeftGreen",
+					ControlGroup = 27,
+					Default = 0.0535843137255,
+				},
+				Input49 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "TopLeftBlue",
+					ControlGroup = 27,
+					Default = 0.478431372549,
+				},
+				Input50 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "TopLeftAlpha",
+					ControlGroup = 27,
+					Default = 1,
+				},
+				Input51 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "TopRightRed",
+					Name = "Top Right",
+					ControlGroup = 28,
+					Default = 0,
+				},
+				Input52 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "TopRightGreen",
+					ControlGroup = 28,
+					Default = 0,
+				},
+				Input53 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "TopRightBlue",
+					ControlGroup = 28,
+					Default = 0,
+				},
+				Input54 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "TopRightAlpha",
+					ControlGroup = 28,
+					Default = 1,
+				},
+				Input55 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "BottomLeftRed",
+					Name = "Bottom Left",
+					ControlGroup = 29,
+					Default = 0,
+				},
+				Input56 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "BottomLeftGreen",
+					ControlGroup = 29,
+					Default = 0,
+				},
+				Input57 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "BottomLeftBlue",
+					ControlGroup = 29,
+					Default = 0,
+				},
+				Input58 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "BottomLeftAlpha",
+					ControlGroup = 29,
+					Default = 1,
+				},
+				Input59 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "BottomRightRed",
+					Name = "Bottom Right",
+					ControlGroup = 30,
+					Default = 0,
+				},
+				Input60 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "BottomRightGreen",
+					ControlGroup = 30,
+					Default = 0,
+				},
+				Input61 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "BottomRightBlue",
+					ControlGroup = 30,
+					Default = 0,
+				},
+				Input62 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "BottomRightAlpha",
+					ControlGroup = 30,
+					Default = 1,
+				},
+				Input63 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "GradientType",
+				},
+				Input64 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "Start",
+					DefaultX = 0,
+					DefaultY = 0.5,
+				},
+				Input65 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "End",
+					DefaultX = 1,
+					DefaultY = 0.5,
+				},
+				Input66 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "Gradient",
+				},
+				Input67 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "GradientInterpolationMethod",
+				},
+				Input68 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "Offset",
+					Default = 0,
+				},
+				Input69 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "Repeat",
+				},
+				Input70 = InstanceInput {
+					SourceOp = "BGLH",
+					Source = "SubPixel",
+				},
+				-- label instance
+			LineColor = InstanceInput {
+				SourceOp = "LineColor",
+				Source = "LineColor",
+			},
+		-- end of label instance
+				Input75 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 43,
+					Default = 0.6226823529412,
+				},
+				Input76 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 43,
+					Default = 0.1803921568627,
+				},
+				Input77 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 43,
+					Default = 0.7019607843137,
+				},
+				Input78 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 43,
+					Default = 1,
+				},
+				-- label instance
+			Ring = InstanceInput {
+				SourceOp = "Ring",
+				Source = "Ring",
+			},
+		-- end of label instance
+				Input79 = InstanceInput {
+					SourceOp = "Ring",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 44,
+					Default = 1,
+				},
+				Input80 = InstanceInput {
+					SourceOp = "Ring",
+					Source = "TopLeftGreen",
+					ControlGroup = 44,
+					Default = 1,
+				},
+				Input81 = InstanceInput {
+					SourceOp = "Ring",
+					Source = "TopLeftBlue",
+					ControlGroup = 44,
+					Default = 1,
+				},
+				Input82 = InstanceInput {
+					SourceOp = "Ring",
+					Source = "TopLeftAlpha",
+					ControlGroup = 44,
+					Default = 1,
+				},
+				-- label instance
+			Video = InstanceInput {
+				SourceOp = "Video01",
+				Source = "Video",
+			},
+		-- end of label instance
+				Input71 = InstanceInput {
+					SourceOp = "Video01",
+					Source = "Center",
+					Name = "Video 01 Positioning",
+				},
+				Input72 = InstanceInput {
+					SourceOp = "Video01",
+					Source = "Height",
+					Name = "Video 01 Size",
+					Default = 0.34,
+				},
+				Input73 = InstanceInput {
+					SourceOp = "Video02",
+					Source = "Center",
+					Name = "Video 02 Positioning",
+				},
+				Input74 = InstanceInput {
+					SourceOp = "Video02",
+					Source = "Height",
+					Name = "Video 02 Size",
+					Default = 0.34,
+				},
+				Input83 = InstanceInput {
+					SourceOp = "BorderMask",
+					Source = "Center",
+					Name = "Profile Positioning",
+				},
+				Input84 = InstanceInput {
+					SourceOp = "BorderMask",
+					Source = "Height",
+					Name = "Profile Diameter",
+					Default = 0.1851979101153,
+				},
+				
+				
+			},
+			Outputs = {
+				MainOutput2 = InstanceOutput {
+					SourceOp = "BouncePosition",
+					Source = "Output",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "Merge5",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				MainText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.06144, 0.56435 }, },
+						CharacterSpacing = Input { Value = 1.1, },
+						Red1 = Input { Value = 0.7019607843137, },
+						Green1 = Input { Value = 0.1803921568627, },
+						Blue1 = Input { Value = 0.5058823529412, },
+						StyledText = Input { Value = "Next Video", },
+						Font = Input { Value = "Segoe UI", },
+						Style = Input { Value = "Black Italic", },
+						Size = Input { Value = 0.025, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, -16.5 } },
+					UserControls = ordered() { MainText = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 10, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "MainText", } }
+				},
+				SubText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.093111, 0.162003 }, },
+						CharacterSpacing = Input { Value = 1.1, },
+						Red1 = Input { Value = 0.7019607843137, },
+						Green1 = Input { Value = 0.1803921568627, },
+						Blue1 = Input { Value = 0.5058823529412, },
+						StyledText = Input { Value = "Random Video", },
+						Font = Input { Value = "Segoe UI", },
+						Style = Input { Value = "Black Italic", },
+						Size = Input { Value = 0.025, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, -16.5 } },
+					UserControls = ordered() { SubText = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 10, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "SubText", } }
+				},
+				BGRH = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Ellipse1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0.7019607843137, },
+						TopLeftGreen = Input { Value = 0.1803921568627, },
+						TopLeftBlue = Input { Value = 0.5058823529412, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -660, 16.5 } },
+					UserControls = ordered() { BGRH = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 4, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "BGRH", } }
+				},
+				BGLH = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "AngledMask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftGreen = Input { Value = 0.0535843137255, },
+						TopLeftBlue = Input { Value = 0.478431372549, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -550, -49.5 } },
+					UserControls = ordered() { BGLH = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 4, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "BGLH", } }
+				},
+				Video01 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.304203, 0.7178621648793 }, },
+						Width = Input {
+							Value = 0.34,
+							Expression = "Height",
+						},
+						Height = Input { Value = 0.34, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, -49.5 } },
+					UserControls = ordered() { Video = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 6, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Video Controls", } }
+				},
+				Video02 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.349787, 0.3014813200416 }, },
+						Width = Input {
+							Value = 0.34,
+							Expression = "Height",
+						},
+						Height = Input { Value = 0.34, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 115.5 } },
+				},
+				LineColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "VBorder02",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0.6226823529412, },
+						TopLeftGreen = Input { Value = 0.1803921568627, },
+						TopLeftBlue = Input { Value = 0.7019607843137, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 82.5 } },
+					UserControls = ordered() { LineColor = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 4, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "LineColor", } }
+				},
+				Ring = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BorderMask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 16.5 } },
+					UserControls = ordered() { Ring = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 4, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Ring Color", } }
+				},
+				BorderMask = EllipseMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.0104, },
+						Solid = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.720658227848102, 0.312 }, },
+						Width = Input {
+							Value = 0.1851979101153,
+							Expression = "Height",
+						},
+						Height = Input { Value = 0.1851979101153, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, -16.5 } },
+				},
+				BG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -770, 49.5 } },
+				},
+				Rectangle2_1 = RectangleMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.840217879471306, 0.516647834274953 }, },
+						Width = Input { Value = 0.8193378862429, },
+						Height = Input { Value = 0.9114020939804, },
+						Angle = Input { Value = -70.58015, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -660, -49.5 } },
+				},
+				Ellipse1 = EllipseMask {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle2_1",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							Value = { 0.720658227848102, 0.312 },
+							Expression = "BorderMask.Center",
+						},
+						Width = Input {
+							Value = 0.1851979101153,
+							Expression = "Height",
+						},
+						Height = Input {
+							Value = 0.1851979101153,
+							Expression = "BorderMask.Height",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -660, -16.5 } },
+				},
+				Merge2_1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "BGRH",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -660, 49.5 } },
+				},
+				AngledMask = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.264297378290595, 0.304858757062147 }, },
+						Width = Input { Value = 1, },
+						Height = Input { Value = 1.294313, },
+						Angle = Input { Value = -70.73115, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -550, -82.5 } },
+				},
+				MatteControl1 = MatteControl {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						["Solid.MaskNest"] = Input { Value = 1, },
+						["Garbage.Matte"] = Input {
+							SourceOp = "Video01",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "BGLH",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, -16.5 } },
+				},
+				Merge1 = Merge {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Ellipse1_1",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "Merge2_1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "MatteControl1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 49.5 } },
+				},
+				Ellipse1_1 = EllipseMask {
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Video02",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							Value = { 0.720658227848102, 0.312 },
+							Expression = "BorderMask.Center",
+						},
+						Width = Input {
+							Value = 0.1851979101153,
+							Expression = "Height",
+						},
+						Height = Input {
+							Value = 0.1851979101153,
+							Expression = "BorderMask.Height",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 82.5 } },
+				},
+				Merge4 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Ring",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 49.5 } },
+				},
+				Merge6 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge4",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "LineColor",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 49.5 } },
+				},
+				VBorder02 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.00866, },
+						Solid = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							Value = { 0.349787, 0.3014813200416 },
+							Expression = "Video02.Center",
+						},
+						Width = Input {
+							Value = 0.34,
+							Expression = "Height",
+						},
+						Height = Input {
+							Value = 0.34,
+							Expression = "Video02.Height",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 115.5 } },
+				},
+				VBorder01 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.00855, },
+						Solid = Input { Value = 0, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							Value = { 0.304203, 0.7178621648793 },
+							Expression = "Video01.Center",
+						},
+						Width = Input {
+							Value = 0.34,
+							Expression = "Height",
+						},
+						Height = Input {
+							Value = 0.34,
+							Expression = "Video01.Height",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, -49.5 } },
+				},
+				Instance_LineColor = Background {
+					NameSet = true,
+					SourceOp = "LineColor",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "VBorder01",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, -16.5 } },
+				},
+				Merge6_1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge6",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Instance_LineColor",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 49.5 } },
+				},
+				Merge3_1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge6_1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "MainText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 49.5 } },
+				},
+				Merge3_1_1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge3_1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "SubText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 49.5 } },
+				},
+				BouncePosition = Custom {
+					Inputs = {
+						PointIn1 = Input {
+							Value = { 0.5, 0.499999773619384 },
+							Expression = "iif(time<LastFrame,PointIn4,Point(PointIn3.X+NumberIn4*(math.sin(time-LastFrame)*NumberIn6)/math.exp(Decay*(time-LastFrame)/NumberIn6), PointIn3.Y+NumberIn5*(math.sin(time-LastFrame)*NumberIn6)/math.exp(Decay*(time-LastFrame)/NumberIn6)))",
+						},
+						PointIn2 = Input { Value = { 0.5, -0.147409 }, },
+						PointIn4 = Input { Expression = "PointIn3*Animation+PointIn2*(1-Animation)", },
+						NumberIn1 = Input { Expression = "iif(time<LastFrame,NumberIn4,NumberIn3+NumberIn5*(math.sin(time-LastFrame)*NumberIn6)/math.exp(Decay*(time-LastFrame)/NumberIn6))", },
+						NumberIn4 = Input { Expression = "((PointIn3.X-PointIn2.X)/LastFrame)*(Amplitude/10)", },
+						NumberIn5 = Input {
+							Value = 0.0060140897755611,
+							Expression = "((PointIn3.Y-PointIn2.Y)/LastFrame)*(Amplitude/10)",
+						},
+						NumberIn6 = Input {
+							Value = 25.1327412287183,
+							Expression = "Frequency*math.pi*2",
+						},
+						NumberIn7 = Input {
+							Value = -0.147409,
+							Expression = "PointIn1.Y",
+						},
+						NumberIn8 = Input {
+							Value = 0.000884265444121901,
+							Expression = "self:GetValue(\"NumberIn7\", time+0.5) - self:GetValue(\"NumberIn7\", time-0.5)",
+						},
+						LUTIn1 = Input {
+							SourceOp = "BouncePositionLUTIn1",
+							Source = "Value",
+						},
+						LUTIn2 = Input {
+							SourceOp = "BouncePositionLUTIn2",
+							Source = "Value",
+						},
+						LUTIn3 = Input {
+							SourceOp = "BouncePositionLUTIn3",
+							Source = "Value",
+						},
+						LUTIn4 = Input {
+							SourceOp = "BouncePositionLUTIn4",
+							Source = "Value",
+						},
+						NumberControls = Input { Value = 1, },
+						NameforNumber1 = Input { Value = "Bounce", },
+						ShowNumber2 = Input { Value = 0, },
+						NameforNumber2 = Input { Value = "StartValue", },
+						ShowNumber3 = Input { Value = 0, },
+						NameforNumber3 = Input { Value = "EndValue", },
+						ShowNumber4 = Input { Value = 0, },
+						NameforNumber4 = Input { Value = "AmpX", },
+						ShowNumber5 = Input { Value = 0, },
+						NameforNumber5 = Input { Value = "AmpY", },
+						ShowNumber6 = Input { Value = 0, },
+						NameforNumber6 = Input { Value = "W", },
+						NameforNumber7 = Input { Value = "Y Value", },
+						NameforNumber8 = Input { Value = "Y Velocity", },
+						PointControls = Input { Value = 1, },
+						NameforPoint1 = Input { Value = "Bounce", },
+						NameforPoint2 = Input { Value = "StartPosition", },
+						NameforPoint3 = Input { Value = "EndPosition", },
+						NameforPoint4 = Input { Value = "Mix", },
+						ShowLUT1 = Input { Value = 0, },
+						ShowLUT2 = Input { Value = 0, },
+						ShowLUT3 = Input { Value = 0, },
+						ShowLUT4 = Input { Value = 0, },
+						Animation = Input {
+							SourceOp = "BouncePositionAnimation",
+							Source = "Value",
+						},
+						Amplitude = Input { Value = 1, },
+						Frequency = Input { Value = 4, },
+						LastFrame = Input { Value = 10, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 82.5 } },
+					UserControls = ordered() { Animation = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Animation" }, Amplitude = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 45, INP_Default = 0.400000005960464, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", ICD_Center = 0.400000005960464, LINKS_Name = "Amplitude" }, Frequency = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 45, INP_Default = 3, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", ICD_Center = 3, LINKS_Name = "Frequency" }, Decay = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 45, INP_Default = 5, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", ICD_Center = 5, LINKS_Name = "Decay" }, LastFrame = { INP_MaxAllowed = 1000000, INP_Integer = true, INPID_InputControl = "SliderControl", INP_MaxScale = 100, INP_Default = 1, INP_MinScale = 1, INP_MinAllowed = 1, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Last Frame" } }
+				},
+				BouncePositionLUTIn1 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 204, Green = 0, Blue = 0 },
+					CtrlWShown = false,
+				},
+				BouncePositionLUTIn2 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 0, Green = 204, Blue = 0 },
+					CtrlWShown = false,
+				},
+				BouncePositionLUTIn3 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 0, Green = 0, Blue = 204 },
+					CtrlWShown = false,
+				},
+				BouncePositionLUTIn4 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 204, Green = 204, Blue = 204 },
+					CtrlWShown = false,
+				},
+				BouncePositionAnimation = BezierSpline {
+					SplineColor = { Red = 8, Green = 231, Blue = 163 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 6.5, 0 } },
+						[10] = { 1, LH = { 6.66666666666667, 0.666666666666667 } }
+					}
+				},
+				Subscribe = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Opacity1 = Input {
+							SourceOp = "SubscribeOpacity",
+							Source = "Value",
+						},
+						Red1 = Input { Value = 0, },
+						Green1 = Input { Value = 0.2, },
+						Blue1 = Input { Value = 0.478431372549, },
+						StyledText = Input { Value = "Subscribe!", },
+						Font = Input { Value = "Luckiest Guy", },
+						Style = Input { Value = "Regular", },
+						Size = Input { Value = 0.2403, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 181.5 } },
+					UserControls = ordered() { Subscribe = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 9, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "SubScribe", } }
+				},
+				SubscribeOpacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 2, 0.333333333333333 }, Flags = { Linear = true } },
+						[6] = { 1, LH = { 4, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Scale = Transform {
+					Inputs = {
+						Size = Input {
+							Value = 1.00004331015367,
+							Expression = "BounceScale.NumberIn1",
+						},
+						XSize = Input { Value = 0.999996701041, },
+						YSize = Input { Value = 0.999996701041, },
+						Input = Input {
+							SourceOp = "Subscribe",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 181.5 } },
+				},
+				BounceScale = Custom {
+					Inputs = {
+						NumberIn1 = Input {
+							Value = 1.00000530999141,
+							Expression = "iif(time<LastFrame,NumberIn4,NumberIn3+NumberIn5*(math.sin(time-LastFrame)*NumberIn6)/math.exp(Decay*(time-LastFrame)/NumberIn6))",
+						},
+						NumberIn2 = Input { Value = 0.5, },
+						NumberIn3 = Input { Value = 1, },
+						NumberIn4 = Input {
+							Value = 1,
+							Expression = "NumberIn3*Animation+NumberIn2*(1-Animation)",
+						},
+						NumberIn5 = Input {
+							Value = 0.00166666666666667,
+							Expression = "((NumberIn3-NumberIn2)/LastFrame)*(Amplitude/10)",
+						},
+						NumberIn6 = Input {
+							Value = 43.9822971502571,
+							Expression = "Frequency*math.pi*2",
+						},
+						LUTIn1 = Input {
+							SourceOp = "BounceScaleLUTIn1",
+							Source = "Value",
+						},
+						LUTIn2 = Input {
+							SourceOp = "BounceScaleLUTIn2",
+							Source = "Value",
+						},
+						LUTIn3 = Input {
+							SourceOp = "BounceScaleLUTIn3",
+							Source = "Value",
+						},
+						LUTIn4 = Input {
+							SourceOp = "BounceScaleLUTIn4",
+							Source = "Value",
+						},
+						NumberControls = Input { Value = 1, },
+						ShowNumber1 = Input { Value = 0, },
+						NameforNumber1 = Input { Value = "Bounce", },
+						NameforNumber2 = Input { Value = "StartValue", },
+						NameforNumber3 = Input { Value = "EndValue", },
+						ShowNumber4 = Input { Value = 0, },
+						NameforNumber4 = Input { Value = "Mix", },
+						ShowNumber5 = Input { Value = 0, },
+						NameforNumber5 = Input { Value = "Amp", },
+						ShowNumber6 = Input { Value = 0, },
+						NameforNumber6 = Input { Value = "W", },
+						ShowNumber7 = Input { Value = 0, },
+						ShowNumber8 = Input { Value = 0, },
+						ShowPoint1 = Input { Value = 0, },
+						ShowPoint2 = Input { Value = 0, },
+						ShowPoint3 = Input { Value = 0, },
+						ShowPoint4 = Input { Value = 0, },
+						ShowLUT1 = Input { Value = 0, },
+						ShowLUT2 = Input { Value = 0, },
+						ShowLUT3 = Input { Value = 0, },
+						ShowLUT4 = Input { Value = 0, },
+						Image1 = Input {
+							SourceOp = "Scale",
+							Source = "Output",
+						},
+						Animation = Input {
+							SourceOp = "BounceScaleAnimation",
+							Source = "Value",
+						},
+						Amplitude = Input { Value = 1, },
+						Frequency = Input { Value = 7, },
+						LastFrame = Input { Value = 30, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 181.5 } },
+					UserControls = ordered() { Animation = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Animation" }, Amplitude = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 45, INP_Default = 0.400000005960464, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", ICD_Center = 0.400000005960464, LINKS_Name = "Amplitude" }, Frequency = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 45, INP_Default = 3, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", ICD_Center = 3, LINKS_Name = "Frequency" }, Decay = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 45, INP_Default = 5, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", ICD_Center = 5, LINKS_Name = "Decay" }, LastFrame = { INP_MaxAllowed = 1000000, INP_Integer = true, INPID_InputControl = "SliderControl", INP_MaxScale = 100, INP_Default = 1, INP_MinScale = 1, INP_MinAllowed = 1, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Last Frame" } }
+				},
+				BounceScaleLUTIn1 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 204, Green = 0, Blue = 0 },
+					CtrlWShown = false,
+				},
+				BounceScaleLUTIn2 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 0, Green = 204, Blue = 0 },
+					CtrlWShown = false,
+				},
+				BounceScaleLUTIn3 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 0, Green = 0, Blue = 204 },
+					CtrlWShown = false,
+				},
+				BounceScaleLUTIn4 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 204, Green = 204, Blue = 204 },
+					CtrlWShown = false,
+				},
+				BounceScaleAnimation = BezierSpline {
+					SplineColor = { Red = 8, Green = 231, Blue = 163 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[24] = { 0, RH = { 26, 0.333333333333333 }, Flags = { Linear = true } },
+						[30] = { 1, LH = { 28, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Rotation = Transform {
+					Inputs = {
+						Size = Input { Value = 0.9941782072714, },
+						Angle = Input {
+							Value = -0.00337203249094003,
+							Expression = "BounceRotation.NumberIn1",
+						},
+						Input = Input {
+							SourceOp = "BounceScale",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 181.5 } },
+				},
+				BounceRotation = Custom {
+					Inputs = {
+						NumberIn1 = Input {
+							Value = -6.57183111298059e-005,
+							Expression = "iif(time<LastFrame,NumberIn4,NumberIn3+NumberIn5*(math.sin(time-LastFrame)*NumberIn6)/math.exp(Decay*(time-LastFrame)/NumberIn6))",
+						},
+						NumberIn2 = Input { Value = 180, },
+						NumberIn4 = Input { Expression = "NumberIn3*Animation+NumberIn2*(1-Animation)", },
+						NumberIn5 = Input {
+							Value = -0.6,
+							Expression = "((NumberIn3-NumberIn2)/LastFrame)*(Amplitude/10)",
+						},
+						NumberIn6 = Input {
+							Value = 37.6991118430775,
+							Expression = "Frequency*math.pi*2",
+						},
+						LUTIn1 = Input {
+							SourceOp = "CustomTool1_2LUTIn1",
+							Source = "Value",
+						},
+						LUTIn2 = Input {
+							SourceOp = "CustomTool1_2LUTIn2",
+							Source = "Value",
+						},
+						LUTIn3 = Input {
+							SourceOp = "CustomTool1_2LUTIn3",
+							Source = "Value",
+						},
+						LUTIn4 = Input {
+							SourceOp = "CustomTool1_2LUTIn4",
+							Source = "Value",
+						},
+						NumberControls = Input { Value = 1, },
+						ShowNumber1 = Input { Value = 0, },
+						NameforNumber1 = Input { Value = "Bounce", },
+						NameforNumber2 = Input { Value = "StartValue", },
+						NameforNumber3 = Input { Value = "EndValue", },
+						ShowNumber4 = Input { Value = 0, },
+						NameforNumber4 = Input { Value = "Mix", },
+						ShowNumber5 = Input { Value = 0, },
+						NameforNumber5 = Input { Value = "Amp", },
+						ShowNumber6 = Input { Value = 0, },
+						NameforNumber6 = Input { Value = "W", },
+						ShowNumber7 = Input { Value = 0, },
+						ShowNumber8 = Input { Value = 0, },
+						ShowPoint1 = Input { Value = 0, },
+						ShowPoint2 = Input { Value = 0, },
+						ShowPoint3 = Input { Value = 0, },
+						ShowPoint4 = Input { Value = 0, },
+						ShowLUT1 = Input { Value = 0, },
+						ShowLUT2 = Input { Value = 0, },
+						ShowLUT3 = Input { Value = 0, },
+						ShowLUT4 = Input { Value = 0, },
+						Image1 = Input {
+							SourceOp = "Rotation",
+							Source = "Output",
+						},
+						Animation = Input {
+							SourceOp = "BounceRotationAnimation",
+							Source = "Value",
+						},
+						Amplitude = Input { Value = 0.4, },
+						Frequency = Input { Value = 6, },
+						LastFrame = Input {
+							SourceOp = "BounceRotationLastFrame",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 181.5 } },
+					UserControls = ordered() { Animation = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Animation" }, Amplitude = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 45, INP_Default = 0.400000005960464, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", ICD_Center = 0.400000005960464, LINKS_Name = "Amplitude" }, Frequency = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 45, INP_Default = 3, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", ICD_Center = 3, LINKS_Name = "Frequency" }, Decay = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 45, INP_Default = 5, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", ICD_Center = 5, LINKS_Name = "Decay" }, LastFrame = { INP_MaxAllowed = 1000000, INP_Integer = true, INPID_InputControl = "SliderControl", INP_MaxScale = 100, INP_Default = 1, INP_MinScale = 1, INP_MinAllowed = 1, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Last Frame" } }
+				},
+				CustomTool1_2LUTIn1 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 204, Green = 0, Blue = 0 },
+					CtrlWShown = false,
+				},
+				CustomTool1_2LUTIn2 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 0, Green = 204, Blue = 0 },
+					CtrlWShown = false,
+				},
+				CustomTool1_2LUTIn3 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 0, Green = 0, Blue = 204 },
+					CtrlWShown = false,
+				},
+				CustomTool1_2LUTIn4 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 204, Green = 204, Blue = 204 },
+					CtrlWShown = false,
+				},
+				BounceRotationAnimation = BezierSpline {
+					SplineColor = { Red = 8, Green = 231, Blue = 163 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[3] = { 0, RH = { 9, 0 } },
+						[12] = { 1, LH = { 9, 0.666666666666667 } }
+					}
+				},
+				BounceRotationLastFrame = BezierSpline {
+					SplineColor = { Red = 140, Green = 243, Blue = 5 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[26] = { 12, Flags = { Linear = true } }
+					}
+				},
+				Transform1 = Transform {
+					Inputs = {
+						MotionBlur = Input { Value = 1, },
+						Center = Input {
+							Value = { 0.5, 0.49999978970429 },
+							Expression = "BouncePosition_1.PointIn1",
+						},
+						Input = Input {
+							SourceOp = "BounceRotation",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 181.5 } },
+				},
+				BouncePosition_1 = Custom {
+					Inputs = {
+						PointIn1 = Input {
+							Value = { 0.5, 0.499999999704444 },
+							Expression = "iif(time<LastFrame,PointIn4,Point(PointIn3.X+NumberIn4*(math.sin(time-LastFrame)*NumberIn6)/math.exp(Decay*(time-LastFrame)/NumberIn6), PointIn3.Y+NumberIn5*(math.sin(time-LastFrame)*NumberIn6)/math.exp(Decay*(time-LastFrame)/NumberIn6)))",
+						},
+						PointIn2 = Input { Value = { 0.5, -0.10140897755611 }, },
+						PointIn4 = Input { Expression = "PointIn3*Animation+PointIn2*(1-Animation)", },
+						NumberIn1 = Input {
+							Value = -2.95556023277943e-010,
+							Expression = "iif(time<LastFrame,NumberIn4,NumberIn3+NumberIn5*(math.sin(time-LastFrame)*NumberIn6)/math.exp(Decay*(time-LastFrame)/NumberIn6))",
+						},
+						NumberIn4 = Input { Expression = "((PointIn3.X-PointIn2.X)/LastFrame)*(Amplitude/10)", },
+						NumberIn5 = Input {
+							Value = 0.0060140897755611,
+							Expression = "((PointIn3.Y-PointIn2.Y)/LastFrame)*(Amplitude/10)",
+						},
+						NumberIn6 = Input {
+							Value = 25.1327412287183,
+							Expression = "Frequency*math.pi*2",
+						},
+						LUTIn1 = Input {
+							SourceOp = "BouncePositionLUTIn1_1",
+							Source = "Value",
+						},
+						LUTIn2 = Input {
+							SourceOp = "BouncePositionLUTIn2_1",
+							Source = "Value",
+						},
+						LUTIn3 = Input {
+							SourceOp = "BouncePositionLUTIn3_1",
+							Source = "Value",
+						},
+						LUTIn4 = Input {
+							SourceOp = "BouncePositionLUTIn4_1",
+							Source = "Value",
+						},
+						NumberControls = Input { Value = 1, },
+						ShowNumber1 = Input { Value = 0, },
+						NameforNumber1 = Input { Value = "Bounce", },
+						ShowNumber2 = Input { Value = 0, },
+						NameforNumber2 = Input { Value = "StartValue", },
+						ShowNumber3 = Input { Value = 0, },
+						NameforNumber3 = Input { Value = "EndValue", },
+						ShowNumber4 = Input { Value = 0, },
+						NameforNumber4 = Input { Value = "AmpX", },
+						ShowNumber5 = Input { Value = 0, },
+						NameforNumber5 = Input { Value = "AmpY", },
+						ShowNumber6 = Input { Value = 0, },
+						NameforNumber6 = Input { Value = "W", },
+						ShowNumber7 = Input { Value = 0, },
+						ShowNumber8 = Input { Value = 0, },
+						PointControls = Input { Value = 1, },
+						ShowPoint1 = Input { Value = 0, },
+						NameforPoint1 = Input { Value = "Bounce", },
+						NameforPoint2 = Input { Value = "StartPosition", },
+						NameforPoint3 = Input { Value = "EndPosition", },
+						ShowPoint4 = Input { Value = 0, },
+						NameforPoint4 = Input { Value = "Mix", },
+						ShowLUT1 = Input { Value = 0, },
+						ShowLUT2 = Input { Value = 0, },
+						ShowLUT3 = Input { Value = 0, },
+						ShowLUT4 = Input { Value = 0, },
+						Image1 = Input {
+							SourceOp = "Transform1",
+							Source = "Output",
+						},
+						Animation = Input {
+							SourceOp = "BouncePosition_1Animation",
+							Source = "Value",
+						},
+						Amplitude = Input { Value = 1, },
+						Frequency = Input { Value = 4, },
+						LastFrame = Input { Value = 10, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 181.5 } },
+					UserControls = ordered() { Animation = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Animation" }, Amplitude = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 45, INP_Default = 0.400000005960464, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", ICD_Center = 0.400000005960464, LINKS_Name = "Amplitude" }, Frequency = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 45, INP_Default = 3, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", ICD_Center = 3, LINKS_Name = "Frequency" }, Decay = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 45, INP_Default = 5, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", ICD_Center = 5, LINKS_Name = "Decay" }, LastFrame = { INP_MaxAllowed = 1000000, INP_Integer = true, INPID_InputControl = "SliderControl", INP_MaxScale = 100, INP_Default = 1, INP_MinScale = 1, INP_MinAllowed = 1, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Last Frame" } }
+				},
+				BouncePositionLUTIn1_1 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 204, Green = 0, Blue = 0 },
+					CtrlWShown = false,
+				},
+				BouncePositionLUTIn2_1 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 0, Green = 204, Blue = 0 },
+					CtrlWShown = false,
+				},
+				BouncePositionLUTIn3_1 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 0, Green = 0, Blue = 204 },
+					CtrlWShown = false,
+				},
+				BouncePositionLUTIn4_1 = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 204, Green = 204, Blue = 204 },
+					CtrlWShown = false,
+				},
+				BouncePosition_1Animation = BezierSpline {
+					SplineColor = { Red = 8, Green = 231, Blue = 163 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 6.5, 0 } },
+						[10] = { 1, LH = { 6.66666666666667, 0.666666666666667 } }
+					}
+				},
+				Transform2 = Transform {
+					Inputs = {
+						Center = Input { Value = { 0.783980582524272, 0.75 }, },
+						Size = Input { Value = 0.4174757281553, },
+						Angle = Input { Value = 13.43955, },
+						Input = Input {
+							SourceOp = "BouncePosition_1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 49.5 } },
+				},
+				Merge5 = Merge {
+					CtrlWZoom = false,
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge3_1_1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, -16.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "YTEndCardv111"
+}

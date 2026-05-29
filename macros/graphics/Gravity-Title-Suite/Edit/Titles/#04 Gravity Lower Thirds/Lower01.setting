@@ -1,0 +1,1921 @@
+{
+	Tools = ordered() {
+		Lower01 = GroupOperator {
+			CtrlWZoom = false,
+			CustomData = {
+				Path = {
+					Map = {
+						["Setting:"] = "C:\\Users\\mrjho\\Desktop\\"
+					}
+				},
+			},
+			Inputs = ordered() {
+				Label01 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Label01",
+					Name = "First Name Controls",
+					Page = "Controls",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "StyledText",
+					Page = "Controls",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 0,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 0,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 0,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Center",
+					Name = "Text Positioning",
+				},
+				Label02 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Label02",
+					Name = "First Name Background",
+					Page = "Controls",
+				},
+				Input11 = InstanceInput {
+					SourceOp = "iText1",
+					Source = "ExtendHorizontal4",
+					Name = "Background Width L",
+					Default = 0.125,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "iText1",
+					Source = "ExtendVertical4",
+					Name = "Background Height L",
+					Default = 0.125,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "iText1",
+					Source = "Red4",
+					Name = "Backgound Color L",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "iText1",
+					Source = "Green4",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "iText1",
+					Source = "Blue4",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "iText1",
+					Source = "Alpha4",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Label03 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Label03",
+					Name = "Surname Controls",
+					Page = "Controls",
+				},
+				Input17 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "StyledText",
+					Page = "Controls",
+				},
+				Input18 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Font",
+					ControlGroup = 11,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Style",
+					ControlGroup = 11,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 12,
+					Default = 0,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Green1Clone",
+					ControlGroup = 12,
+					Default = 0,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Blue1Clone",
+					ControlGroup = 12,
+					Default = 0,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Alpha1Clone",
+					ControlGroup = 12,
+					Default = 1,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Center",
+					Name = "Text Positioning",
+				},
+				Label04 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Label04",
+					Name = "Surname Background",
+					Page = "Controls",
+				},
+				Input27 = InstanceInput {
+					SourceOp = "iText2",
+					Source = "ExtendHorizontal4",
+					Name = "Background Width R",
+					Default = 0.125,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "iText2",
+					Source = "ExtendVertical4",
+					Name = "Background Height R",
+					Default = 0.125,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "iText2",
+					Source = "Red4",
+					Name = "Backgound Color R",
+					ControlGroup = 18,
+					Default = 1,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "iText2",
+					Source = "Green4",
+					ControlGroup = 18,
+					Default = 1,
+				},
+				Input31 = InstanceInput {
+					SourceOp = "iText2",
+					Source = "Blue4",
+					ControlGroup = 18,
+					Default = 1,
+				},
+				Input32 = InstanceInput {
+					SourceOp = "iText2",
+					Source = "Alpha4",
+					ControlGroup = 18,
+					Default = 1,
+				},
+				Label05 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Label05",
+					Name = "Company Position",
+					Page = "Controls",
+				},
+				Input33 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "StyledText",
+					Page = "Controls",
+				},
+				Input34 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Font",
+					ControlGroup = 20,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Style",
+					ControlGroup = 20,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Green1Clone",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Blue1Clone",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Alpha1Clone",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Size",
+					Default = 0.03,
+				},
+				Input41 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input1026 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Center",
+					Name = "Text Positioning",
+				},
+				Label06 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Label06",
+					Name = "Company Name",
+					Page = "Controls",
+				},
+				Input42 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "StyledText",
+					Page = "Controls",
+				},
+				Input43 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Font",
+					ControlGroup = 25,
+				},
+				Input44 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Style",
+					ControlGroup = 25,
+				},
+				Input45 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 26,
+					Default = 1,
+				},
+				Input46 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Green1Clone",
+					ControlGroup = 26,
+					Default = 1,
+				},
+				Input47 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Blue1Clone",
+					ControlGroup = 26,
+					Default = 1,
+				},
+				Input48 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Alpha1Clone",
+					ControlGroup = 26,
+					Default = 1,
+				},
+				Input49 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Size",
+					Default = 0.03,
+				},
+				Input50 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input2026 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Center",
+					Name = "Text Positioning",
+				},
+				Label07 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Label07",
+					Name = "Intro Line Color",
+					Page = "Controls",
+				},
+				Input51 = InstanceInput {
+					SourceOp = "IntroLineColor",
+					Source = "Red",
+					Name = "Color",
+					ControlGroup = 29,
+					Default = 1,
+				},
+				Input52 = InstanceInput {
+					SourceOp = "IntroLineColor",
+					Source = "Green",
+					ControlGroup = 29,
+					Default = 1,
+				},
+				Input53 = InstanceInput {
+					SourceOp = "IntroLineColor",
+					Source = "Blue",
+					ControlGroup = 29,
+					Default = 0,
+				},
+				Input54 = InstanceInput {
+					SourceOp = "IntroLineColor",
+					Source = "Alpha",
+					ControlGroup = 29,
+					Default = 1,
+				},
+				Label08 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Label08",
+					Name = "Outro Line Color",
+					Page = "Controls",
+				},
+				Input55 = InstanceInput {
+					SourceOp = "OutroLineColor",
+					Source = "Red",
+					Name = "Color",
+					ControlGroup = 30,
+					Default = 1,
+				},
+				Input56 = InstanceInput {
+					SourceOp = "OutroLineColor",
+					Source = "Green",
+					ControlGroup = 30,
+					Default = 0,
+				},
+				Input57 = InstanceInput {
+					SourceOp = "OutroLineColor",
+					Source = "Blue",
+					ControlGroup = 30,
+					Default = 1,
+				},
+				Input58 = InstanceInput {
+					SourceOp = "OutroLineColor",
+					Source = "Alpha",
+					ControlGroup = 30,
+					Default = 1,
+				}
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "GlobalPosition",
+					Source = "Output",
+				},
+				Output3 = InstanceOutput {
+					SourceOp = "XYPath2",
+					Source = "Heading",
+				},
+				Output4 = InstanceOutput {
+					SourceOp = "XYPath2_1",
+					Source = "Heading",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "XYPath1",
+					Source = "Heading",
+				},
+				Output1 = InstanceOutput {
+					SourceOp = "XYPath3",
+					Source = "Heading",
+				}
+			},
+			ViewInfo = GroupInfo {
+				Pos = { 495, 181.5 },
+				Flags = {
+					AllowPan = false,
+					GridSnap = true,
+					ConnectedSnap = true,
+					PipesAlways = true,
+					ShowHidden = true,
+					AutoSnap = true,
+					FullIndicator = true,
+					RemoveRouters = true
+				},
+				Size = { 1621.86, 460.773, 810.928, 24.2424 },
+				Direction = "Horizontal",
+				PipeStyle = "Orthogonal",
+				Scale = 1,
+				Offset = { 0, 0 }
+			},
+			Tools = ordered() {
+				Text1 = TextPlus {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Quality = Input { Value = 0, },
+						GlobalOut = Input { Value = 119, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						SelectElement = Input { Value = 3, },
+						Select = Input { Value = 3, },
+						Red1 = Input { Value = 0, },
+						Green1 = Input { Value = 0, },
+						Blue1 = Input { Value = 0, },
+						Position1 = Input { Value = 1, },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Light", },
+						Size = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = 1.1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						StyledText = Input { Value = "GARY", },
+						Level4 = Input { Value = 0, },
+						Red4 = Input { Value = 1, },
+						Green4 = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -523.428, 304.758 } },
+					UserControls = ordered() {
+						Label01 = {
+							LBLC_DropDownButton = true,
+							INP_Integer = false,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Label01",
+						},
+						Label02 = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 6,
+							INP_External = false,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Label02",
+						},
+						Label03 = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_External = false,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Label03",
+						},
+						Label04 = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 6,
+							INP_External = false,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Label04",
+						},
+						Label05 = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_External = false,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Label05",
+						},
+						Label06 = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_External = false,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Label06",
+						},
+						Label07 = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 4,
+							INP_External = false,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Label07",
+						},
+						Label08 = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 4,
+							INP_External = false,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "Label08",
+						},
+						StyledText = {
+							TEC_ReadOnly = false,
+							ICS_ControlPage = "Controls",
+							TEC_Lines = 1,
+							ICD_Width = 1,
+							LINKS_Name = "First Name",
+							INP_External = false,
+							LINKID_DataType = "Text",
+							INPS_DefaultText = "PlaceHolder",
+							INP_Passive = false,
+							INPID_InputControl = "TextEditControl",
+							TEC_Wrap = false,
+						}
+					}
+				},
+				Publish3 = PublishNumber {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Value = Input { Value = 0.12, },
+					},
+				},
+				iText1 = TextPlus {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					SourceOp = "Text1",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Anim2",
+							Source = "Output",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						Layout = Input { },
+						LayoutRotation = Input { },
+						Background = Input { },
+						TransformTransform = Input { },
+						TransformRotation = Input { },
+						TransformShear = Input { },
+						TransformSize = Input { },
+						Enabled1 = Input { Value = 0, },
+						Enabled4 = Input { Value = 1, },
+						Properties1 = Input { },
+						Softness1 = Input { },
+						Position1 = Input { },
+						Rotation1 = Input { },
+						Shear1 = Input { },
+						Size1 = Input { },
+						TextText = Input { },
+						AdvancedFontControls = Input { },
+						ClearManualKerningPlacementOnSelection = Input { },
+						ClearAllManualKerningPlacement = Input { },
+						Internal = Input { },
+						TabSpacing = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						Properties4 = Input { },
+						ExtendHorizontal4 = Input { Value = 0.125, },
+						ExtendVertical4 = Input { Value = 0.125, },
+						Softness4 = Input { },
+						Position4 = Input { },
+						Rotation4 = Input { },
+						Shear4 = Input { },
+						Size4 = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -633.428, 304.758 } },
+					UserControls = ordered() { ExtendHorizontal4 = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 2, INP_Default = 0.125, INP_MinScale = -0.5, INP_MinAllowed = -1000000, LINKID_DataType = "Number", LINKS_Name = "Extend Horizontal", } }
+				},
+				Text2 = TextPlus {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						GlobalOut = Input { Value = 119, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						SelectElement = Input { Value = 3, },
+						Select = Input { Value = 3, },
+						Red1 = Input { Value = 0, },
+						Green1 = Input { Value = 0, },
+						Blue1 = Input { Value = 0, },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = -1.1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						StyledText = Input { Value = "SCOTT", },
+						Level4 = Input { Value = 0, },
+						ExtendHorizontal4 = Input { Value = 0.125, },
+						ExtendVertical4 = Input { Value = 0.125, },
+						Red4 = Input { Value = 1, },
+						Green4 = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -248.428, 304.758 } },
+					UserControls = ordered() {
+						StyledText = {
+							TEC_ReadOnly = false,
+							ICS_ControlPage = "Controls",
+							TEC_Lines = 1,
+							ICD_Width = 1,
+							LINKS_Name = "Surname",
+							INP_External = false,
+							LINKID_DataType = "Text",
+							INPS_DefaultText = "PlaceHolder",
+							INP_Passive = false,
+							INPID_InputControl = "TextEditControl",
+							TEC_Wrap = false,
+						}
+					}
+				},
+				iText2 = TextPlus {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					SourceOp = "Text2",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Anim2",
+							Source = "Output",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						Layout = Input { },
+						LayoutRotation = Input { },
+						Background = Input { },
+						TransformTransform = Input { },
+						TransformRotation = Input { },
+						TransformShear = Input { },
+						TransformSize = Input { },
+						Enabled1 = Input { Value = 0, },
+						Enabled4 = Input { Value = 1, },
+						Properties1 = Input { },
+						Softness1 = Input { },
+						Position1 = Input { },
+						Rotation1 = Input { },
+						Shear1 = Input { },
+						Size1 = Input { },
+						TextText = Input { },
+						AdvancedFontControls = Input { },
+						ClearManualKerningPlacementOnSelection = Input { },
+						ClearAllManualKerningPlacement = Input { },
+						Internal = Input { },
+						TabSpacing = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						Properties4 = Input { },
+						Softness4 = Input { },
+						Position4 = Input { },
+						Rotation4 = Input { },
+						Shear4 = Input { },
+						Size4 = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -358.428, 304.758 } },
+				},
+				Text3 = TextPlus {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						GlobalOut = Input { Value = 119, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.522369, 0.401639344262295 }, },
+						Opacity1 = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.03, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						End = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						StyledText = Input { Value = "MARKETING DIRECTOR", },
+					},
+					ViewInfo = OperatorInfo { Pos = { -83.4285, 304.758 } },
+					UserControls = ordered() {
+						StyledText = {
+							TEC_ReadOnly = false,
+							ICS_ControlPage = "Controls",
+							TEC_Lines = 1,
+							ICD_Width = 1,
+							LINKS_Name = "Position in Company",
+							INP_External = false,
+							LINKID_DataType = "Text",
+							INPS_DefaultText = "PlaceHolder",
+							INP_Passive = false,
+							INPID_InputControl = "TextEditControl",
+							TEC_Wrap = false,
+						}
+					}
+				},
+				Publish4 = PublishNumber {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Value = Input {
+							SourceOp = "AnimCurves5",
+							Source = "Value",
+						},
+					},
+				},
+				AnimCurves5 = LUTLookup {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Sine" }, },
+						EaseOut = Input { Value = FuID { "Sine" }, },
+						Lookup = Input {
+							SourceOp = "AnimCurves5Lookup",
+							Source = "Value",
+						},
+						TimeScale = Input { Value = 5, },
+					},
+				},
+				AnimCurves5Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+				},
+				Text4 = TextPlus {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						GlobalOut = Input { Value = 119, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.508, 0.25 }, },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.03, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						StyledText = Input {
+							SourceOp = "Follower1",
+							Source = "StyledText",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 26.5715, 304.758 } },
+					UserControls = ordered() {
+						StyledText = {
+							TEC_ReadOnly = false,
+							ICS_ControlPage = "Controls",
+							TEC_Lines = 1,
+							ICD_Width = 1,
+							LINKS_Name = "Company Name",
+							INP_External = false,
+							LINKID_DataType = "Text",
+							INPS_DefaultText = "PlaceHolder",
+							INP_Passive = false,
+							INPID_InputControl = "TextEditControl",
+							TEC_Wrap = false,
+						}
+					}
+				},
+				Follower1 = StyledTextFollower {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Delay = Input { Value = 1, },
+						Text = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = "BEST GROUP LLC"
+							},
+						},
+						Properties1 = Input { Value = 0, },
+						Position1 = Input { Value = 1, },
+						Offset1 = Input {
+							SourceOp = "XYPath3",
+							Source = "Value",
+						},
+					},
+				},
+				XYPath3 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						X = Input { Value = 0, },
+						Y = Input {
+							SourceOp = "AnimCurves6",
+							Source = "Value",
+						},
+					},
+				},
+				AnimCurves6 = LUTLookup {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Sine" }, },
+						EaseOut = Input { Value = FuID { "Sine" }, },
+						Lookup = Input {
+							SourceOp = "AnimCurvesonFollower1OffsetXYPath3Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 2, },
+						TimeScale = Input { Value = 6, },
+					},
+				},
+				AnimCurvesonFollower1OffsetXYPath3Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+				},
+				IntroLineColor = sRectangle {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						["Translate.Y"] = Input { Value = 0.0921741998439, },
+						Height = Input { Value = 0.002, },
+						CornerRadius = Input { Value = 1, },
+						Blue = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -83.4285, 73.7576 } },
+				},
+				OutroLineColor = sRectangle {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						["Translate.Y"] = Input { Value = 0.0921741998439, },
+						Height = Input { Value = 0.002, },
+						CornerRadius = Input { Value = 1, },
+						Green = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 741.572, 40.7576 } },
+				},
+				Anim1 = sTransform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						XOffset = Input {
+							SourceOp = "AnimCurves1",
+							Source = "Value",
+						},
+						YOffset = Input { Value = -0.212, },
+						Input = Input {
+							SourceOp = "IntroLineColor",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 26.5715, 73.7576 } },
+				},
+				AnimCurves1 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Sine" }, },
+						EaseOut = Input { Value = FuID { "Sine" }, },
+						Lookup = Input {
+							SourceOp = "AnimCurvesonAnim1Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 2, },
+						Offset = Input { Value = -0.8, },
+						TimeScale = Input { Value = 3.2, },
+					},
+				},
+				AnimCurvesonAnim1Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+				},
+				Anim2 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Center = Input {
+							SourceOp = "XYPath1",
+							Source = "Value",
+						},
+						Input = Input {
+							SourceOp = "BGMask",
+							Source = "Mask",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -468.428, 271.758 } },
+				},
+				XYPath1 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						X = Input {
+							SourceOp = "AnimCurves2",
+							Source = "Value",
+						},
+						Y = Input { Value = 0.5, },
+					},
+				},
+				AnimCurves2 = LUTLookup {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Sine" }, },
+						EaseOut = Input { Value = FuID { "Sine" }, },
+						Lookup = Input {
+							SourceOp = "AnimCurves2Lookup",
+							Source = "Value",
+						},
+						Offset = Input { Value = 0.5, },
+						TimeScale = Input { Value = 4, },
+					},
+				},
+				AnimCurves2Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+				},
+				Anim3 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Center = Input {
+							SourceOp = "XYPath2",
+							Source = "Value",
+						},
+						Input = Input {
+							SourceOp = "Text1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -523.428, 337.758 } },
+				},
+				XYPath2 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						X = Input { Value = 0.5, },
+						Y = Input {
+							SourceOp = "AnimCurves3",
+							Source = "Value",
+						},
+					},
+				},
+				AnimCurves3 = LUTLookup {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Sine" }, },
+						EaseOut = Input { Value = FuID { "Sine" }, },
+						Lookup = Input {
+							SourceOp = "AnimCurvesonAnim3CenterXYPath2Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 0.5, },
+						TimeScale = Input { Value = 5, },
+					},
+				},
+				AnimCurvesonAnim3CenterXYPath2Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+				},
+				Anim4 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Center = Input {
+							SourceOp = "XYPath2_1",
+							Source = "Value",
+						},
+						Input = Input {
+							SourceOp = "Text2",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -248.428, 337.758 } },
+				},
+				XYPath2_1 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						X = Input { Value = 0.5, },
+						Y = Input {
+							SourceOp = "AnimCurves4",
+							Source = "Value",
+						},
+					},
+				},
+				AnimCurves4 = LUTLookup {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Sine" }, },
+						EaseOut = Input { Value = FuID { "Sine" }, },
+						Lookup = Input {
+							SourceOp = "AnimCurvesonAnim4CenterXYPath2_1Lookup",
+							Source = "Value",
+						},
+						Invert = Input { Value = 1, },
+						Scale = Input { Value = 0.5, },
+						Offset = Input { Value = 0.5, },
+						TimeScale = Input { Value = 5, },
+					},
+				},
+				AnimCurvesonAnim4CenterXYPath2_1Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+				},
+				Anim5 = sTransform {
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } }, },
+					Inputs = {
+						XOffset = Input {
+							SourceOp = "AnimCurves1_1",
+							Source = "Value",
+						},
+						YOffset = Input { Value = -0.212, },
+						Input = Input {
+							SourceOp = "OutroLineColor",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 631.572, 40.7576 } },
+				},
+				AnimCurves1_1 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } }, },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Sine" }, },
+						EaseOut = Input { Value = FuID { "Sine" }, },
+						Lookup = Input {
+							SourceOp = "AnimCurvesonAnim5Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 2, },
+						Offset = Input { Value = 0.06, },
+						TimeScale = Input { Value = 3.2, },
+					},
+				},
+				AnimCurvesonAnim5Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+				},
+				GlobalPosition = Transform {
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Input = Input {
+							SourceOp = "Merge6",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 631.572, 370.758 } },
+				},
+				iXF2_1 = sTransform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					SourceOp = "Anim5",
+					Inputs = {
+						Input = Input {
+							SourceOp = "lLine_1",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 631.572, 106.758 } },
+				},
+				iXF1_1 = sTransform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					SourceOp = "Anim5",
+					Inputs = {
+						Input = Input {
+							SourceOp = "Mline_1",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 631.572, 73.7576 } },
+				},
+				sRender1_1 = sRender {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle2_1",
+							Source = "Mask",
+						},
+						GlobalOut = Input { Value = 119, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Input = Input {
+							SourceOp = "sMerge1_1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 466.572, 172.758 } },
+				},
+				TimeSpeed2 = TimeSpeed {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Delay = Input { Value = 99, },
+						Input = Input {
+							SourceOp = "sRender1_1",
+							Source = "Output",
+						},
+						Halfway = Input { Value = 74.5, }
+					},
+					ViewInfo = OperatorInfo { Pos = { 466.572, 205.758 } },
+					UserControls = ordered() { Halfway = { INP_Integer = false, LINKID_DataType = "Number", ICS_ControlPage = "Controls", INPID_InputControl = "SliderControl", LINKS_Name = "Halfway", } }
+				},
+				TimeSpeed1 = TimeSpeed {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Speed = Input { Value = -1, },
+						Input = Input {
+							SourceOp = "Merge5",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 191.572, 304.758 } },
+				},
+				Transform4 = Transform {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Input = Input {
+							SourceOp = "Text4",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 26.5715, 337.758 } },
+				},
+				Transform3 = Transform {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Input = Input {
+							SourceOp = "Text3",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -83.4285, 337.758 } },
+				},
+				Transform7 = Transform {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Input = Input {
+							SourceOp = "iText2",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -358.428, 337.758 } },
+				},
+				lLine = sRectangle {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						["Translate.X"] = Input { Value = -0.4508196721311, },
+						["Translate.Y"] = Input { Value = 0.026777894062, },
+						Height = Input { Value = 0.002, },
+						CornerRadius = Input { Value = 1, },
+						Red = Input {
+							SourceOp = "Publish11",
+							Source = "Value",
+						},
+						Green = Input {
+							SourceOp = "Publish12",
+							Source = "Value",
+						},
+						Blue = Input {
+							SourceOp = "Publish13",
+							Source = "Value",
+						},
+						Alpha = Input {
+							SourceOp = "Publish14",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -83.4285, 139.758 } },
+				},
+				Publish11 = PublishNumber {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Value = Input { Value = 1, },
+					},
+				},
+				Publish12 = PublishNumber {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Value = Input { Value = 1, },
+					},
+				},
+				Publish13 = PublishNumber {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+				},
+				Publish14 = PublishNumber {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Value = Input { Value = 1, },
+					},
+				},
+				Mline = sRectangle {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						["Translate.X"] = Input { Value = -0.1893382352941, },
+						["Translate.Y"] = Input { Value = 0.057424941452, },
+						Height = Input { Value = 0.005, },
+						Red = Input {
+							SourceOp = "Publish11",
+							Source = "Value",
+						},
+						Green = Input {
+							SourceOp = "Publish12",
+							Source = "Value",
+						},
+						Blue = Input {
+							SourceOp = "Publish13",
+							Source = "Value",
+						},
+						Alpha = Input {
+							SourceOp = "Publish14",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -83.4285, 106.758 } },
+				},
+				iXF2 = sTransform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					SourceOp = "Anim1",
+					Inputs = {
+						Input = Input {
+							SourceOp = "lLine",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 26.5715, 139.758 } },
+				},
+				sRender1 = sRender {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle2",
+							Source = "Mask",
+						},
+						GlobalOut = Input { Value = 119, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Input = Input {
+							SourceOp = "sMerge1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 246.572, 172.758 } },
+				},
+				Merge3 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "TextMask_1",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "Merge8",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Anim4",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -248.428, 370.758 } },
+				},
+				Merge6 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "TimeSpeed2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 521.572, 370.758 } },
+				},
+				Rectangle2_1 = RectangleMask {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 1, 0.25 }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 576.572, 172.758 } },
+				},
+				BGMask = RectangleMask {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						SoftEdge = Input { Value = 0.02, },
+						BorderWidth = Input { Value = 0.03, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input { Value = 0.8912825322392, },
+						Height = Input {
+							SourceOp = "Calculation1",
+							Source = "Result",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -468.428, 238.758 } },
+				},
+				Calculation1 = Calculation {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						FirstOperand = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						SecondOperand = Input { Value = 0.12, },
+					},
+				},
+				iXF1 = sTransform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					SourceOp = "Anim1",
+					Inputs = {
+						Input = Input {
+							SourceOp = "Mline",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 26.5715, 106.758 } },
+				},
+				sMerge1_1 = sMerge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Input1 = Input {
+							SourceOp = "iXF1_1",
+							Source = "Output",
+						},
+						Input2 = Input {
+							SourceOp = "iXF2_1",
+							Source = "Output",
+						},
+						Input3 = Input {
+							SourceOp = "Anim5",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 466.572, 106.758 } },
+				},
+				sMerge1 = sMerge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Input1 = Input {
+							SourceOp = "iXF1",
+							Source = "Output",
+						},
+						Input2 = Input {
+							SourceOp = "iXF2",
+							Source = "Output",
+						},
+						Input3 = Input {
+							SourceOp = "Anim1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 136.572, 106.758 } },
+				},
+				Rectangle2 = RectangleMask {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 1, 0.25 }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 136.572, 172.758 } },
+				},
+				lLine_1 = sRectangle {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						["Translate.X"] = Input { Value = -0.4508196721311, },
+						["Translate.Y"] = Input { Value = 0.026777894062, },
+						Height = Input { Value = 0.002, },
+						CornerRadius = Input { Value = 1, },
+						Red = Input {
+							SourceOp = "Publish15",
+							Source = "Value",
+						},
+						Green = Input {
+							SourceOp = "Publish16",
+							Source = "Value",
+						},
+						Blue = Input {
+							SourceOp = "Publish17",
+							Source = "Value",
+						},
+						Alpha = Input {
+							SourceOp = "Publish18",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 741.572, 106.758 } },
+				},
+				Publish15 = PublishNumber {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Value = Input { Value = 1, },
+					},
+				},
+				Publish16 = PublishNumber {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+				},
+				Publish17 = PublishNumber {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Value = Input { Value = 1, },
+					},
+				},
+				Publish18 = PublishNumber {
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Value = Input { Value = 1, },
+					},
+				},
+				Mline_1 = sRectangle {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						["Translate.X"] = Input { Value = -0.1893382352941, },
+						["Translate.Y"] = Input { Value = 0.057424941452, },
+						Height = Input { Value = 0.005, },
+						Red = Input {
+							SourceOp = "Publish15",
+							Source = "Value",
+						},
+						Green = Input {
+							SourceOp = "Publish16",
+							Source = "Value",
+						},
+						Blue = Input {
+							SourceOp = "Publish17",
+							Source = "Value",
+						},
+						Alpha = Input {
+							SourceOp = "Publish18",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 741.572, 73.7576 } },
+				},
+				Merge1 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "Transform5",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "sRender1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 411.572, 370.758 } },
+				},
+				Dissolve1 = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Mix = Input {
+							Value = 0,
+							Expression = "iif((comp.RenderEnd-time)<(comp.RenderEnd/2),0,1)",
+						},
+						Background = Input {
+							SourceOp = "TimeSpeed1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge5",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 191.572, 370.758 } },
+				},
+				Merge5 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle1",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "Merge4",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform4",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 26.5715, 370.758 } },
+				},
+				Transform6 = Transform {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Input = Input {
+							SourceOp = "iText1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -633.428, 337.758 } },
+				},
+				TextMask = RectangleMask {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						CapStyle = Input { Value = 2, },
+						WritePosition = Input { Value = 0.534, },
+						WriteLength = Input { Value = 0.49, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.25, 0.5 }, },
+						Height = Input {
+							Value = 0.14537037037037,
+							Expression = "((Text1.Output.DataWindow[4]-Text1.Output.DataWindow[2])/Text1.Output.Height)+HE",
+						},
+						WE = Input { Value = 0.05, },
+						HE = Input { Value = 0.05, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -523.428, 403.758 } },
+					UserControls = ordered() { WE = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 0.100000001490116, INP_Default = 0.0500000007450581, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "WE" }, HE = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 0.100000001490116, INP_Default = 0.0500000007450581, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "HE" } }
+				},
+				Merge4 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge3",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform3",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -83.4285, 370.758 } },
+				},
+				Merge7 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "Plate",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform6",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -633.428, 370.758 } },
+				},
+				TextMask_1 = RectangleMask {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						CapStyle = Input { Value = 2, },
+						WritePosition = Input { Value = 0.534, },
+						WriteLength = Input { Value = 0.49, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.75, 0.5 }, },
+						Height = Input {
+							Value = 0.14537037037037,
+							Expression = "((Text2.Output.DataWindow[4]-Text2.Output.DataWindow[2])/Text2.Output.Height)+HE",
+						},
+						WE = Input { Value = 0.05, },
+						HE = Input { Value = 0.05, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -248.428, 403.758 } },
+					UserControls = ordered() { WE = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 0.100000001490116, INP_Default = 0.0500000007450581, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "WE" }, HE = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 0.100000001490116, INP_Default = 0.0500000007450581, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "HE" } }
+				},
+				Plate = Background {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						GlobalOut = Input { Value = 119, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -743.428, 370.758 } },
+				},
+				Merge2 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "TextMask",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "Merge7",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Anim3",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -523.428, 370.758 } },
+				},
+				Rectangle1 = RectangleMask {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.507481296758105, 0.26940133037694 }, },
+						Width = Input { Value = 1, },
+						Height = Input { Value = 0.0964523281596, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 26.5715, 403.758 } },
+				},
+				Transform5 = Transform {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Center = Input { Value = { 0.5, 0.321 }, },
+						Input = Input {
+							SourceOp = "Dissolve1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 301.572, 370.758 } },
+				},
+				Merge8 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform7",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -358.428, 370.758 } },
+				},
+				OutroLines = Underlay {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					ViewInfo = UnderlayInfo {
+						Pos = { 576.572, 7.75757 },
+						Size = { 437.714, 241.177 }
+					},
+					Colors = { TileColor = { R = 0.92156862745098, G = 0.431372549019608, B = 0 }, }
+				},
+				IntroLines = Underlay {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "D:\\Fiverr\\" } } },
+					ViewInfo = UnderlayInfo {
+						Pos = { 81.5715, 40.7576 },
+						Size = { 449.143, 167.584 }
+					},
+					Colors = { TileColor = { R = 1, G = 0.658823529411765, B = 0.2 }, }
+				}
+			},
+		}
+	}
+}
+--[[
+	No Warranty Implied
+THE MACRO PACK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+]]

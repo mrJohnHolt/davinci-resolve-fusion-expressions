@@ -1,0 +1,471 @@
+{
+	Tools = ordered() {
+		YTCircularProgress = GroupOperator {
+			CustomData = { HelpPage = "https://resolveassets.co.uk/knowledge-base/",},
+			Inputs = ordered() {
+				-- label instance
+			MainText = InstanceInput {
+				SourceOp = "MainText",
+				Source = "MainText",
+			},
+		-- end of label instance
+				Input1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Font",
+					ControlGroup = 1,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Style",
+					ControlGroup = 1,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Green1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Blue1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Alpha1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Center",
+				},
+				-- label instance
+			BG = InstanceInput {
+				SourceOp = "BG",
+				Source = "BG",
+			},
+		-- end of label instance
+				Input9 = InstanceInput {
+					SourceOp = "BG",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 5,
+					Default = 0.4487612,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "BG",
+					Source = "TopLeftGreen",
+					ControlGroup = 5,
+					Default = 0.866,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "BG",
+					Source = "TopLeftBlue",
+					ControlGroup = 5,
+					Default = 0.15155,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "BG",
+					Source = "TopLeftAlpha",
+					ControlGroup = 5,
+					Default = 1,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "KeyframeStretcher1",
+					Source = "Result",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				MainText = TextPlus {
+					NameSet = true,
+					CustomData = {
+						Settings = {
+							[2] = {
+								Tools = ordered() {
+									MainText = TextPlus {
+										Inputs = {
+											ManualFontKerningPlacement = Input {
+												Value = StyledText {
+													Value = "",
+													Array = {
+													}
+												}
+											},
+											VerticalJustificationNew = Input { Value = 3 },
+											HorizontalJustificationNew = Input { Value = 3 },
+											Font = Input { Value = "Open Sans" },
+											Width = Input { Value = 1920 },
+											ElementShape1 = Input { Value = 1 },
+											["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" } },
+											Style = Input { Value = "Bold" },
+											StyledText = Input {
+												Value = "62%",
+												Expression = "math.floor(Mask.Width*50)..\"%\""
+											},
+											GlobalOut = Input { Value = 239 },
+											Opacity1 = Input {
+												SourceOp = "MainTextOpacity1",
+												Source = "Value"
+											},
+											UseFrameFormatSettings = Input { Value = 1 },
+											Height = Input { Value = 1080 }
+										},
+										ViewInfo = OperatorInfo { Pos = { -3630, 1138.5 } },
+										CtrlWZoom = false,
+										NameSet = true,
+										UserControls = ordered() {
+											MainText = {
+												INP_MaxAllowed = 1000000,
+												INP_Integer = false,
+												LBLC_DropDownButton = true,
+												INPID_InputControl = "LabelControl",
+												LBLC_NumInputs = 9,
+												INP_MaxScale = 1,
+												INP_MinScale = 0,
+												INP_MinAllowed = -1000000,
+												LINKID_DataType = "Number",
+												INP_Passive = true,
+												INP_External = false,
+												LINKS_Name = "MainText"
+											}
+										},
+										CustomData = {
+										}
+									},
+									MainTextOpacity1 = BezierSpline {
+										SplineColor = { Green = 28, Blue = 244, Red = 179 },
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+											[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+										}
+									}
+								}
+							},
+							[3] = {
+								Tools = ordered() {
+									MainText = TextPlus {
+										Inputs = {
+											ManualFontKerningPlacement = Input {
+												Value = StyledText {
+													Value = "",
+													Array = {
+													}
+												}
+											},
+											Blue1 = Input { Value = 0.274509803921569 },
+											Green1 = Input { Value = 0.674509803921569 },
+											VerticalJustificationNew = Input { Value = 3 },
+											HorizontalJustificationNew = Input { Value = 3 },
+											Font = Input { Value = "Open Sans" },
+											Width = Input { Value = 1920 },
+											StyledText = Input {
+												Value = "62%",
+												Expression = "math.floor(Mask.Width*50)..\"%\""
+											},
+											["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" } },
+											Style = Input { Value = "Italic" },
+											CharacterSpacing = Input { Value = 1.05 },
+											GlobalOut = Input { Value = 239 },
+											Opacity1 = Input {
+												SourceOp = "MainTextOpacity",
+												Source = "Value"
+											},
+											UseFrameFormatSettings = Input { Value = 1 },
+											Height = Input { Value = 1080 }
+										},
+										ViewInfo = OperatorInfo { Pos = { -3630, 1138.5 } },
+										CtrlWZoom = false,
+										NameSet = true,
+										UserControls = ordered() {
+											MainText = {
+												INP_MaxAllowed = 1000000,
+												INP_Integer = false,
+												LBLC_DropDownButton = true,
+												INPID_InputControl = "LabelControl",
+												LBLC_NumInputs = 9,
+												INP_MaxScale = 1,
+												INP_MinScale = 0,
+												INP_MinAllowed = -1000000,
+												LINKID_DataType = "Number",
+												INP_Passive = true,
+												INP_External = false,
+												LINKS_Name = "MainText"
+											}
+										},
+										CustomData = {
+										}
+									},
+									MainTextOpacity = BezierSpline {
+										SplineColor = { Green = 28, Blue = 244, Red = 179 },
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+											[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+										}
+									}
+								}
+							},
+							[4] = {
+								Tools = ordered() {
+									MainText = TextPlus {
+										Inputs = {
+											LayoutRotation = Input { Value = 1 },
+											AngleY = Input {
+												SourceOp = "MainTextY",
+												Source = "Value"
+											},
+											HorizontalJustificationNew = Input { Value = 3 },
+											StyledText = Input {
+												Value = "62%",
+												Expression = "math.floor(Mask.Width*50)..\"%\""
+											},
+											CharacterSpacing = Input { Value = 1.05 },
+											Background = Input { Value = 0 },
+											Blue1 = Input { Value = 0.274509803921569 },
+											ManualFontKerningPlacement = Input {
+												Value = StyledText {
+													Value = "",
+													Array = {
+													}
+												}
+											},
+											VerticalJustificationNew = Input { Value = 3 },
+											Width = Input { Value = 1920 },
+											Font = Input { Value = "Open Sans" },
+											["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" } },
+											Style = Input { Value = "Italic" },
+											Green1 = Input { Value = 0.674509803921569 },
+											GlobalOut = Input { Value = 239 },
+											Opacity1 = Input {
+												SourceOp = "MainTextOpacity1",
+												Source = "Value"
+											},
+											UseFrameFormatSettings = Input { Value = 1 },
+											Height = Input { Value = 1080 }
+										},
+										ViewInfo = OperatorInfo { Pos = { -3630, 1138.5 } },
+										CtrlWZoom = false,
+										NameSet = true,
+										UserControls = ordered() {
+											MainText = {
+												INP_MaxAllowed = 1000000,
+												INP_Integer = false,
+												LBLC_DropDownButton = true,
+												INPID_InputControl = "LabelControl",
+												LBLC_NumInputs = 9,
+												INP_MaxScale = 1,
+												INP_MinScale = 0,
+												INP_MinAllowed = -1000000,
+												LINKID_DataType = "Number",
+												INP_Passive = true,
+												INP_External = false,
+												LINKS_Name = "MainText"
+											}
+										},
+										CustomData = {
+										}
+									},
+									MainTextY = BezierSpline {
+										SplineColor = { Green = 255, Blue = 0, Red = 0 },
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0, RH = { 10, 0 }, Flags = { Pingpong = true, Loop = true } },
+											[30] = { -45, LH = { 20.0010001659393, -45 }, RH = { 39.9989998340607, -45 } },
+											[60] = { 0, LH = { 50.0010001659393, -14.998499751091 }, RH = { 69.9989998340607, 14.998499751091 } },
+											[90] = { 45, LH = { 80, 45 }, Flags = { Pingpong = true, Loop = true } }
+										}
+									},
+									MainTextOpacity1 = BezierSpline {
+										SplineColor = { Green = 28, Blue = 244, Red = 179 },
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+											[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+										}
+									}
+								}
+							},
+						}
+					},
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Opacity1 = Input {
+							SourceOp = "MainTextOpacity",
+							Source = "Value",
+						},
+						StyledText = Input {
+							Value = "100%",
+							Expression = "math.floor(Mask.Width*50)..\"%\"",
+						},
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 550, 181.5 } },
+					UserControls = ordered() {
+						MainText = {
+							INP_MaxAllowed = 1000000,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							INPID_InputControl = "LabelControl",
+							LBLC_NumInputs = 8,
+							INP_MaxScale = 1,
+							INP_MinScale = 0,
+							INP_MinAllowed = -1000000,
+							LINKID_DataType = "Number",
+							INP_Passive = true,
+							INP_External = false,
+							LINKS_Name = "MainText",
+						}
+					}
+				},
+				MainTextOpacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+						[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Size = Transform {
+					NameSet = true,
+					Inputs = {
+						Center = Input { Value = { 0.495624877878872, 0.5 }, },
+						Size = Input { Value = 1.13, },
+						Input = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 660, 214.5 } },
+				},
+				Mask = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 1, 0.5 }, },
+						Width = Input {
+							SourceOp = "MaskWidth",
+							Source = "Value",
+						},
+						Height = Input { Value = 0.1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 181.5 } },
+				},
+				MaskWidth = BezierSpline {
+					SplineColor = { Red = 225, Green = 255, Blue = 0 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 30, 0.333333333333333 }, Flags = { Linear = true } },
+						[90] = { 1, LH = { 60, 0.666666666666667 }, RH = { 121.666666666667, 1.33333333333333 }, Flags = { Linear = true } },
+						[185] = { 2, LH = { 153.333333333333, 1.66666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				BG = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Mask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1080, },
+						Height = Input { Value = 1080, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0.4487612, },
+						TopLeftGreen = Input { Value = 0.866, },
+						TopLeftBlue = Input { Value = 0.15155, },
+						Comments = Input { Value = "BG = Background Node \nThis node can be used to customise the asset:\nChanging Global in/out allows for the asset to appear partway through or dissappear before it ends.\n\nChange Colour:\n	The full colour pallet is available incluing Gradients.\n\nSetings Page:\n	You can add motion blur to the asset (be aware this is GPU intensive.\nImage\n	The image page reveals tools to change the height and width of the asset, which means you can make it oval.\n\n\n", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 214.5 } },
+					UserControls = ordered() { BG = { INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 4, INPID_InputControl = "LabelControl", LINKS_Name = "Color", } }
+				},
+				CoordinateSpace1 = CoordSpace {
+					Inputs = {
+						Shape = Input { Value = 1, },
+						Input = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 214.5 } },
+				},
+				Transform1 = Transform {
+					Inputs = {
+						Size = Input { Value = 0.4, },
+						Angle = Input { Value = -90, },
+						Input = Input {
+							SourceOp = "CoordinateSpace1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 214.5 } },
+				},
+				Merge1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Transform1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "MainText",
+							Source = "Output",
+						},
+						Center = Input { Value = { 0.502710027100271, 0.5 }, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 550, 214.5 } },
+				},
+				KeyframeStretcher1 = KeyStretcher {
+					CtrlWZoom = false,
+					Inputs = {
+						Keyframes = Input {
+							SourceOp = "Size",
+							Source = "Output",
+						},
+						SourceEnd = Input { Value = 195, },
+						StretchStart = Input { Value = 0, },
+						StretchEnd = Input { Value = 195, },
+						Comments = Input { Value = "Node: KeyframeStretcher allows for extending the progress bar to any length (min 8 sec) ", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 770, 214.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "YTCircularProgress01"
+}

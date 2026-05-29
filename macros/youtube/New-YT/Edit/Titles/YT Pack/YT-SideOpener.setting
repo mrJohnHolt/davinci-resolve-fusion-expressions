@@ -1,0 +1,1413 @@
+{
+	Tools = ordered() {
+		YTSideOpener = GroupOperator {
+			CustomData = { HelpPage = "https://resolveassets.co.uk/knowledge-base/",},
+			Inputs = ordered() {
+				-- label instance
+			MainText = InstanceInput {
+				SourceOp = "MainText",
+				Source = "MainText",
+			},
+		-- end of label instance
+				Input1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 0,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 0.8156862745098,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Size",
+					Default = 0.09,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Center",
+				},
+				Input11 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "TextShadow",
+					Default = 1,
+				},-- label instance
+				SubText = InstanceInput {
+					SourceOp = "SubText",
+					Source = "SubText",
+				},
+			-- end of label instance
+				Input12 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "StyledText",
+				},
+				Input13 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Font",
+					ControlGroup = 9,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Style",
+					ControlGroup = 9,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Green1Clone",
+					ControlGroup = 10,
+					Default = 0,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Blue1Clone",
+					ControlGroup = 10,
+					Default = 0.8156862745098,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Alpha1Clone",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Center",
+				},
+				Input22 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "TextShadow",
+				},
+				-- label instance
+			TagLine = InstanceInput {
+				SourceOp = "TagLine",
+				Source = "TagLine",
+			},
+		-- end of label instance
+				Input23 = InstanceInput {
+					SourceOp = "TagLine",
+					Source = "StyledText",
+				},
+				Input24 = InstanceInput {
+					SourceOp = "TagLine",
+					Source = "Font",
+					ControlGroup = 16,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "TagLine",
+					Source = "Style",
+					ControlGroup = 16,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "TagLine",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "TagLine",
+					Source = "Green1Clone",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "TagLine",
+					Source = "Blue1Clone",
+					ControlGroup = 17,
+					Default = 0,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "TagLine",
+					Source = "Alpha1Clone",
+					ControlGroup = 17,
+					Default = 1,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "TagLine",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input31 = InstanceInput {
+					SourceOp = "TagLine",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input32 = InstanceInput {
+					SourceOp = "TagLine",
+					Source = "Center",
+				},
+				Input33 = InstanceInput {
+					SourceOp = "TagLine",
+					Source = "TextShadow",
+				},
+				-- label instance
+			BGColor = InstanceInput {
+				SourceOp = "BGColor",
+				Source = "BGColor",
+			},
+		-- end of label instance
+				Input34 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Type",
+				},
+				Input35 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 23,
+					Default = 1,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 23,
+					Default = 1,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 23,
+					Default = 1,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 23,
+					Default = 1,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopRightRed",
+					Name = "Top Right",
+					ControlGroup = 24,
+					Default = 0,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopRightGreen",
+					ControlGroup = 24,
+					Default = 0,
+				},
+				Input41 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopRightBlue",
+					ControlGroup = 24,
+					Default = 0,
+				},
+				Input42 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "TopRightAlpha",
+					ControlGroup = 24,
+					Default = 1,
+				},
+				Input43 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomLeftRed",
+					Name = "Bottom Left",
+					ControlGroup = 25,
+					Default = 0,
+				},
+				Input44 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomLeftGreen",
+					ControlGroup = 25,
+					Default = 0,
+				},
+				Input45 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomLeftBlue",
+					ControlGroup = 25,
+					Default = 0,
+				},
+				Input46 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomLeftAlpha",
+					ControlGroup = 25,
+					Default = 1,
+				},
+				Input47 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomRightRed",
+					Name = "Bottom Right",
+					ControlGroup = 26,
+					Default = 0,
+				},
+				Input48 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomRightGreen",
+					ControlGroup = 26,
+					Default = 0,
+				},
+				Input49 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomRightBlue",
+					ControlGroup = 26,
+					Default = 0,
+				},
+				Input50 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "BottomRightAlpha",
+					ControlGroup = 26,
+					Default = 1,
+				},
+				Input51 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "GradientType",
+				},
+				Input52 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Start",
+					DefaultX = 0,
+					DefaultY = 0.5,
+				},
+				Input53 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "End",
+					DefaultX = 1,
+					DefaultY = 0.5,
+				},
+				Input54 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Gradient",
+				},
+				Input55 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "GradientInterpolationMethod",
+				},
+				Input56 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Offset",
+					Default = 0,
+				},
+				Input57 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "Repeat",
+				},
+				Input58 = InstanceInput {
+					SourceOp = "BGColor",
+					Source = "SubPixel",
+				},
+			},
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "XYPath1",
+					Source = "Heading",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "Transform1CenterXYPath1X",
+					Source = "Value",
+				},
+				Output3 = InstanceOutput {
+					SourceOp = "Transform1CenterXYPath1Y",
+					Source = "Value",
+				},
+				Output4 = InstanceOutput {
+					SourceOp = "XYPath1_1",
+					Source = "Heading",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "M6",
+					Source = "Output",
+				},
+				Output5 = InstanceOutput {
+					SourceOp = "Path1",
+					Source = "Heading",
+				},
+				Output6 = InstanceOutput {
+					SourceOp = "CountDownRed",
+					Source = "Value",
+				},
+				Output7 = InstanceOutput {
+					SourceOp = "CountDownGreen",
+					Source = "Value",
+				},
+				Output8 = InstanceOutput {
+					SourceOp = "CountDownBlue",
+					Source = "Value",
+				},
+				Output9 = InstanceOutput {
+					SourceOp = "CountDownAlpha",
+					Source = "Value",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				MainText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Ellipse1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						SelectElement = Input { Value = 2, },
+						Select = Input { Value = 2, },
+						Enabled3 = Input {
+							Value = 1,
+							Expression = "TextShadow",
+						},
+						Green1 = Input { Value = 0, },
+						Blue1 = Input { Value = 0.8156862745098, },
+						StyledText = Input { Value = "STUNNING YOUTUBE CHANNEL", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.09, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						TextShadow = Input { Value = 1, }
+					},
+					ViewInfo = OperatorInfo { Pos = { -3520, 313.5 } },
+					UserControls = ordered() {
+						MainText = {
+							LINKS_Name = "MainText",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							INP_MinScale = 0,
+							INP_MaxScale = 1,
+							INP_MinAllowed = -1000000,
+							INP_MaxAllowed = 1000000,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 11,
+							INP_External = false,
+							INP_Passive = true,
+						},
+						TextShadow = {
+							LINKS_Name = "TextShadow",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Integer = false,
+							CBC_TriState = false,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				SubText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Ellipse1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.155852417302799, 0.595022624434417 }, },
+						SelectElement = Input { Value = 2, },
+						Select = Input { Value = 2, },
+						Enabled3 = Input { Expression = "TextShadow", },
+						Green1 = Input { Value = 0, },
+						Blue1 = Input { Value = 0.8156862745098, },
+						StyledText = Input { Value = "Topical Title", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = -1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3410, 313.5 } },
+					UserControls = ordered() {
+						SubText = {
+							LINKS_Name = "SubText",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							INP_MinScale = 0,
+							INP_MaxScale = 1,
+							INP_MinAllowed = -1000000,
+							INP_MaxAllowed = 1000000,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 11,
+							INP_External = false,
+							INP_Passive = true,
+						},
+						TextShadow = {
+							LINKS_Name = "TextShadow",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Integer = false,
+							CBC_TriState = false,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				TagLine = TextPlus {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Ellipse1",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.5, 0.839522546419098 }, },
+						SelectElement = Input { Value = 2, },
+						Select = Input { Value = 2, },
+						Enabled3 = Input { Expression = "TextShadow", },
+						Red1 = Input { Value = 0, },
+						Green1 = Input { Value = 0, },
+						Blue1 = Input { Value = 0, },
+						StyledText = Input { Value = "TAGLINE", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						
+						TagLine = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3135, 280.5 } },
+					UserControls = ordered() {
+						MainText = {
+							INP_MaxAllowed = 1000000,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							INPID_InputControl = "LabelControl",
+							LBLC_NumInputs = 10,
+							INP_MaxScale = 1,
+							INP_MinScale = 0,
+							INP_MinAllowed = -1000000,
+							LINKID_DataType = "Number",
+							INP_Passive = true,
+							INP_External = false,
+							LINKS_Name = "MainText",
+						},
+						TagLine = {
+							LINKS_Name = "TagLine",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							INP_MinScale = 0,
+							INP_MaxScale = 1,
+							INP_MinAllowed = -1000000,
+							INP_MaxAllowed = 1000000,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 11,
+							INP_External = false,
+							INP_Passive = true,
+						},
+						TextShadow = {
+							LINKS_Name = "TextShadow",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Integer = false,
+							CBC_TriState = false,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				BGColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BGMask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3630, 346.5 } },
+					UserControls = ordered() {
+						BGColor = {
+							LINKS_Name = "BGColor",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 25,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				BG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3740, 379.5 } },
+				},
+				BGMask = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.25, 0.5 }, },
+						Height = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3630, 313.5 } },
+				},
+				M3 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "BGColor",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3630, 379.5 } },
+				},
+				Ellipse1 = EllipseMask {
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input {
+							Value = 1.41333333333333,
+							Expression = "Height",
+						},
+						Height = Input {
+							SourceOp = "Ellipse1Height",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3520, 247.5 } },
+				},
+				Ellipse1Height = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[160] = { 0, RH = { 185, 0.666666666666667 }, Flags = { Linear = true } },
+						[235] = { 2, LH = { 210, 1.33333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				Transform1 = Transform {
+					Inputs = {
+						Center = Input {
+							SourceOp = "XYPath1",
+							Source = "Value",
+						},
+						Input = Input {
+							SourceOp = "MainText",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3520, 346.5 } },
+				},
+				XYPath1 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CtrlWZoom = false,
+					Inputs = {
+						X = Input {
+							SourceOp = "Transform1CenterXYPath1X",
+							Source = "Value",
+						},
+						Y = Input {
+							SourceOp = "Transform1CenterXYPath1Y",
+							Source = "Value",
+						},
+					},
+				},
+				Transform1CenterXYPath1X = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 0 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0.5, RH = { 6.66666666666667, 0.5 } },
+						[20] = { 0.5, LH = { 13.3333333333333, 0.5 }, RH = { 36.6666666666667, 0.5 }, Flags = { Linear = true } },
+						[70] = { 0.5, LH = { 53.3333333333333, 0.5 }, Flags = { Linear = true } }
+					}
+				},
+				Transform1CenterXYPath1Y = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 0 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 1.10211267605634, RH = { 0.333333333333333, 1.09831811179577 } },
+						[1] = { 1.09072898327465, LH = { 0.666666666666667, 1.09452354753521 }, RH = { 1.33333333333333, 1.07934529049296 }, Flags = { Linear = true } },
+						[2] = { 1.05657790492958, LH = { 1.66666666666667, 1.06796159771127 }, RH = { 2.33333333333333, 1.03760508362676 }, Flags = { Linear = true } },
+						[3] = { 0.999659441021127, LH = { 2.66666666666667, 1.01863226232394 }, RH = { 3.33333333333333, 0.973097491197183 }, Flags = { Linear = true } },
+						[4] = { 0.919973591549296, LH = { 3.66666666666667, 0.946535541373239 }, RH = { 4.33333333333333, 0.885822513204225 }, Flags = { Linear = true } },
+						[5] = { 0.817520356514085, LH = { 4.66666666666667, 0.851671434859155 }, RH = { 5.33333333333333, 0.775780149647887 }, Flags = { Linear = true } },
+						[6] = { 0.692299735915493, LH = { 5.66666666666667, 0.73403994278169 }, RH = { 6.33333333333333, 0.642970400528169 }, Flags = { Linear = true } },
+						[7] = { 0.544311729753521, LH = { 6.66666666666667, 0.593641065140845 }, RH = { 7.33333333333333, 0.547604533450704 }, Flags = { Linear = true } },
+						[8] = { 0.554190140845071, LH = { 7.66666666666667, 0.550897337147887 }, RH = { 8.33333333333333, 0.57247304137324 }, Flags = { Linear = true } },
+						[9] = { 0.609038842429578, LH = { 8.66666666666667, 0.590755941901409 }, RH = { 9.33333333333333, 0.61973261443662 }, Flags = { Linear = true } },
+						[10] = { 0.641120158450704, LH = { 9.66666666666667, 0.630426386443662 }, RH = { 10.3333333333333, 0.64422480193662 }, Flags = { Linear = true } },
+						[11] = { 0.650434088908451, LH = { 10.6666666666667, 0.647329445422535 }, RH = { 11.3333333333333, 0.64594960387324 }, Flags = { Linear = true } },
+						[12] = { 0.636980633802817, LH = { 11.6666666666667, 0.641465118838028 }, RH = { 12.3333333333333, 0.624907020246479 }, Flags = { Linear = true } },
+						[13] = { 0.600759793133803, LH = { 12.6666666666667, 0.612833406690141 }, RH = { 13.3333333333333, 0.581097051056338 }, Flags = { Linear = true } },
+						[14] = { 0.541771566901408, LH = { 13.6666666666667, 0.561434308978873 }, RH = { 14.3333333333333, 0.533335717429577 }, Flags = { Linear = true } },
+						[15] = { 0.516464018485916, LH = { 14.6666666666667, 0.524899867957746 }, RH = { 15.3333333333333, 0.52301826584507 }, Flags = { Linear = true } },
+						[16] = { 0.53612676056338, LH = { 15.6666666666667, 0.529572513204225 }, RH = { 16.3333333333333, 0.535091879401408 }, Flags = { Linear = true } },
+						[17] = { 0.533022117077465, LH = { 16.6666666666667, 0.534056998239437 }, RH = { 17.3333333333333, 0.524398107394366 }, Flags = { Linear = true } },
+						[18] = { 0.507150088028169, LH = { 17.6666666666667, 0.515774097711268 }, RH = { 18.3333333333333, 0.507871368838028 }, Flags = { Linear = true } },
+						[19] = { 0.509313930457747, LH = { 18.6666666666667, 0.508592649647887 }, RH = { 19.3333333333333, 0.506209286971831 }, Flags = { Linear = true } },
+						[20] = { 0.5, LH = { 19.6666666666667, 0.503104643485916 }, RH = { 36.6666666666667, 0.5 }, Flags = { Linear = true } },
+						[70] = { 0.5, LH = { 53.3333333333333, 0.5 }, Flags = { Linear = true } }
+					}
+				},
+				M4 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3520, 379.5 } },
+				},
+				M5 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M4",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform1_1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3410, 379.5 } },
+				},
+				Transform1_1 = Transform {
+					Inputs = {
+						Center = Input {
+							SourceOp = "XYPath1_1",
+							Source = "Value",
+						},
+						Input = Input {
+							SourceOp = "SubText",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3410, 346.5 } },
+				},
+				XYPath1_1 = XYPath {
+					ShowKeyPoints = false,
+					DrawMode = "ModifyOnly",
+					CtrlWZoom = false,
+					Inputs = {
+						X = Input {
+							SourceOp = "Transform1_1CenterXYPath1_1X",
+							Source = "Value",
+						},
+						Y = Input {
+							SourceOp = "Transform1_1CenterXYPath1_1Y",
+							Source = "Value",
+						},
+					},
+				},
+				Transform1_1CenterXYPath1_1X = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 0 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0.5, RH = { 6.66666666666667, 0.5 } },
+						[20] = { 0.5, LH = { 13.3333333333333, 0.5 }, RH = { 36.6666666666667, 0.5 }, Flags = { Linear = true } },
+						[70] = { 0.5, LH = { 53.3333333333333, 0.5 }, Flags = { Linear = true } }
+					}
+				},
+				Transform1_1CenterXYPath1_1Y = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 0 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 1.10211267605634, RH = { 0.333333333333333, 1.09831811179577 } },
+						[1] = { 1.09072898327465, LH = { 0.666666666666667, 1.09452354753521 }, RH = { 1.33333333333333, 1.07934529049296 }, Flags = { Linear = true } },
+						[2] = { 1.05657790492958, LH = { 1.66666666666667, 1.06796159771127 }, RH = { 2.33333333333333, 1.03760508362676 }, Flags = { Linear = true } },
+						[3] = { 0.999659441021127, LH = { 2.66666666666667, 1.01863226232394 }, RH = { 3.33333333333333, 0.973097491197183 }, Flags = { Linear = true } },
+						[4] = { 0.919973591549296, LH = { 3.66666666666667, 0.946535541373239 }, RH = { 4.33333333333333, 0.885822513204225 }, Flags = { Linear = true } },
+						[5] = { 0.817520356514085, LH = { 4.66666666666667, 0.851671434859155 }, RH = { 5.33333333333333, 0.775780149647887 }, Flags = { Linear = true } },
+						[6] = { 0.692299735915493, LH = { 5.66666666666667, 0.73403994278169 }, RH = { 6.33333333333333, 0.642970400528169 }, Flags = { Linear = true } },
+						[7] = { 0.544311729753521, LH = { 6.66666666666667, 0.593641065140845 }, RH = { 7.33333333333333, 0.547604533450704 }, Flags = { Linear = true } },
+						[8] = { 0.554190140845071, LH = { 7.66666666666667, 0.550897337147887 }, RH = { 8.33333333333333, 0.57247304137324 }, Flags = { Linear = true } },
+						[9] = { 0.609038842429578, LH = { 8.66666666666667, 0.590755941901409 }, RH = { 9.33333333333333, 0.61973261443662 }, Flags = { Linear = true } },
+						[10] = { 0.641120158450704, LH = { 9.66666666666667, 0.630426386443662 }, RH = { 10.3333333333333, 0.64422480193662 }, Flags = { Linear = true } },
+						[11] = { 0.650434088908451, LH = { 10.6666666666667, 0.647329445422535 }, RH = { 11.3333333333333, 0.64594960387324 }, Flags = { Linear = true } },
+						[12] = { 0.636980633802817, LH = { 11.6666666666667, 0.641465118838028 }, RH = { 12.3333333333333, 0.624907020246479 }, Flags = { Linear = true } },
+						[13] = { 0.600759793133803, LH = { 12.6666666666667, 0.612833406690141 }, RH = { 13.3333333333333, 0.581097051056338 }, Flags = { Linear = true } },
+						[14] = { 0.541771566901408, LH = { 13.6666666666667, 0.561434308978873 }, RH = { 14.3333333333333, 0.533335717429577 }, Flags = { Linear = true } },
+						[15] = { 0.516464018485916, LH = { 14.6666666666667, 0.524899867957746 }, RH = { 15.3333333333333, 0.52301826584507 }, Flags = { Linear = true } },
+						[16] = { 0.53612676056338, LH = { 15.6666666666667, 0.529572513204225 }, RH = { 16.3333333333333, 0.535091879401408 }, Flags = { Linear = true } },
+						[17] = { 0.533022117077465, LH = { 16.6666666666667, 0.534056998239437 }, RH = { 17.3333333333333, 0.524398107394366 }, Flags = { Linear = true } },
+						[18] = { 0.507150088028169, LH = { 17.6666666666667, 0.515774097711268 }, RH = { 18.3333333333333, 0.507871368838028 }, Flags = { Linear = true } },
+						[19] = { 0.509313930457747, LH = { 18.6666666666667, 0.508592649647887 }, RH = { 19.3333333333333, 0.506209286971831 }, Flags = { Linear = true } },
+						[20] = { 0.5, LH = { 19.6666666666667, 0.503104643485916 }, RH = { 36.6666666666667, 0.5 }, Flags = { Linear = true } },
+						[70] = { 0.5, LH = { 53.3333333333333, 0.5 }, Flags = { Linear = true } }
+					}
+				},
+				CDBG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3245, 313.5 } },
+				},
+				M6 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M5",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+						Center = Input {
+							SourceOp = "Path1",
+							Source = "Position",
+						},
+						Size = Input { Value = 0.308, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3300, 379.5 } },
+				},
+				Path1 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path1Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = -0.71501272264631, Y = -0.226244343891403, RX = 0.170907548770144, RY = 0 },
+									{ Linear = true, LockY = true, X = -0.202290076335878, Y = -0.226244343891403, LX = -0.170907548770144, LY = 0 }
+								}
+							},
+						},
+					},
+				},
+				Path1Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[20] = { 0, RH = { 23.3333333333333, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[30] = { 1, LH = { 26.6666666666667, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				M1 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "CDBG",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "TagLine",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3135, 313.5 } },
+				},
+				M2 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "CountDown",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -2970, 313.5 } },
+				},
+				CountDown = TextPlus {
+					CtrlWZoom = false,
+					NameSet = true,
+					CurrentSettings = 3,
+					CustomData = {
+						Settings = {
+							[1] = {
+								Tools = ordered() {
+									CountDown = TextPlus {
+										Inputs = {
+											Alpha3 = Input { Value = 0.192 },
+											HorizontalJustificationNew = Input { Value = 3 },
+											StyledText = Input {
+												SourceOp = "TextTimer1_1",
+												Source = "Time"
+											},
+											Alpha1 = Input {
+												SourceOp = "CountDownAlpha1",
+												Source = "Value"
+											},
+											Size = Input { Value = 0.535 },
+											Red1 = Input {
+												SourceOp = "CountDownRed1",
+												Source = "Value"
+											},
+											Blue1 = Input {
+												SourceOp = "CountDownBlue1",
+												Source = "Value"
+											},
+											ManualFontKerningPlacement = Input {
+												Value = StyledText {
+													Value = "",
+													Array = {
+													}
+												}
+											},
+											Width = Input { Value = 1920 },
+											VerticalJustificationNew = Input { Value = 3 },
+											["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" } },
+											Style = Input { Value = "Bold" },
+											Green1 = Input {
+												SourceOp = "CountDownGreen1",
+												Source = "Value"
+											},
+											GlobalOut = Input { Value = 124 },
+											Font = Input { Value = "Orbitron" },
+											UseFrameFormatSettings = Input { Value = 1 },
+											Height = Input { Value = 1080 }
+										},
+										ViewInfo = OperatorInfo { Pos = { -3465, 181.5 } },
+										CtrlWZoom = false,
+										NameSet = true,
+										UserControls = ordered() { CountDown = { INP_MaxAllowed = 1000000, INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 9, INP_MaxScale = 1, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", LINKS_Name = "CountDown" } },
+										CustomData = {
+										}
+									},
+									CountDownRed1 = BezierSpline {
+										SplineColor = { Green = 0, Blue = 0, Red = 255 },
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0.666666666666667, RH = { 10, 0.666666666666667 }, Flags = { Linear = true } },
+											[30] = { 0.666666666666667, LH = { 20, 0.666666666666667 }, RH = { 40, 0.666666666666667 }, Flags = { Linear = true } },
+											[60] = { 0.666666666666667, LH = { 50, 0.666666666666667 }, RH = { 70, 0.777777777777778 }, Flags = { Linear = true } },
+											[90] = { 1, LH = { 80, 0.888888888888889 }, RH = { 100, 1 }, Flags = { Linear = true } },
+											[120] = { 1, LH = { 110, 1 }, RH = { 130, 1 }, Flags = { Linear = true } },
+											[150] = { 1, LH = { 140, 1 }, Flags = { Linear = true } }
+										}
+									},
+									CountDownGreen1 = BezierSpline {
+										SplineColor = { Green = 255, Blue = 0, Red = 0 },
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0, RH = { 10, 0 }, Flags = { Linear = true } },
+											[30] = { 0, LH = { 20, 0 }, RH = { 40, 0 }, Flags = { Linear = true } },
+											[60] = { 0, LH = { 50, 0 }, RH = { 70, 0 }, Flags = { Linear = true } },
+											[90] = { 0, LH = { 80, 0 }, RH = { 100, 0 }, Flags = { Linear = true } },
+											[120] = { 0, LH = { 110, 0 }, RH = { 130, 0 }, Flags = { Linear = true } },
+											[150] = { 0, LH = { 140, 0 }, Flags = { Linear = true } }
+										}
+									},
+									CountDownBlue1 = BezierSpline {
+										SplineColor = { Green = 0, Blue = 255, Red = 0 },
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0, RH = { 10, 0.166013071895425 }, Flags = { Linear = true } },
+											[30] = { 0.498039215686275, LH = { 20, 0.33202614379085 }, RH = { 40, 0.665359477124183 }, Flags = { Linear = true } },
+											[60] = { 1, LH = { 50, 0.832679738562092 }, RH = { 70, 0.666666666666667 }, Flags = { Linear = true } },
+											[90] = { 0, LH = { 80, 0.333333333333333 }, RH = { 100, 0.166013071895425 }, Flags = { Linear = true } },
+											[120] = { 0.498039215686275, LH = { 110, 0.33202614379085 }, RH = { 130, 0.665359477124183 }, Flags = { Linear = true } },
+											[150] = { 1, LH = { 140, 0.832679738562092 }, Flags = { Linear = true } }
+										}
+									},
+									CountDownAlpha1 = BezierSpline {
+										SplineColor = { Green = 180, Blue = 180, Red = 180 },
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 1, Flags = { Linear = true } }
+										}
+									},
+									TextTimer1_1 = TextTimer {
+										Inputs = {
+											Secs = Input {
+												Value = 1,
+												Expression = "(comp.RenderEnd-time)/30-(Mins*60)\n"
+											},
+											HoursOn = Input { Value = 0 },
+											MinsOn = Input { Value = 0 },
+											Mins = Input {
+												Value = 0,
+												Expression = " ((comp.RenderEnd-time)/30)/60"
+											}
+										},
+										CtrlWZoom = false
+									}
+								}
+							},
+							[2] = {
+								Tools = ordered() {
+									CountDown = TextPlus {
+										Inputs = {
+											Alpha3 = Input { Value = 0.192 },
+											HorizontalJustificationNew = Input { Value = 3 },
+											SelectElement = Input { Value = 2 },
+											Alpha1 = Input {
+												SourceOp = "CountDownAlpha",
+												Source = "Value"
+											},
+											Size = Input { Value = 0.535 },
+											Red1 = Input {
+												SourceOp = "CountDownRed",
+												Source = "Value"
+											},
+											Blue1 = Input {
+												SourceOp = "CountDownBlue",
+												Source = "Value"
+											},
+											ManualFontKerningPlacement = Input {
+												Value = StyledText {
+													Value = "",
+													Array = {
+													}
+												}
+											},
+											Select = Input { Value = 2 },
+											VerticalJustificationNew = Input { Value = 3 },
+											StyledText = Input {
+												SourceOp = "TextTimer1",
+												Source = "Time"
+											},
+											Width = Input { Value = 1920 },
+											Font = Input { Value = "Orbitron" },
+											["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" } },
+											Style = Input { Value = "Bold" },
+											Green1 = Input {
+												SourceOp = "CountDownGreen",
+												Source = "Value"
+											},
+											GlobalOut = Input { Value = 124 },
+											Enabled3 = Input { Value = 1 },
+											UseFrameFormatSettings = Input { Value = 1 },
+											Height = Input { Value = 1080 }
+										},
+										ViewInfo = OperatorInfo { Pos = { -3465, 181.5 } },
+										CtrlWZoom = false,
+										NameSet = true,
+										UserControls = ordered() { CountDown = { INP_MaxAllowed = 1000000, INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 9, INP_MaxScale = 1, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", LINKS_Name = "CountDown" } },
+										CustomData = {
+										}
+									},
+									CountDownRed = BezierSpline {
+										SplineColor = { Green = 0, Blue = 0, Red = 255 },
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0.666666666666667, RH = { 10, 0.666666666666667 }, Flags = { Linear = true } },
+											[30] = { 0.666666666666667, LH = { 20, 0.666666666666667 }, RH = { 40, 0.666666666666667 }, Flags = { Linear = true } },
+											[60] = { 0.666666666666667, LH = { 50, 0.666666666666667 }, RH = { 70, 0.777777777777778 }, Flags = { Linear = true } },
+											[90] = { 1, LH = { 80, 0.888888888888889 }, RH = { 100, 1 }, Flags = { Linear = true } },
+											[120] = { 1, LH = { 110, 1 }, RH = { 130, 1 }, Flags = { Linear = true } },
+											[150] = { 1, LH = { 140, 1 }, Flags = { Linear = true } }
+										}
+									},
+									CountDownGreen = BezierSpline {
+										SplineColor = { Green = 255, Blue = 0, Red = 0 },
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0, RH = { 10, 0 }, Flags = { Linear = true } },
+											[30] = { 0, LH = { 20, 0 }, RH = { 40, 0 }, Flags = { Linear = true } },
+											[60] = { 0, LH = { 50, 0 }, RH = { 70, 0 }, Flags = { Linear = true } },
+											[90] = { 0, LH = { 80, 0 }, RH = { 100, 0 }, Flags = { Linear = true } },
+											[120] = { 0, LH = { 110, 0 }, RH = { 130, 0 }, Flags = { Linear = true } },
+											[150] = { 0, LH = { 140, 0 }, Flags = { Linear = true } }
+										}
+									},
+									CountDownBlue = BezierSpline {
+										SplineColor = { Green = 0, Blue = 255, Red = 0 },
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0, RH = { 10, 0.166013071895425 }, Flags = { Linear = true } },
+											[30] = { 0.498039215686275, LH = { 20, 0.33202614379085 }, RH = { 40, 0.665359477124183 }, Flags = { Linear = true } },
+											[60] = { 1, LH = { 50, 0.832679738562092 }, RH = { 70, 0.666666666666667 }, Flags = { Linear = true } },
+											[90] = { 0, LH = { 80, 0.333333333333333 }, RH = { 100, 0.166013071895425 }, Flags = { Linear = true } },
+											[120] = { 0.498039215686275, LH = { 110, 0.33202614379085 }, RH = { 130, 0.665359477124183 }, Flags = { Linear = true } },
+											[150] = { 1, LH = { 140, 0.832679738562092 }, Flags = { Linear = true } }
+										}
+									},
+									CountDownAlpha = BezierSpline {
+										SplineColor = { Green = 180, Blue = 180, Red = 180 },
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 1, Flags = { Linear = true } }
+										}
+									},
+									TextTimer1 = TextTimer {
+										Inputs = {
+											Secs = Input {
+												Value = 3,
+												Expression = "(comp.RenderEnd-time)/30-(Mins*60)\n"
+											},
+											HoursOn = Input { Value = 0 },
+											MinsOn = Input { Value = 0 },
+											Mins = Input {
+												Value = 0,
+												Expression = " ((comp.RenderEnd-time)/30)/60"
+											}
+										},
+										CtrlWZoom = false
+									}
+								}
+							},
+							[4] = {
+								Tools = ordered() {
+									CountDown = TextPlus {
+										CtrlWZoom = false,
+										NameSet = true,
+										CustomData = {
+										},
+										Inputs = {
+											Alpha3 = Input { Value = 0.192, },
+											GlobalOut = Input { Value = 239, },
+											Width = Input { Value = 1920, },
+											Height = Input { Value = 1080, },
+											UseFrameFormatSettings = Input { Value = 1, },
+											["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+											Layout = Input { Value = 0, },
+											LayoutRotation = Input { Value = 1, },
+											AngleX = Input { Value = 9, },
+											AngleY = Input { Value = -20.9, },
+											Background = Input { Value = 0, },
+											Properties1 = Input { Value = 0, },
+											Red1 = Input {
+												SourceOp = "CountDownRed",
+												Source = "Value",
+											},
+											Green1 = Input {
+												SourceOp = "CountDownGreen",
+												Source = "Value",
+											},
+											Blue1 = Input {
+												SourceOp = "CountDownBlue",
+												Source = "Value",
+											},
+											Alpha1 = Input {
+												SourceOp = "CountDownAlpha",
+												Source = "Value",
+											},
+											SoftnessX1 = Input { Value = 0.4, },
+											SoftnessY1 = Input { Value = 0.4, },
+											SoftnessOnFillColorToo1 = Input { Value = 1, },
+											StyledText = Input {
+												SourceOp = "TextTimer1",
+												Source = "Time",
+											},
+											Font = Input { Value = "Orbitron", },
+											Style = Input { Value = "Bold", },
+											Size = Input { Value = 0.4724, },
+											VerticalJustificationNew = Input { Value = 3, },
+											HorizontalJustificationNew = Input { Value = 3, },
+											ManualFontKerningPlacement = Input {
+												Value = StyledText {
+													Array = {
+													},
+													Value = ""
+												},
+											},
+										},
+										ViewInfo = OperatorInfo { Pos = { -2970, 280.5 } },
+										UserControls = ordered() {
+											CountDown = {
+												INP_MaxAllowed = 1000000,
+												INP_Integer = false,
+												LBLC_DropDownButton = true,
+												INPID_InputControl = "LabelControl",
+												LBLC_NumInputs = 9,
+												INP_MaxScale = 1,
+												INP_MinScale = 0,
+												INP_MinAllowed = -1000000,
+												LINKID_DataType = "Number",
+												INP_Passive = true,
+												INP_External = false,
+												LINKS_Name = "CountDown",
+											}
+										}
+									},
+									CountDownRed = BezierSpline {
+										SplineColor = { Red = 255, Green = 0, Blue = 0 },
+										CtrlWShown = false,
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0.666666666666667, RH = { 10, 0.666666666666667 }, Flags = { Linear = true } },
+											[30] = { 0.666666666666667, LH = { 20, 0.666666666666667 }, RH = { 40, 0.666666666666667 }, Flags = { Linear = true } },
+											[60] = { 0.666666666666667, LH = { 50, 0.666666666666667 }, RH = { 70, 0.777777777777778 }, Flags = { Linear = true } },
+											[90] = { 1, LH = { 80, 0.888888888888889 }, RH = { 100, 1 }, Flags = { Linear = true } },
+											[120] = { 1, LH = { 110, 1 }, RH = { 130, 1 }, Flags = { Linear = true } },
+											[150] = { 1, LH = { 140, 1 }, Flags = { Linear = true } }
+										}
+									},
+									CountDownGreen = BezierSpline {
+										SplineColor = { Red = 0, Green = 255, Blue = 0 },
+										CtrlWShown = false,
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0, RH = { 10, 0 }, Flags = { Linear = true } },
+											[30] = { 0, LH = { 20, 0 }, RH = { 40, 0 }, Flags = { Linear = true } },
+											[60] = { 0, LH = { 50, 0 }, RH = { 70, 0 }, Flags = { Linear = true } },
+											[90] = { 0, LH = { 80, 0 }, RH = { 100, 0 }, Flags = { Linear = true } },
+											[120] = { 0, LH = { 110, 0 }, RH = { 130, 0 }, Flags = { Linear = true } },
+											[150] = { 0, LH = { 140, 0 }, Flags = { Linear = true } }
+										}
+									},
+									CountDownBlue = BezierSpline {
+										SplineColor = { Red = 0, Green = 0, Blue = 255 },
+										CtrlWShown = false,
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 0, RH = { 10, 0.166013071895425 }, Flags = { Linear = true } },
+											[30] = { 0.498039215686275, LH = { 20, 0.33202614379085 }, RH = { 40, 0.665359477124183 }, Flags = { Linear = true } },
+											[60] = { 1, LH = { 50, 0.832679738562092 }, RH = { 70, 0.666666666666667 }, Flags = { Linear = true } },
+											[90] = { 0, LH = { 80, 0.333333333333333 }, RH = { 100, 0.166013071895425 }, Flags = { Linear = true } },
+											[120] = { 0.498039215686275, LH = { 110, 0.33202614379085 }, RH = { 130, 0.665359477124183 }, Flags = { Linear = true } },
+											[150] = { 1, LH = { 140, 0.832679738562092 }, Flags = { Linear = true } }
+										}
+									},
+									CountDownAlpha = BezierSpline {
+										SplineColor = { Red = 180, Green = 180, Blue = 180 },
+										CtrlWShown = false,
+										NameSet = true,
+										KeyFrames = {
+											[0] = { 1, Flags = { Linear = true } }
+										}
+									},
+									TextTimer1 = TextTimer {
+										CtrlWShown = false,
+										Inputs = {
+											HoursOn = Input { Value = 0, },
+											MinsOn = Input { Value = 0, },
+											Mins = Input {
+												Value = 0,
+												Expression = " ((comp.RenderEnd-time)/30)/60",
+											},
+											Secs = Input {
+												Value = 4,
+												Expression = "(comp.RenderEnd-time)/30-(Mins*60)\n",
+											},
+										},
+									}
+								}
+							},
+						}
+					},
+					Inputs = {
+						Alpha3 = Input { Value = 0.192, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						ElementShape1 = Input { Value = 1, },
+						Red1 = Input {
+							SourceOp = "CountDownRed",
+							Source = "Value",
+						},
+						Green1 = Input {
+							SourceOp = "CountDownGreen",
+							Source = "Value",
+						},
+						Blue1 = Input {
+							SourceOp = "CountDownBlue",
+							Source = "Value",
+						},
+						Alpha1 = Input {
+							SourceOp = "CountDownAlpha",
+							Source = "Value",
+						},
+						StyledText = Input {
+							SourceOp = "TextTimer1_1",
+							Source = "Time",
+						},
+						Font = Input { Value = "Orbitron", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.45, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -2970, 280.5 } },
+					UserControls = ordered() {
+						CountDown = {
+							INP_MaxAllowed = 1000000,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							INPID_InputControl = "LabelControl",
+							LBLC_NumInputs = 9,
+							INP_MaxScale = 1,
+							INP_MinScale = 0,
+							INP_MinAllowed = -1000000,
+							LINKID_DataType = "Number",
+							INP_Passive = true,
+							INP_External = false,
+							LINKS_Name = "CountDown",
+						}
+					}
+				},
+				CountDownRed = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 0 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0.666666666666667, RH = { 10, 0.666666666666667 }, Flags = { Linear = true } },
+						[30] = { 0.666666666666667, LH = { 20, 0.666666666666667 }, RH = { 40, 0.666666666666667 }, Flags = { Linear = true } },
+						[60] = { 0.666666666666667, LH = { 50, 0.666666666666667 }, RH = { 70, 0.777777777777778 }, Flags = { Linear = true } },
+						[90] = { 1, LH = { 80, 0.888888888888889 }, RH = { 100, 1 }, Flags = { Linear = true } },
+						[120] = { 1, LH = { 110, 1 }, RH = { 130, 1 }, Flags = { Linear = true } },
+						[150] = { 1, LH = { 140, 1 }, Flags = { Linear = true } }
+					}
+				},
+				CountDownGreen = BezierSpline {
+					SplineColor = { Red = 0, Green = 255, Blue = 0 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 10, 0 }, Flags = { Linear = true } },
+						[30] = { 0, LH = { 20, 0 }, RH = { 40, 0 }, Flags = { Linear = true } },
+						[60] = { 0, LH = { 50, 0 }, RH = { 70, 0 }, Flags = { Linear = true } },
+						[90] = { 0, LH = { 80, 0 }, RH = { 100, 0 }, Flags = { Linear = true } },
+						[120] = { 0, LH = { 110, 0 }, RH = { 130, 0 }, Flags = { Linear = true } },
+						[150] = { 0, LH = { 140, 0 }, Flags = { Linear = true } }
+					}
+				},
+				CountDownBlue = BezierSpline {
+					SplineColor = { Red = 0, Green = 0, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 10, 0.166013071895425 }, Flags = { Linear = true } },
+						[30] = { 0.498039215686275, LH = { 20, 0.33202614379085 }, RH = { 40, 0.665359477124183 }, Flags = { Linear = true } },
+						[60] = { 1, LH = { 50, 0.832679738562092 }, RH = { 70, 0.666666666666667 }, Flags = { Linear = true } },
+						[90] = { 0, LH = { 80, 0.333333333333333 }, RH = { 100, 0.166013071895425 }, Flags = { Linear = true } },
+						[120] = { 0.498039215686275, LH = { 110, 0.33202614379085 }, RH = { 130, 0.665359477124183 }, Flags = { Linear = true } },
+						[150] = { 1, LH = { 140, 0.832679738562092 }, Flags = { Linear = true } }
+					}
+				},
+				CountDownAlpha = BezierSpline {
+					SplineColor = { Red = 180, Green = 180, Blue = 180 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 1, Flags = { Linear = true } }
+					}
+				},
+				TextTimer1_1 = TextTimer {
+					Inputs = {
+						HoursOn = Input { Value = 0, },
+						MinsOn = Input { Value = 0, },
+						Mins = Input {
+							Value = 0,
+							Expression = " ((comp.RenderEnd-time)/30)/60",
+						},
+						Secs = Input {
+							Value = 5,
+							Expression = "(comp.RenderEnd-time)/30-(Mins*60)\n",
+						},
+					},
+				}
+			},
+		}
+	},
+	ActiveTool = "YTSideOpener"
+}

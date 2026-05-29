@@ -1,0 +1,331 @@
+{
+	Tools = ordered() {
+		YTProgressDot = GroupOperator {
+			CustomData = { HelpPage = "https://resolveassets.co.uk/knowledge-base/",},
+			Inputs = ordered() {
+				-- label instance
+			MainText = InstanceInput {
+				SourceOp = "MainText",
+				Source = "MainText",
+			},
+		-- end of label instance
+				Input1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Font",
+					ControlGroup = 1,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Style",
+					ControlGroup = 1,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Green1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Blue1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Alpha1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Center",
+				},
+				-- label instance
+			Circle = InstanceInput {
+				SourceOp = "Circle",
+				Source = "Circle",
+			},
+		-- end of label instance
+				Input9 = InstanceInput {
+					SourceOp = "Circle1",
+					Source = "PaintApplyColor.Red",
+					Name = "Color",
+					ControlGroup = 5,
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Circle1",
+					Source = "PaintApplyColor.Green",
+					Name = "Color",
+					ControlGroup = 5,
+					Default = 0,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Circle1",
+					Source = "PaintApplyColor.Blue",
+					Name = "Color",
+					ControlGroup = 5,
+					Default = 0,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Circle1",
+					Source = "PaintApplyColor.Alpha",
+					Name = "Color",
+					ControlGroup = 5,
+					Default = 1,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Diameter",
+					Source = "Size",
+					Default = 0.308,
+				},
+				-- label instance
+			Position = InstanceInput {
+				SourceOp = "Position",
+				Source = "Position",
+			},
+		-- end of label instance
+				Input14 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Center",
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Pivot",
+				},
+				Input16 = InstanceInput {
+					SourceOp = "Position",
+					Source = "UseSizeAndAspect",
+					Default = 1,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Size",
+					Default = 1,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "Position",
+					Source = "XSize",
+					Default = 1,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "Position",
+					Source = "YSize",
+					Default = 1,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "KeyframeStretcher1",
+					Source = "Result",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				MainText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.5, 0.599767981438515 }, },
+						StyledText = Input {
+							Value = "10",
+							Expression = "math.floor(Circle1.Radius*100)",
+						},
+						Font = Input { Value = "BRUX", },
+						Style = Input { Value = "Regular", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3465, 1138.5 } },
+					UserControls = ordered() { MainText = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 8, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "MainText", } }
+				},
+				Circle = Paint {
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Paint = Input {
+							SourceOp = "PolylineStroke1",
+							Source = "Out",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3685, 1171.5 } },
+					UserControls = ordered() {
+						Circle = {
+							LINKS_Name = "Circle",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 5,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				PolylineStroke1 = PolylineStroke {
+					Points = {
+					},
+					IsThreaded = false,
+					Brushes = { "SoftBrush" },
+					ApplyModes = { "PaintApplyColor" },
+					Inputs = {
+						Paint = Input {
+							SourceOp = "Circle1",
+							Source = "Out",
+						},
+						BrushControls = Input { Value = 1, },
+						["SoftBrush.TabletSettings"] = Input { Value = 1, },
+						ApplyControls = Input { Value = 0, },
+						["PaintApplyColor.Green"] = Input { Value = 0, },
+						["PaintApplyColor.Blue"] = Input { Value = 0, },
+						Polyline = Input {
+							Value = Polyline {
+							},
+						},
+					},
+				},
+				Circle1 = Circle {
+					IsThreaded = false,
+					Brushes = {
+					},
+					ApplyModes = { "PaintApplyColor" },
+					CurrentSettings = 2,
+					CustomData = { Settings = { [1] = { Tools = ordered() { Circle1 = Circle { Inputs = { Radius = Input { SourceOp = "Circle1Radius1", Source = "Value" }, Center = Input { Value = { 0.5, 0.480278432369232 } }, ["PaintApplyColor.Red"] = Input { Value = 0.39694 }, ["PaintApplyColor.Blue"] = Input { Value = 0.40482896 }, ["PaintApplyColor.Green"] = Input { Value = 0.89 } }, IsThreaded = false, CtrlWZoom = false, ApplyModes = { "PaintApplyColor" }, Brushes = {
+										}, CustomData = {
+										} }, Circle1Radius1 = BezierSpline { SplineColor = { Red = 203, Blue = 245, Green = 39 }, NameSet = true, KeyFrames = { [0] = { 0.2, RH = { 99.6666666666667, 0.133333333333333 }, Flags = { Linear = true } }, [299] = { 0, LH = { 199.333333333333, 0.0666666666666667 }, Flags = { Linear = true } } } } } } } },
+					Inputs = {
+						Center = Input { Value = { 0.5, 0.480278432369232 }, },
+						Radius = Input {
+							SourceOp = "Circle1Radius",
+							Source = "Value",
+						},
+						["PaintApplyColor.Green"] = Input { Value = 0, },
+						["PaintApplyColor.Blue"] = Input { Value = 0, },
+					},
+				},
+				Circle1Radius = BezierSpline {
+					SplineColor = { Red = 203, Green = 39, Blue = 245 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0.2, RH = { 49.6666666666667, 0.133333333333333 }, Flags = { Linear = true } },
+						[149] = { 0, LH = { 99.3333333333333, 0.0666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Diameter = Transform {
+					NameSet = true,
+					Inputs = {
+						Center = Input { Value = { 0.5, 0.590487238979118 }, },
+						Size = Input { Value = 0.308, },
+						Input = Input {
+							SourceOp = "Circle",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3575, 1171.5 } },
+					UserControls = ordered() { Diameter = {
+							LINKS_Name = "Diameter",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							INP_MinScale = 0,
+							INP_MaxScale = 1,
+							INP_MinAllowed = -1000000,
+							INP_MaxAllowed = 1000000,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 1,
+							INP_External = false,
+							INP_Passive = true,
+						} }
+				},
+				Position = Transform {
+					NameSet = true,
+					Inputs = {
+						Center = Input { Value = { 0.612271540469974, 0.418793503480278 }, },
+						Input = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -3355, 1171.5 } },
+					UserControls = ordered() { Position = { INP_MaxAllowed = 1000000, INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 7, INP_MaxScale = 1, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", INP_Passive = true, INP_External = false, LINKS_Name = "Position", }, NewControl = {
+							LINKS_Name = "New Control",
+							LINKID_DataType = "Number",
+							INP_Integer = false,
+						} }
+				},
+				BG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3795, 1171.5 } },
+				},
+				M1 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "Diameter",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "MainText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3465, 1171.5 } },
+				},
+				KeyframeStretcher1 = KeyStretcher {
+					CtrlWZoom = false,
+					Inputs = {
+						Keyframes = Input {
+							SourceOp = "Position",
+							Source = "Output",
+						},
+						SourceEnd = Input { Value = 149, },
+						StretchStart = Input { Value = 0, },
+						StretchEnd = Input { Value = 149, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -3245, 1171.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "YTProgressDot"
+}

@@ -1,0 +1,513 @@
+-- Gravity Title Suite
+-- Effects Library Entry: Gravity Sixty Two
+-- Build Version 1.0
+-- Default Font: Open Sans
+-- Tested on DaVinci Resolve Version 17.3 Studio
+{
+	Tools = ordered() {
+		GTS62 = GroupOperator {
+			CtrlWZoom = false,
+			CustomData = {
+				Path = {
+					Map = {
+						["Setting:"] = "C:\\Users\\mrjho\\Desktop\\Spring\\Edit\\Titles\\"
+					}
+				},
+			},
+			Inputs = ordered() {
+				Comments = Input { Value = "Title made by vfxmotion.co.uk", },
+				Label1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Label1",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Size",
+					Default = 0.13,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1.05,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "TextOutline",
+				},
+				Input11 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "TextShadow",
+				},
+				Label2 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Label2",
+				},
+				Input12 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "StyledText",
+				},
+				Input13 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Font",
+					ControlGroup = 9,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Style",
+					ControlGroup = 9,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Green1Clone",
+					ControlGroup = 10,
+					Default = 0,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Blue1Clone",
+					ControlGroup = 10,
+					Default = 0,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Alpha1Clone",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "SubText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1.092,
+				},
+				Label3 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Label3",
+				},
+				Input46 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Center",
+				},
+				Input47 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Pivot",
+				},
+				Input48 = InstanceInput {
+					SourceOp = "Position",
+					Source = "UseSizeAndAspect",
+					Default = 1,
+				},
+				Input49 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Size",
+					Default = 1,
+				},
+				Input50 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Aspect",
+					Default = 1,
+				},
+				Input51 = InstanceInput {
+					SourceOp = "Position",
+					Source = "XSize",
+					Default = 1,
+				},
+				Input52 = InstanceInput {
+					SourceOp = "Position",
+					Source = "YSize",
+					Default = 1,
+				},
+				Input53 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Angle",
+					Default = 0,
+				}
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "Position",
+					Source = "Output",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "Path2",
+					Source = "Heading",
+				},
+				Output1 = InstanceOutput {
+					SourceOp = "Path1",
+					Source = "Heading",
+				}
+			},
+			ViewInfo = GroupInfo {
+				Pos = { 880, 115.5 },
+				Flags = {
+					AllowPan = false,
+					GridSnap = true,
+					ConnectedSnap = true,
+					PipesAlways = true,
+					ShowHidden = true,
+					AutoSnap = true,
+					FullIndicator = true,
+					RemoveRouters = true
+				},
+				Size = { 511, 132.364, 255.5, 24.2424 },
+				Direction = "Horizontal",
+				PipeStyle = "Orthogonal",
+				Scale = 1,
+				Offset = { 0, 0 }
+			},
+			Tools = ordered() {
+				MainText = TextPlus {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						GlobalOut = Input { Value = 95, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input {
+							SourceOp = "Path1",
+							Source = "Position",
+						},
+						LayoutRotation = Input { Value = 1, },
+						AngleX = Input {
+							SourceOp = "MainTextX",
+							Source = "Value",
+						},
+						Background = Input { Value = 0, },
+						CharacterSpacing = Input { Value = 1.05, },
+						SelectElement = Input { Value = 2, },
+						Select = Input { Value = 2, },
+						Enabled3 = Input { Expression = "TextShadow", },
+						ElementShape1 = Input { Expression = "TextOutline", },
+						Opacity1 = Input {
+							SourceOp = "MainTextOpacity",
+							Source = "Value",
+						},
+						StyledText = Input { Value = "VFXMOTION", },
+						Font = Input { Value = "Squada One", },
+						Style = Input { Value = "Regular", },
+						Size = Input { Value = 0.13, },
+						VerticalTopCenterBottom = Input {
+							SourceOp = "MainTextVAnchor",
+							Source = "Value",
+						},
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -28, 41.7576 } },
+					UserControls = ordered() { Label1 = { INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 11, INPID_InputControl = "LabelControl", LINKS_Name = "Main Text", }, TextOutline = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "CheckboxControl", INP_MaxScale = 1, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", INP_External = false, INP_Passive = true, CBC_TriState = false, LINKS_Name = "TextOutline", }, TextShadow = { CBC_TriState = false, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, INPID_InputControl = "CheckboxControl", LINKS_Name = "TextShadow", },
+				--StyleText Box Modifier
+				StyledText = {
+				TEC_ReadOnly = false, 
+				ICS_ControlPage = "Controls", 
+				LINKID_DataType = "Text", 
+				TEC_Wrap = false, 
+				INPID_InputControl = "TextEditControl", 
+				TEC_Lines = 1, 
+				LINKS_Name = "Main Text", 
+				INPS_DefaultText = "PlaceHolder",
+				INP_External = false,
+				INP_Passive = false,
+				ICD_Width = 1.0,
+				},
+				--End StyleText Box Modifier	-- end of label instance
+				}
+				},
+				Path1 = PolyPath {
+					DrawMode = "InsertAndModify",
+					Inputs = {
+						ZRotation = Input { Value = 1.813873, },
+						Displacement = Input {
+							SourceOp = "Path1Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0, Y = 0, RX = 0.000236803790437012, RY = 0.0476304365541835 },
+									{ Linear = true, LockY = true, X = 0.000710411371311035, Y = 0.14289130966255, LX = -0.000236803790437012, LY = -0.0476304365541835 }
+								}
+							},
+						},
+					},
+				},
+				Path1Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					KeyFrames = {
+						[30] = { 0, RH = { 40.6666666666667, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[62] = { 1, LH = { 51.3333333333333, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				MainTextX = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 0 },
+					KeyFrames = {
+						[0] = { -90, RH = { 10, -60 }, Flags = { Linear = true } },
+						[30] = { 0, LH = { 20, -30 }, RH = { 40.6666666666667, 0 }, Flags = { Linear = true } },
+						[62] = { 0, LH = { 51.3333333333333, 0 }, RH = { 72, 30 }, Flags = { Linear = true } },
+						[92] = { 90, LH = { 82, 60 }, Flags = { Linear = true } }
+					}
+				},
+				MainTextOpacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					KeyFrames = {
+						[30] = { 1, RH = { 49, 1 }, Flags = { Linear = true } },
+						[87] = { 1, LH = { 68, 1 }, RH = { 88.6666666666667, 0.666666666666667 }, Flags = { Linear = true } },
+						[92] = { 0, LH = { 90.3333333333333, 0.333333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				MainTextVAnchor = BezierSpline {
+					SplineColor = { Red = 246, Green = 26, Blue = 171 },
+					KeyFrames = {
+						[0] = { -1, RH = { 10, -0.333333333333333 }, Flags = { Linear = true } },
+						[30] = { 1, LH = { 20, 0.333333333333333 }, RH = { 40.6666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[62] = { -1, LH = { 51.3333333333333, -0.333333333333333 }, RH = { 72, -0.333333333333333 }, Flags = { Linear = true } },
+						[92] = { 1, LH = { 82, 0.333333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				SubText = TextPlus {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						GlobalOut = Input { Value = 95, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input {
+							SourceOp = "Path2",
+							Source = "Position",
+						},
+						LayoutRotation = Input { Value = 1, },
+						AngleX = Input {
+							SourceOp = "SubTextX",
+							Source = "Value",
+						},
+						Background = Input { Value = 0, },
+						CharacterSpacing = Input { Value = 1.092, },
+						Opacity1 = Input {
+							SourceOp = "SubTextOpacity",
+							Source = "Value",
+						},
+						Green1 = Input { Value = 0, },
+						Blue1 = Input { Value = 0, },
+						StyledText = Input { Value = "PRESENTS", },
+						Font = Input { Value = "Segoe UI", },
+						Style = Input { Value = "Semibold", },
+						VerticalTopCenterBottom = Input {
+							SourceOp = "SubTextVAnchor",
+							Source = "Value",
+						},
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 82, 8.75758 } },
+					UserControls = ordered() { Label2 = { INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 9, INPID_InputControl = "LabelControl", LINKS_Name = "Sub Text", },
+				--StyleText Box Modifier
+				StyledText = {
+				TEC_ReadOnly = false, 
+				ICS_ControlPage = "Controls", 
+				LINKID_DataType = "Text", 
+				TEC_Wrap = false, 
+				INPID_InputControl = "TextEditControl", 
+				TEC_Lines = 1, 
+				LINKS_Name = "Sub Text", 
+				INPS_DefaultText = "PlaceHolder",
+				INP_External = false,
+				INP_Passive = false,
+				ICD_Width = 1.0,
+				},
+				--End StyleText Box Modifier	-- end of label instance
+				}
+				},
+				Path2 = PolyPath {
+					DrawMode = "InsertAndModify",
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path2Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0, Y = 0, RX = 0, RY = 0.0214338507021434 },
+									{ Linear = true, LockY = true, X = 0, Y = 0.0643015521064302, LX = 0, LY = -0.0214338507021434 }
+								}
+							},
+						},
+					},
+				},
+				Path2Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					KeyFrames = {
+						[30] = { 0, RH = { 40.6666666666667, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[62] = { 1, LH = { 51.3333333333333, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				SubTextX = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 0 },
+					KeyFrames = {
+						[0] = { -90, RH = { 10, -60 }, Flags = { Linear = true } },
+						[30] = { 0, LH = { 20, -30 }, RH = { 40.6666666666667, 0 }, Flags = { Linear = true } },
+						[62] = { 0, LH = { 51.3333333333333, 0 }, RH = { 72, 30 }, Flags = { Linear = true } },
+						[92] = { 90, LH = { 82, 60 }, Flags = { Linear = true } }
+					}
+				},
+				SubTextOpacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					KeyFrames = {
+						[30] = { 1, RH = { 49, 1 }, Flags = { Linear = true } },
+						[87] = { 1, LH = { 68, 1 }, RH = { 88.6666666666667, 0.666666666666667 }, Flags = { Linear = true } },
+						[92] = { 0, LH = { 90.3333333333333, 0.333333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				SubTextVAnchor = BezierSpline {
+					SplineColor = { Red = 246, Green = 26, Blue = 171 },
+					KeyFrames = {
+						[0] = { -1, RH = { 10, -0.333333333333333 }, Flags = { Linear = true } },
+						[30] = { 1, LH = { 20, 0.333333333333333 }, RH = { 40.6666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[62] = { -1, LH = { 51.3333333333333, -0.333333333333333 }, RH = { 72, -0.333333333333333 }, Flags = { Linear = true } },
+						[92] = { 1, LH = { 82, 0.333333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				BG = Background {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						GlobalOut = Input { Value = 95, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -193, 74.7576 } },
+				},
+				Position = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Merge2",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 192, 74.7576 } },
+					UserControls = ordered() { Label3 = { INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 9, INPID_InputControl = "LabelControl", LINKS_Name = "Position", } }
+				},
+				Merge1 = Merge {
+					CtrlWShown = false,
+					Inputs = {
+						Background = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "MainText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -28, 74.7576 } },
+				},
+				Transform1 = Transform {
+					CtrlWShown = false,
+					Inputs = {
+						Center = Input { Value = { 0.501246882793017, 0.395787139689579 }, },
+						Input = Input {
+							SourceOp = "SubText",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 82, 41.7576 } },
+				},
+				Merge2 = Merge {
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					Inputs = {
+						Background = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Transform1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 82, 74.7576 } },
+				}
+			},
+		}
+	}
+}
+--[[
+	No Warranty Implied
+THE MACRO PACK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+]]

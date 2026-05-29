@@ -1,0 +1,2372 @@
+{
+	Tools = ordered() {
+		Lower151 = GroupOperator {
+			Inputs = ordered() {
+				-- This code is for a label in the inspector
+				Label01 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label01", --Same as Label
+				Name = "First Name", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input1 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				-- This code is for a label in the inspector
+				Label02 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label02", --Same as Label
+				Name = "First Shading", -- Label Name
+				Page = "Shading", --Inspector Page
+				},
+				-- end of the label
+				Input10 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingElements",
+					Default = 1,
+					Page = "Shading",
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SelectElement",
+					Default = 3,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Select",
+					Default = 3,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Enabled1",
+					Default = 1,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Enabled2",
+					Default = 0,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Enabled3",
+					Default = 0,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Enabled4",
+					Default = 1,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Enabled5",
+					Default = 0,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Enabled6",
+					Default = 0,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Enabled7",
+					Default = 0,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Enabled8",
+					Default = 0,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SortShadingElements",
+					Name = "Sort By",
+					Default = 0,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Name1",
+					DefaultText = "White Solid Fill",
+				},
+				Input23 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ElementShape1",
+					Default = 0,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Opacity1",
+					Default = 1,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Overlap1",
+					Default = 2,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Thickness1",
+					Default = 0.02,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "AdaptThicknessToPerspective1",
+					Default = 0,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "OutsideOnly1",
+					Default = 0,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "JoinStyle1",
+					Default = 1,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "LineStyle1",
+					Default = 0,
+				},
+				Input31 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Level1",
+					Default = 3,
+				},
+				Input32 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ExtendHorizontal1",
+					Default = 0,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ExtendVertical1",
+					Default = 0,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Round1",
+					Default = 0,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Type1",
+					Default = 0,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Red1",
+					Name = "Color",
+					ControlGroup = 32,
+					Default = 1,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Green1",
+					ControlGroup = 32,
+					Default = 1,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Blue1",
+					ControlGroup = 32,
+					Default = 1,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Alpha1",
+					ControlGroup = 32,
+					Default = 1,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ImageSource1",
+					Default = 0,
+				},
+				Input41 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ColorImage1",
+				},
+				Input42 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ColorFile1",
+					DefaultText = "",
+				},
+				Input43 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ColorBrush1",
+					Default = 0,
+				},
+				Input44 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingGradient1",
+				},
+				Input45 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ImageShadingSampling1",
+					Default = 1,
+				},
+				Input46 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ImageShadingEdges1",
+					Default = 1,
+				},
+				Input47 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingMapping1",
+					Default = 1,
+				},
+				Input48 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingMappingAngle1",
+					Name = "Mapping Angle",
+					Default = 0,
+				},
+				Input49 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingMappingSize1",
+					Name = "Mapping Size",
+					Default = 1,
+				},
+				Input50 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingMappingAspect1",
+					Name = "Mapping Aspect",
+					Default = 1,
+				},
+				Input51 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingMappingLevel1",
+					Name = "Mapping Level",
+					Default = 4,
+				},
+				Input52 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SoftnessX1",
+					Name = "X",
+					Default = 0,
+				},
+				Input53 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SoftnessY1",
+					Name = "Y",
+					Default = 0,
+				},
+				Input54 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SoftnessOnFillColorToo1",
+					Default = 0,
+				},
+				Input55 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SoftnessGlow1",
+					Name = "Glow",
+					Default = 0,
+				},
+				Input56 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SoftnessBlend1",
+					Name = "Blend",
+					Default = 1,
+				},
+				Input57 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "PriorityBack1",
+					Default = 8,
+				},
+				Input58 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Offset1",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input59 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "OffsetZ1",
+					Default = 0,
+				},
+				Input60 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Pivot1",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input61 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "PivotZ1",
+					Default = 0,
+				},
+				Input62 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "AngleX1",
+					Name = "X",
+					Default = 0,
+				},
+				Input63 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "AngleY1",
+					Name = "Y",
+					Default = 0,
+				},
+				Input64 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "AngleZ1",
+					Name = "Z",
+					Default = 0,
+				},
+				Input65 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShearX1",
+					Name = "X",
+					Default = 0,
+				},
+				Input66 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShearY1",
+					Name = "Y",
+					Default = 0,
+				},
+				Input67 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SizeX1",
+					Name = "X",
+					Default = 1,
+				},
+				Input68 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SizeY1",
+					Name = "Y",
+					Default = 1,
+				},
+				Input69 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Name2",
+					DefaultText = "Red Outline",
+				},
+				Input70 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Name3",
+					DefaultText = "Black Shadow",
+				},
+				Input71 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Name4",
+					DefaultText = "Blue Border",
+				},
+				Input72 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Name5",
+					DefaultText = "Element 5",
+				},
+				Input73 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Name6",
+					DefaultText = "Element 6",
+				},
+				Input74 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Name7",
+					DefaultText = "Element 7",
+				},
+				Input75 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Name8",
+					DefaultText = "Element 8",
+				},
+				Input76 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "RenderPath",
+					Default = 1,
+				},
+				Input77 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ElementShape4",
+					Default = 2,
+				},
+				Input78 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Opacity4",
+					Default = 1,
+				},
+				Input79 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Overlap4",
+					Default = 2,
+				},
+				Input80 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Thickness4",
+					Default = 0.0409,
+				},
+				Input81 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "AdaptThicknessToPerspective4",
+					Default = 0,
+				},
+				Input82 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "OutsideOnly4",
+					Default = 0,
+				},
+				Input83 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "JoinStyle4",
+					Default = 1,
+				},
+				Input84 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "LineStyle4",
+					Default = 0,
+				},
+				Input85 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Level4",
+					Default = 0,
+				},
+				Input86 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ExtendHorizontal4",
+					Default = 0,
+				},
+				Input87 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ExtendVertical4",
+					Default = 0,
+				},
+				Input88 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Round4",
+					Default = 0,
+				},
+				Input89 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Type4",
+					Default = 2,
+				},
+				Input90 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Red4",
+					Name = "Color",
+					ControlGroup = 83,
+					Default = 1,
+				},
+				Input91 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Green4",
+					ControlGroup = 83,
+					Default = 1,
+				},
+				Input92 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Blue4",
+					ControlGroup = 83,
+					Default = 1,
+				},
+				Input93 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Alpha4",
+					ControlGroup = 83,
+					Default = 1,
+				},
+				Input94 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ImageSource4",
+					Default = 0,
+				},
+				Input95 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ColorImage4",
+				},
+				Input96 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ColorFile4",
+					DefaultText = "",
+				},
+				Input97 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ColorBrush4",
+					Default = 0,
+				},
+				Input98 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingGradient4",
+				},
+				Input99 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ImageShadingSampling4",
+					Default = 1,
+				},
+				Input100 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ImageShadingEdges4",
+					Default = 1,
+				},
+				Input101 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingMapping4",
+					Default = 1,
+				},
+				Input102 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingMappingAngle4",
+					Name = "Mapping Angle",
+					Default = 0,
+				},
+				Input103 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingMappingSize4",
+					Name = "Mapping Size",
+					Default = 0.945,
+				},
+				Input104 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingMappingAspect4",
+					Name = "Mapping Aspect",
+					Default = 3.11,
+				},
+				Input105 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShadingMappingLevel4",
+					Name = "Mapping Level",
+					Default = 1,
+				},
+				Input106 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SoftnessX4",
+					Name = "X",
+					Default = 0,
+				},
+				Input107 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SoftnessY4",
+					Name = "Y",
+					Default = 0,
+				},
+				Input108 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SoftnessOnFillColorToo4",
+					Default = 0,
+				},
+				Input109 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SoftnessGlow4",
+					Name = "Glow",
+					Default = 0,
+				},
+				Input110 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SoftnessBlend4",
+					Name = "Blend",
+					Default = 1,
+				},
+				Input111 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "PriorityBack4",
+					Default = 5,
+				},
+				Input112 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Offset4",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input113 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "OffsetZ4",
+					Default = 0,
+				},
+				Input114 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Pivot4",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input115 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "PivotZ4",
+					Default = 0,
+				},
+				Input116 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "AngleX4",
+					Name = "X",
+					Default = 0,
+				},
+				Input117 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "AngleY4",
+					Name = "Y",
+					Default = 0,
+				},
+				Input118 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "AngleZ4",
+					Name = "Z",
+					Default = 0,
+				},
+				Input119 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShearX4",
+					Name = "X",
+					Default = 0,
+				},
+				Input120 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ShearY4",
+					Name = "Y",
+					Default = 0,
+				},
+				Input121 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SizeX4",
+					Name = "X",
+					Default = 1,
+				},
+				Input122 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SizeY4",
+					Name = "Y",
+					Default = 1,
+				},
+				-- This code is for a label in the inspector
+				Label03 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label03", --Same as Label
+				Name = "Surname", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input123 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "StyledText",
+					Page = "Controls",
+				},
+				Input124 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Font",
+					ControlGroup = 114,
+				},
+				Input125 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Style",
+					ControlGroup = 114,
+				},
+				Input126 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 115,
+					Default = 1,
+				},
+				Input127 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Green1Clone",
+					ControlGroup = 115,
+					Default = 1,
+				},
+				Input128 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Blue1Clone",
+					ControlGroup = 115,
+					Default = 1,
+				},
+				Input129 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Alpha1Clone",
+					ControlGroup = 115,
+					Default = 1,
+				},
+				Input130 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input131 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				-- This code is for a label in the inspector
+				Label04 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label04", --Same as Label
+				Name = "Second Shading", -- Label Name
+				Page = "Shading", --Inspector Page
+				},
+				-- end of the label
+				Input132 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingElements",
+					Default = 1,
+					Page = "Shading",
+				},
+				Input133 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SelectElement",
+					Default = 3,
+				},
+				Input134 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Select",
+					Default = 3,
+				},
+				Input135 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Enabled1",
+					Default = 1,
+				},
+				Input136 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Enabled2",
+					Default = 0,
+				},
+				Input137 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Enabled3",
+					Default = 0,
+				},
+				Input138 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Enabled4",
+					Default = 1,
+				},
+				Input139 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Enabled5",
+					Default = 0,
+				},
+				Input140 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Enabled6",
+					Default = 0,
+				},
+				Input141 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Enabled7",
+					Default = 0,
+				},
+				Input142 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Enabled8",
+					Default = 0,
+				},
+				Input143 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SortShadingElements",
+					Name = "Sort By",
+					Default = 0,
+				},
+				Input144 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Name1",
+					DefaultText = "White Solid Fill",
+				},
+				Input145 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ElementShape1",
+					Default = 0,
+				},
+				Input146 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Opacity1",
+					Default = 1,
+				},
+				Input147 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Overlap1",
+					Default = 2,
+				},
+				Input148 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Thickness1",
+					Default = 0.02,
+				},
+				Input149 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "AdaptThicknessToPerspective1",
+					Default = 0,
+				},
+				Input150 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "OutsideOnly1",
+					Default = 0,
+				},
+				Input151 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "JoinStyle1",
+					Default = 1,
+				},
+				Input152 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "LineStyle1",
+					Default = 0,
+				},
+				Input153 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Level1",
+					Default = 3,
+				},
+				Input154 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ExtendHorizontal1",
+					Default = 0,
+				},
+				Input155 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ExtendVertical1",
+					Default = 0,
+				},
+				Input156 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Round1",
+					Default = 0,
+				},
+				Input157 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Type1",
+					Default = 0,
+				},
+				Input158 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Red1",
+					Name = "Color",
+					ControlGroup = 144,
+					Default = 1,
+				},
+				Input159 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Green1",
+					ControlGroup = 144,
+					Default = 1,
+				},
+				Input160 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Blue1",
+					ControlGroup = 144,
+					Default = 1,
+				},
+				Input161 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Alpha1",
+					ControlGroup = 144,
+					Default = 1,
+				},
+				Input162 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ImageSource1",
+					Default = 0,
+				},
+				Input163 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ColorImage1",
+				},
+				Input164 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ColorFile1",
+					DefaultText = "",
+				},
+				Input165 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ColorBrush1",
+					Default = 0,
+				},
+				Input166 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingGradient1",
+				},
+				Input167 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ImageShadingSampling1",
+					Default = 1,
+				},
+				Input168 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ImageShadingEdges1",
+					Default = 1,
+				},
+				Input169 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingMapping1",
+					Default = 1,
+				},
+				Input170 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingMappingAngle1",
+					Name = "Mapping Angle",
+					Default = 0,
+				},
+				Input171 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingMappingSize1",
+					Name = "Mapping Size",
+					Default = 1,
+				},
+				Input172 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingMappingAspect1",
+					Name = "Mapping Aspect",
+					Default = 1,
+				},
+				Input173 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingMappingLevel1",
+					Name = "Mapping Level",
+					Default = 4,
+				},
+				Input174 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SoftnessX1",
+					Name = "X",
+					Default = 0,
+				},
+				Input175 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SoftnessY1",
+					Name = "Y",
+					Default = 0,
+				},
+				Input176 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SoftnessOnFillColorToo1",
+					Default = 0,
+				},
+				Input177 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SoftnessGlow1",
+					Name = "Glow",
+					Default = 0,
+				},
+				Input178 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SoftnessBlend1",
+					Name = "Blend",
+					Default = 1,
+				},
+				Input179 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "PriorityBack1",
+					Default = 8,
+				},
+				Input180 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Offset1",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input181 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "OffsetZ1",
+					Default = 0,
+				},
+				Input182 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Pivot1",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input183 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "PivotZ1",
+					Default = 0,
+				},
+				Input184 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "AngleX1",
+					Name = "X",
+					Default = 0,
+				},
+				Input185 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "AngleY1",
+					Name = "Y",
+					Default = 0,
+				},
+				Input186 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "AngleZ1",
+					Name = "Z",
+					Default = 0,
+				},
+				Input187 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShearX1",
+					Name = "X",
+					Default = 0,
+				},
+				Input188 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShearY1",
+					Name = "Y",
+					Default = 0,
+				},
+				Input189 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SizeX1",
+					Name = "X",
+					Default = 1,
+				},
+				Input190 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SizeY1",
+					Name = "Y",
+					Default = 1,
+				},
+				Input191 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Name2",
+					DefaultText = "Red Outline",
+				},
+				Input192 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Name3",
+					DefaultText = "Black Shadow",
+				},
+				Input193 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Name4",
+					DefaultText = "Blue Border",
+				},
+				Input194 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Name5",
+					DefaultText = "Element 5",
+				},
+				Input195 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Name6",
+					DefaultText = "Element 6",
+				},
+				Input196 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Name7",
+					DefaultText = "Element 7",
+				},
+				Input197 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Name8",
+					DefaultText = "Element 8",
+				},
+				Input198 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "RenderPath",
+					Default = 1,
+				},
+				Input199 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ElementShape4",
+					Default = 2,
+				},
+				Input200 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Opacity4",
+					Default = 1,
+				},
+				Input201 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Overlap4",
+					Default = 2,
+				},
+				Input202 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Thickness4",
+					Default = 0.0409,
+				},
+				Input203 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "AdaptThicknessToPerspective4",
+					Default = 0,
+				},
+				Input204 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "OutsideOnly4",
+					Default = 0,
+				},
+				Input205 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "JoinStyle4",
+					Default = 1,
+				},
+				Input206 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "LineStyle4",
+					Default = 0,
+				},
+				Input207 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Level4",
+					Default = 0,
+				},
+				Input208 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ExtendHorizontal4",
+					Default = 0,
+				},
+				Input209 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ExtendVertical4",
+					Default = 0,
+				},
+				Input210 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Round4",
+					Default = 0,
+				},
+				Input211 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Type4",
+					Default = 2,
+				},
+				Input212 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Red4",
+					Name = "Color",
+					ControlGroup = 195,
+					Default = 1,
+				},
+				Input213 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Green4",
+					ControlGroup = 195,
+					Default = 1,
+				},
+				Input214 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Blue4",
+					ControlGroup = 195,
+					Default = 1,
+				},
+				Input215 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Alpha4",
+					ControlGroup = 195,
+					Default = 1,
+				},
+				Input216 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ImageSource4",
+					Default = 0,
+				},
+				Input217 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ColorImage4",
+				},
+				Input218 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ColorFile4",
+					DefaultText = "",
+				},
+				Input219 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ColorBrush4",
+					Default = 0,
+				},
+				Input220 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingGradient4",
+				},
+				Input221 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ImageShadingSampling4",
+					Default = 1,
+				},
+				Input222 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ImageShadingEdges4",
+					Default = 1,
+				},
+				Input223 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingMapping4",
+					Default = 1,
+				},
+				Input224 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingMappingAngle4",
+					Name = "Mapping Angle",
+					Default = 0,
+				},
+				Input225 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingMappingSize4",
+					Name = "Mapping Size",
+					Default = 0.945,
+				},
+				Input226 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingMappingAspect4",
+					Name = "Mapping Aspect",
+					Default = 3.11,
+				},
+				Input227 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShadingMappingLevel4",
+					Name = "Mapping Level",
+					Default = 1,
+				},
+				Input228 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SoftnessX4",
+					Name = "X",
+					Default = 0,
+				},
+				Input229 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SoftnessY4",
+					Name = "Y",
+					Default = 0,
+				},
+				Input230 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SoftnessOnFillColorToo4",
+					Default = 0,
+				},
+				Input231 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SoftnessGlow4",
+					Name = "Glow",
+					Default = 0,
+				},
+				Input232 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SoftnessBlend4",
+					Name = "Blend",
+					Default = 1,
+				},
+				Input233 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "PriorityBack4",
+					Default = 5,
+				},
+				Input234 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Offset4",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input235 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "OffsetZ4",
+					Default = 0,
+				},
+				Input236 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "Pivot4",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input237 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "PivotZ4",
+					Default = 0,
+				},
+				Input238 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "AngleX4",
+					Name = "X",
+					Default = 0,
+				},
+				Input239 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "AngleY4",
+					Name = "Y",
+					Default = 0,
+				},
+				Input240 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "AngleZ4",
+					Name = "Z",
+					Default = 0,
+				},
+				Input241 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShearX4",
+					Name = "X",
+					Default = 0,
+				},
+				Input242 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "ShearY4",
+					Name = "Y",
+					Default = 0,
+				},
+				Input243 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SizeX4",
+					Name = "X",
+					Default = 1,
+				},
+				Input244 = InstanceInput {
+					SourceOp = "Text2",
+					Source = "SizeY4",
+					Name = "Y",
+					Default = 1,
+				},
+				-- This code is for a label in the inspector
+				Label05 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label05", --Same as Label
+				Name = "Job Role", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input245 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "StyledText",
+					Page = "Controls",
+				},
+				Input246 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Font",
+					ControlGroup = 226,
+				},
+				Input247 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Style",
+					ControlGroup = 226,
+				},
+				Input248 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 227,
+					Default = 1,
+				},
+				Input249 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Green1Clone",
+					ControlGroup = 227,
+					Default = 1,
+				},
+				Input250 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Blue1Clone",
+					ControlGroup = 227,
+					Default = 1,
+				},
+				Input251 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Alpha1Clone",
+					ControlGroup = 227,
+					Default = 1,
+				},
+				Input252 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "Size",
+					Default = 0.05,
+				},
+				Input253 = InstanceInput {
+					SourceOp = "Text3",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				-- This code is for a label in the inspector
+				Label06 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label06", --Same as Label
+				Name = "Company", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input254 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "StyledText",
+				},
+				Input255 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Font",
+					ControlGroup = 231,
+				},
+				Input256 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Style",
+					ControlGroup = 231,
+				},
+				Input257 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 232,
+					Default = 1,
+				},
+				Input258 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Green1Clone",
+					ControlGroup = 232,
+					Default = 1,
+				},
+				Input259 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Blue1Clone",
+					ControlGroup = 232,
+					Default = 1,
+				},
+				Input260 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Alpha1Clone",
+					ControlGroup = 232,
+					Default = 1,
+				},
+				
+				Input261 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "Size",
+					Default = 0.03,
+				},
+				Input262 = InstanceInput {
+					SourceOp = "Text4",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				-- This code is for a label in the inspector
+				Label07 = InstanceInput { --Enter Label Number
+				SourceOp = "Text1", --The Node Name the Label is in
+				Source = "Label07", --Same as Label
+				Name = "Global Position", -- Label Name
+				Page = "Controls", --Inspector Page
+				},
+				-- end of the label
+				Input263 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Center",
+				},
+				Input264 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Size",
+					Default = 1,
+				},
+				Input265 = InstanceInput {
+					SourceOp = "GlobalPosition",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "Path1",
+					Source = "Heading",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "Text2Opacity1",
+					Source = "Value",
+				},
+				Output3 = InstanceOutput {
+					SourceOp = "Path2",
+					Source = "Heading",
+				},
+				Output4 = InstanceOutput {
+					SourceOp = "Path3",
+					Source = "Heading",
+				},
+				Output5 = InstanceOutput {
+					SourceOp = "Path3_1",
+					Source = "Heading",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "GlobalPosition",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Text1 = TextPlus {
+					CtrlWShown = false,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LayoutType = Input { Value = 1, },
+						Center = Input { Value = { 0.7, 0.5 }, },
+						LayoutWidth = Input { Value = 0.2061803444782, },
+						LayoutHeight = Input { Value = 0.081981981982, },
+						CharacterSpacing = Input {
+							SourceOp = "Text1CharacterSpacing",
+							Source = "Value",
+						},
+						SelectElement = Input { Value = 3, },
+						Select = Input { Value = 3, },
+						Enabled4 = Input { Value = 1, },
+						Opacity1 = Input {
+							SourceOp = "Text1Opacity",
+							Source = "Value",
+						},
+						StyledText = Input { Value = "HENRY", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Regular", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input {
+							SourceOp = "Text1HAnchor",
+							Source = "Value",
+						},
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						Opacity4 = Input {
+							SourceOp = "Text1Opacity1",
+							Source = "Value",
+						},
+						Thickness4 = Input { Value = 0.0409, },
+						Level4 = Input { Value = 0, },
+						Type4 = Input { Value = 2, },
+						Red4 = Input { Value = 1, },
+						Green4 = Input { Value = 1, },
+						ShadingGradient4 = Input {
+							Value = Gradient {
+								Colors = {
+									[0] = { 1, 1, 1, 1 },
+									[1] = { 0, 0, 0, 1 }
+								}
+							},
+						},
+						ShadingMappingAngle4 = Input {
+							SourceOp = "Text1ShadingMappingAngle",
+							Source = "Value",
+						},
+						ShadingMappingSize4 = Input { Value = 0.945, },
+						ShadingMappingAspect4 = Input { Value = 3.11, },
+						ShadingMappingLevel4 = Input { Value = 1, },
+						Position4 = Input { Value = 1, },
+						Offset4 = Input {
+							SourceOp = "Path1",
+							Source = "Position",
+						},
+						Size4 = Input { Value = 1, },
+						SizeX4 = Input {
+							SourceOp = "Text1SizeX",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, -49.5 } },
+					UserControls = ordered() {
+					--StyleText Box Modifier
+					StyledText = {
+					TEC_ReadOnly = false, 
+					ICS_ControlPage = "Controls", 
+					LINKID_DataType = "Text", 
+					TEC_Wrap = false, 
+					INPID_InputControl = "TextEditControl", 
+					TEC_Lines = 1, 
+					LINKS_Name = "First Name", 
+					INPS_DefaultText = "PlaceHolder",
+					INP_External = false,
+					INP_Passive = false,
+					ICD_Width = 1.0,
+					},
+					--This is the code for the label inside the node
+					Label01 = { --must match label in inspector section
+					INP_Integer = false,
+					LBLC_DropDownButton = true, --true = drop down, false = label
+					LINKID_DataType = "Number",
+					LBLC_NumInputs = 9,--No of controls from the macro editor
+					INP_External = false,
+					INPID_InputControl = "LabelControl",
+					LINKS_Name = "Label01",
+					},
+					--This is the code for the label inside the node
+					Label02 = { --must match label in inspector section
+					INP_Integer = false,
+					LBLC_DropDownButton = true, --true = drop down, false = label
+					LINKID_DataType = "Number",
+					LBLC_NumInputs = 113,--No of controls from the macro editor
+					INP_External = false,
+					INPID_InputControl = "LabelControl",
+					LINKS_Name = "Label02",
+					},
+					--This is the code for the label inside the node
+					Label03 = { --must match label in inspector section
+					INP_Integer = false,
+					LBLC_DropDownButton = true, --true = drop down, false = label
+					LINKID_DataType = "Number",
+					LBLC_NumInputs = 9,--No of controls from the macro editor
+					INP_External = false,
+					INPID_InputControl = "LabelControl",
+					LINKS_Name = "Label03",
+					},
+					--This is the code for the label inside the node
+					Label04 = { --must match label in inspector section
+					INP_Integer = false,
+					LBLC_DropDownButton = true, --true = drop down, false = label
+					LINKID_DataType = "Number",
+					LBLC_NumInputs = 113,--No of controls from the macro editor
+					INP_External = false,
+					INPID_InputControl = "LabelControl",
+					LINKS_Name = "Label04",
+					},
+					--This is the code for the label inside the node
+					Label05 = { --must match label in inspector section
+					INP_Integer = false,
+					LBLC_DropDownButton = true, --true = drop down, false = label
+					LINKID_DataType = "Number",
+					LBLC_NumInputs = 9,--No of controls from the macro editor
+					INP_External = false,
+					INPID_InputControl = "LabelControl",
+					LINKS_Name = "Label05",
+					},
+					--This is the code for the label inside the node
+					Label06 = { --must match label in inspector section
+					INP_Integer = false,
+					LBLC_DropDownButton = true, --true = drop down, false = label
+					LINKID_DataType = "Number",
+					LBLC_NumInputs = 9,--No of controls from the macro editor
+					INP_External = false,
+					INPID_InputControl = "LabelControl",
+					LINKS_Name = "Label06",
+					},
+					--This is the code for the label inside the node
+					Label07 = { --must match label in inspector section
+					INP_Integer = false,
+					LBLC_DropDownButton = true, --true = drop down, false = label
+					LINKID_DataType = "Number",
+					LBLC_NumInputs = 4,--No of controls from the macro editor
+					INP_External = false,
+					INPID_InputControl = "LabelControl",
+					LINKS_Name = "Label07",
+					},
+					
+					
+				 }
+				},
+				Text1CharacterSpacing = BezierSpline {
+					SplineColor = { Red = 28, Green = 216, Blue = 243 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 0.63, RH = { 8.66666666666667, 0.753333333333333 }, Flags = { Linear = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.876666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Text1Opacity = BezierSpline {
+					SplineColor = { Red = 244, Green = 28, Blue = 244 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 0, RH = { 8.66666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Text1HAnchor = BezierSpline {
+					SplineColor = { Red = 113, Green = 36, Blue = 235 },
+					KeyFrames = {
+						[1] = { -1, RH = { 8.66666666666667, -0.333333333333333 }, Flags = { Linear = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.333333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				Text1Opacity1 = BezierSpline {
+					SplineColor = { Red = 244, Green = 28, Blue = 170 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 0, RH = { 2.33333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+						[5] = { 1, LH = { 3.66666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Text1ShadingMappingAngle = BezierSpline {
+					SplineColor = { Red = 241, Green = 43, Blue = 85 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { -90, RH = { 8.66666666666667, -30 }, Flags = { Linear = true } },
+						[24] = { 90, LH = { 16.3333333333333, 30 }, Flags = { Linear = true } }
+					}
+				},
+				Path1 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path1Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = -0.5, Y = -0.5, RX = 0.0333333333333333, RY = 0 },
+									{ Linear = true, LockY = true, X = -0.4, Y = -0.5, LX = -0.0333333333333333, LY = 0 }
+								}
+							},
+						},
+					},
+				},
+				Path1Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 178 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 8, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[24] = { 1, LH = { 16, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				Text1SizeX = BezierSpline {
+					SplineColor = { Red = 185, Green = 253, Blue = 240 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 1, RH = { 8.66666666666667, 0.666666666666667 }, Flags = { Linear = true } },
+						[24] = { 0, LH = { 16.3333333333333, 0.333333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				Text2 = TextPlus {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LayoutType = Input { Value = 1, },
+						Center = Input { Value = { 0.7, 0.421610169491525 }, },
+						LayoutWidth = Input { Value = 0.2061803444782, },
+						LayoutHeight = Input { Value = 0.081981981982, },
+						CharacterSpacing = Input {
+							SourceOp = "Text2CharacterSpacing",
+							Source = "Value",
+						},
+						SelectElement = Input { Value = 3, },
+						Select = Input { Value = 3, },
+						Enabled4 = Input { Value = 1, },
+						Opacity1 = Input {
+							SourceOp = "Text2Opacity1",
+							Source = "Value",
+						},
+						StyledText = Input { Value = "ADAMTEY", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Regular", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input {
+							SourceOp = "Text2HAnchor",
+							Source = "Value",
+						},
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+						Opacity4 = Input {
+							SourceOp = "Text2Opacity",
+							Source = "Value",
+						},
+						Thickness4 = Input { Value = 0.0409, },
+						Level4 = Input { Value = 0, },
+						Type4 = Input { Value = 2, },
+						Red4 = Input { Value = 1, },
+						Green4 = Input { Value = 1, },
+						ShadingGradient4 = Input {
+							Value = Gradient {
+								Colors = {
+									[0] = { 1, 1, 1, 1 },
+									[1] = { 0, 0, 0, 1 }
+								}
+							},
+						},
+						ShadingMappingAngle4 = Input {
+							SourceOp = "Text2ShadingMappingAngle",
+							Source = "Value",
+						},
+						ShadingMappingSize4 = Input { Value = 0.945, },
+						ShadingMappingAspect4 = Input { Value = 3.11, },
+						ShadingMappingLevel4 = Input { Value = 1, },
+						Position4 = Input { Value = 1, },
+						Offset4 = Input {
+							SourceOp = "Path2",
+							Source = "Position",
+						},
+						Size4 = Input { Value = 1, },
+						SizeX4 = Input {
+							SourceOp = "Text2SizeX",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -110, -49.5 } },
+					UserControls = ordered() {
+					--StyleText Box Modifier
+					StyledText = {
+					TEC_ReadOnly = false, 
+					ICS_ControlPage = "Controls", 
+					LINKID_DataType = "Text", 
+					TEC_Wrap = false, 
+					INPID_InputControl = "TextEditControl", 
+					TEC_Lines = 1, 
+					LINKS_Name = "Surname", 
+					INPS_DefaultText = "PlaceHolder",
+					INP_External = false,
+					INP_Passive = false,
+					ICD_Width = 1.0,
+					}, }
+				},
+				Text2CharacterSpacing = BezierSpline {
+					SplineColor = { Red = 28, Green = 216, Blue = 243 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 0.63, RH = { 8.66666666666667, 0.753333333333333 }, Flags = { Linear = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.876666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Text2Opacity1 = BezierSpline {
+					SplineColor = { Red = 244, Green = 28, Blue = 244 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 0, RH = { 8.66666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Text2HAnchor = BezierSpline {
+					SplineColor = { Red = 113, Green = 36, Blue = 235 },
+					KeyFrames = {
+						[1] = { -1, RH = { 8.66666666666667, -0.333333333333333 }, Flags = { Linear = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.333333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				Text2Opacity = BezierSpline {
+					SplineColor = { Red = 244, Green = 28, Blue = 170 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 0, RH = { 2.33333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+						[5] = { 1, LH = { 3.66666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Text2ShadingMappingAngle = BezierSpline {
+					SplineColor = { Red = 241, Green = 43, Blue = 85 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 90, RH = { 8.66666666666667, 30 }, Flags = { Linear = true } },
+						[24] = { -90, LH = { 16.3333333333333, -30 }, Flags = { Linear = true } }
+					}
+				},
+				Path2 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path2Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = -0.289, Y = -0.5, RX = -0.114666666666667, RY = 0 },
+									{ Linear = true, LockY = true, X = -0.633, Y = -0.5, LX = 0.114666666666667, LY = 0 }
+								}
+							},
+						},
+					},
+				},
+				Path2Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 178 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 0, RH = { 8.66666666666667, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				Text2SizeX = BezierSpline {
+					SplineColor = { Red = 185, Green = 253, Blue = 240 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 1, RH = { 8.66666666666667, 0.666666666666667 }, Flags = { Linear = true } },
+						[24] = { 0, LH = { 16.3333333333333, 0.333333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				Text3 = TextPlus {
+					CtrlWShown = false,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LayoutType = Input { Value = 1, },
+						Center = Input { Value = { 0.753873659117998, 0.330508474576271 }, },
+						LayoutWidth = Input { Value = 0.2592371871275, },
+						LayoutHeight = Input { Value = 0.0932203389831, },
+						StyledText = Input {
+							SourceOp = "Follower1",
+							Source = "StyledText",
+						},
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Semibold", },
+						Size = Input { Value = 0.05, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, -49.5 } },
+					UserControls = ordered() {
+					--StyleText Box Modifier
+					StyledText = {
+					TEC_ReadOnly = false, 
+					ICS_ControlPage = "Controls", 
+					LINKID_DataType = "Text", 
+					TEC_Wrap = false, 
+					INPID_InputControl = "TextEditControl", 
+					TEC_Lines = 1, 
+					LINKS_Name = "Job Role", 
+					INPS_DefaultText = "PlaceHolder",
+					INP_External = false,
+					INP_Passive = false,
+					ICD_Width = 1.0,
+					}, }
+				},
+				Follower1 = StyledTextFollower {
+					CtrlWZoom = false,
+					Inputs = {
+						Delay = Input { Value = 2, },
+						Text = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = "PRESIDENT"
+							},
+						},
+						Opacity1 = Input {
+							SourceOp = "Follower1Opacity",
+							Source = "Value",
+						},
+						Position1 = Input { Value = 1, },
+						Offset1 = Input {
+							SourceOp = "Path3",
+							Source = "Position",
+						},
+					},
+				},
+				Follower1Opacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 0, RH = { 8.66666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Path3 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path3Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0.841, Y = -0.5, RX = -0.447, RY = 0 },
+									{ Linear = true, LockY = true, X = -0.5, Y = -0.5, LX = 0.447, LY = 0 }
+								}
+							},
+						},
+					},
+				},
+				Path3Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 0, RH = { 8.66666666666667, 0 }, Flags = { LockedY = true } },
+						[24] = { 1, LH = { 16.3333333333333, 1 }, Flags = { LockedY = true } }
+					}
+				},
+				Text4 = TextPlus {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LayoutType = Input { Value = 1, },
+						Center = Input { Value = { 0.753873659117998, 0.262711864406779 }, },
+						LayoutWidth = Input { Value = 0.2592371871275, },
+						LayoutHeight = Input { Value = 0.0932203389831, },
+						StyledText = Input {
+							SourceOp = "Follower1_1",
+							Source = "StyledText",
+						},
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Semibold", },
+						Size = Input { Value = 0.03, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, -82.5 } },
+					UserControls = ordered() {
+					--StyleText Box Modifier
+					StyledText = {
+					TEC_ReadOnly = false, 
+					ICS_ControlPage = "Controls", 
+					LINKID_DataType = "Text", 
+					TEC_Wrap = false, 
+					INPID_InputControl = "TextEditControl", 
+					TEC_Lines = 1, 
+					LINKS_Name = "Company", 
+					INPS_DefaultText = "PlaceHolder",
+					INP_External = false,
+					INP_Passive = false,
+					ICD_Width = 1.0,
+					}, }
+				},
+				Follower1_1 = StyledTextFollower {
+					CtrlWZoom = false,
+					Inputs = {
+						Delay = Input { Value = 2, },
+						Text = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = "MODIANO NEWS CO"
+							},
+						},
+						Opacity1 = Input {
+							SourceOp = "Follower1_1Opacity",
+							Source = "Value",
+						},
+						Position1 = Input { Value = 1, },
+						Offset1 = Input {
+							SourceOp = "Path3_1",
+							Source = "Position",
+						},
+					},
+				},
+				Follower1_1Opacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 0, RH = { 8.66666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+						[24] = { 1, LH = { 16.3333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+					}
+				},
+				Path3_1 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path3_1Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0.841, Y = -0.5, RX = -0.447, RY = 0 },
+									{ Linear = true, LockY = true, X = -0.5, Y = -0.5, LX = 0.447, LY = 0 }
+								}
+							},
+						},
+					},
+				},
+				Path3_1Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[1] = { 0, RH = { 8.66666666666667, 0 }, Flags = { LockedY = true } },
+						[24] = { 1, LH = { 16.3333333333333, 1 }, Flags = { LockedY = true } }
+					}
+				},
+				GlobalPosition = Transform {
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						}
+					},
+					Inputs = {
+						Input = Input {
+							SourceOp = "Dissolve1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 16.5 } },
+				},
+				Dissolve1 = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CtrlWShown = false,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						}
+					},
+					Inputs = {
+						Mix = Input {
+							Value = 0,
+							Expression = "iif((comp.RenderEnd-time)<(comp.RenderEnd/2),0,1)",
+						},
+						Background = Input {
+							SourceOp = "TimeSpeed1_1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "M4",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 16.5 } },
+				},
+				XF1 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						}
+					},
+					Inputs = {
+						Input = Input {
+							SourceOp = "Text1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, -16.5 } },
+				},
+				M1 = Merge {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						}
+					},
+					Inputs = {
+						Background = Input {
+							SourceOp = "Plate",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "XF1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -220, 16.5 } },
+				},
+				M2 = Merge {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						}
+					},
+					Inputs = {
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "XF2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -110, 16.5 } },
+				},
+				M4 = Merge {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "TimeSpeed1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 16.5 } },
+				},
+				TimeSpeed1 = TimeSpeed {
+					CtrlWShown = false,
+					Inputs = {
+						Delay = Input { Value = 1, },
+						SampleSpread = Input { Value = 0.1417, },
+						Input = Input {
+							SourceOp = "XF4",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, -16.5 } },
+				},
+				XF4 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Text4",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, -49.5 } },
+				},
+				XF3 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Text3",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, -16.5 } },
+				},
+				XF2 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						}
+					},
+					Inputs = {
+						Input = Input {
+							SourceOp = "Text2",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -110, -16.5 } },
+				},
+				M3 = Merge {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "XF3",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 16.5 } },
+				},
+				TimeSpeed1_1 = TimeSpeed {
+					CtrlWShown = false,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						}
+					},
+					Inputs = {
+						Speed = Input { Value = -1, },
+						Input = Input {
+							SourceOp = "M4",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, -49.5 } },
+				},
+				MediaOut1 = MediaOut {
+					CtrlWShown = false,
+					Inputs = {
+						Index = Input { Value = "0", },
+						Input = Input {
+							SourceOp = "GlobalPosition",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 605, 16.5 } },
+				},
+				Plate = Background {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = {
+						Path = {
+							Map = {
+								["Setting:"] = "Macros:\\"
+							}
+						}
+					},
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 16.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "Lower151"
+}
+

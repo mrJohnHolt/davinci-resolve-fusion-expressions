@@ -1,0 +1,490 @@
+{
+	Tools = ordered() {
+		YTSoundOn = GroupOperator {
+			Inputs = ordered() {
+				Input1 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Size",
+					Default = 0.08,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "MainText",
+					Source = "Center",
+					Name = "Text Position"
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Center",
+					Name ="Global Position"
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Pivot",
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Position",
+					Source = "UseSizeAndAspect",
+					Default = 1,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Size",
+					Default = 0.562,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Position",
+					Source = "XSize",
+					Default = 0.562,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "Position",
+					Source = "YSize",
+					Default = 0.562,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "Position",
+					Source = "Output",
+				},
+				Output1 = InstanceOutput {
+					SourceOp = "Polygon4Polyline",
+					Source = "Value",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "Polygon3Polyline",
+					Source = "Value",
+				},
+				Output3 = InstanceOutput {
+					SourceOp = "Polygon2Polyline",
+					Source = "Value",
+				},
+				Output4 = InstanceOutput {
+					SourceOp = "Polygon1Polyline",
+					Source = "Value",
+				},
+				Output5 = InstanceOutput {
+					SourceOp = "Path1",
+					Source = "Heading",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				MainText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.581890327788705, 0.5 }, },
+						StyledText = Input { Value = "SOUND ON?", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = -1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 148.5 } },
+					UserControls = ordered() {
+						MainText = {
+							LINKS_Name = "MainText",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 10,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				Position = Transform {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Center = Input { Value = { 0.0926517571884984, 0.0937499999999999 }, },
+						Size = Input { Value = 0.562, },
+						XSize = Input { Value = 0.562, },
+						YSize = Input { Value = 0.562, },
+						Input = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 550, 181.5 } },
+					UserControls = ordered() {
+						Position = {
+							LINKS_Name = "Position",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 7,
+							INP_External = false,
+							INP_Passive = true,
+						}
+					}
+				},
+				BG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 220, 181.5 } },
+				},
+				Speaker = GroupOperator {
+					NameSet = true,
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Polygon4",
+							Source = "Mask",
+						}
+					},
+					ViewInfo = GroupInfo { Pos = { 330, 115.5 } },
+					Tools = ordered() {
+						Polygon4 = PolylineMask {
+							DrawMode = "ModifyOnly",
+							DrawMode2 = "InsertAndModify",
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Polygon3",
+									Source = "Mask",
+								},
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								PaintMode = Input { Value = FuID { "Maximum" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Polyline = Input {
+									SourceOp = "Polygon4Polyline",
+									Source = "Value",
+								},
+								Polyline2 = Input {
+									Value = Polyline {
+									},
+									Disabled = true,
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { 330, 115.5 } },
+						},
+						Polygon3 = PolylineMask {
+							DrawMode = "ModifyOnly",
+							DrawMode2 = "InsertAndModify",
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Polygon2",
+									Source = "Mask",
+								},
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								PaintMode = Input { Value = FuID { "Maximum" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Polyline = Input {
+									SourceOp = "Polygon3Polyline",
+									Source = "Value",
+								},
+								Polyline2 = Input {
+									Value = Polyline {
+									},
+									Disabled = true,
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { 330, 82.5 } },
+						},
+						Polygon2 = PolylineMask {
+							DrawMode = "ModifyOnly",
+							DrawMode2 = "InsertAndModify",
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Polygon1",
+									Source = "Mask",
+								},
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								PaintMode = Input { Value = FuID { "Maximum" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Polyline = Input {
+									SourceOp = "Polygon2Polyline",
+									Source = "Value",
+								},
+								Polyline2 = Input {
+									Value = Polyline {
+									},
+									Disabled = true,
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { 330, 49.5 } },
+						},
+						Polygon1 = PolylineMask {
+							DrawMode = "ModifyOnly",
+							DrawMode2 = "InsertAndModify",
+							CtrlWShown = false,
+							Inputs = {
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								PaintMode = Input { Value = FuID { "Maximum" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Polyline = Input {
+									SourceOp = "Polygon1Polyline",
+									Source = "Value",
+								},
+								Polyline2 = Input {
+									Value = Polyline {
+									},
+									Disabled = true,
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { 330, 16.5 } },
+						}
+					},
+				},
+				Polygon4Polyline = BezierSpline {
+					SplineColor = { Red = 96, Green = 255, Blue = 47 },
+					NameSet = true,
+					KeyFrames = {
+						[33] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+								Closed = true,
+								Points = {
+									{ Linear = true, X = 0.0872048801845974, Y = 0.149949251267043, LX = -3.53212709081063e-008, LY = 9.92170554048322e-009, RX = -0.0201041666666666, RY = 0.0123478466912639 },
+									{ X = 0.0305903222825792, Y = 0.131515268083819, LX = 0.0111458334657881, LY = 0.022647471697674, RX = -0.01109375, RY = -0.0226474723673891 },
+									{ X = 0.0469965934753418, Y = 0.0679033742230541, LX = -0.0201562494039536, LY = 0.0125039013280994, RX = 0.0224131287468804, RY = -0.0138303638064693 },
+									{ X = 0.0833333333333333, Y = -2.43830728885297e-008, LX = 0, LY = 0.0280313673839435, RX = 0, RY = -0.0280508744739927 },
+									{ X = 0.0470138655768501, Y = -0.0679034229891999, LX = 0.0223958326710595, LY = 0.0138303688665391, RX = -0.0201562500000001, RY = -0.0125039016257506 },
+									{ X = 0.0306075943840874, Y = -0.131515287084848, LX = -0.0110937497682042, LY = 0.022647471697674, RX = 0.0111631944444445, RY = -0.0227450067014434 },
+									{ X = 0.0872221522861056, Y = -0.149949300033188, LX = -0.0200694451729456, LY = -0.0123868602388535, RX = 0.0490104166666667, RY = 0.0303331778908614 },
+									{ X = 0.166683938768175, Y = 1.95015334125748e-005, LX = 0, LY = -0.0621878897558872, RX = 0, RY = 0.0621878897558872 },
+									{ X = 0.0872047742207844, Y = 0.149949281032159, LX = 0.0490277773804135, LY = -0.0303136709496378, RX = 3.53212710191286e-008, RY = -9.92170554048322e-009 }
+								}
+							} }
+					}
+				},
+				Polygon3Polyline = BezierSpline {
+					SplineColor = { Red = 96, Green = 255, Blue = 47 },
+					NameSet = true,
+					KeyFrames = {
+						[33] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+								Closed = true,
+								Points = {
+									{ X = 0.333333333333333, Y = -6.58336596498564e-007, LX = 0, LY = -0.123946633502006, RX = 0, RY = 0.123927124849288 },
+									{ X = 0.18442710240682, Y = 0.304774624548904, LX = 0.0932465261883206, LY = -0.0669085516729368, RX = -0.0194270833333333, RY = 0.0139279029029421 },
+									{ X = 0.126927110883925, Y = 0.290222503693922, LX = 0.0123090280426874, LY = 0.0220037452417418, RX = -0.0123090280426873, RY = -0.0220037452417418 },
+									{ X = 0.139791700575087, Y = 0.225147594822343, LX = -0.0194270826048321, LY = 0.013947409955785, RX = 0.0690103827582466, RY = -0.0495279312609173 },
+									{ X = 0.25, Y = -6.58336596498564e-007, LX = 0, LY = 0.0914676972854398, RX = 0, RY = -0.0914676972854398 },
+									{ X = 0.13979164759318, Y = -0.225148941260653, LX = 0.0690104166666666, LY = 0.0495279336421266, RX = -0.0194270833333333, RY = -0.0139279029029421 },
+									{ X = 0.126927057902018, Y = -0.290223820367115, LX = -0.0123090280426873, LY = 0.0220232525550293, RX = 0.0113020833333333, RY = -0.0202091140160338 },
+									{ X = 0.184427049424913, Y = -0.304775926339538, LX = -0.0208333333333334, LY = -0.0149812733758701, RX = 0.0932465616861979, RY = 0.0669085341115181 }
+								}
+							} }
+					}
+				},
+				Polygon2Polyline = BezierSpline {
+					SplineColor = { Red = 96, Green = 255, Blue = 47 },
+					NameSet = true,
+					KeyFrames = {
+						[33] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+								Closed = true,
+								Points = {
+									{ Linear = true, X = 0.278385427263048, Y = 0.46042023255571, LX = 0, LY = -2.48042641981527e-009, RX = -0.0193923611111112, RY = 0.0142985333723482 },
+									{ X = 0.220208326975505, Y = 0.446862958633918, LX = 0.0127256943119897, LY = 0.021828183142793, RX = -0.0127430555555555, RY = -0.021789170227712 },
+									{ X = 0.232274320390489, Y = 0.381495447504305, LX = -0.0193923612435659, LY = 0.0142985332235226, RX = 0.115052083333333, RY = -0.0848353637603577 },
+									{ X = 0.415989557902018, Y = -1.98794778207778e-005, LX = 0, LY = 0.154065240620366, RX = 0, RY = -0.154065234072041 },
+									{ X = 0.232274267408583, Y = -0.381535154370992, LX = 0.115052077505324, LY = 0.0848353670345205, RX = -0.0193923611111111, RY = -0.0142790265055373 },
+									{ X = 0.220208273993598, Y = -0.446883158187318, LX = -0.0127430558204651, LY = 0.02176966306325, RX = 0.0122222222222222, RY = -0.0208918543544132 },
+									{ X = 0.278385374281141, Y = -0.460440454432947, LX = -0.0201041665342119, LY = -0.0148447259034966, RX = 0.138750042385525, RY = 0.10233303995815 },
+									{ X = 0.5, Y = -3.53561335314468e-007, LX = 0, LY = -0.185958964879584, RX = 0, RY = 0.185958964879584 },
+									{ X = 0.278385427263048, Y = 0.46042022511443, LX = 0.138749996821086, LY = -0.102333021503777, RX = 0, RY = 2.48042641981527e-009 }
+								}
+							} }
+					}
+				},
+				Polygon1Polyline = BezierSpline {
+					SplineColor = { Red = 173, Green = 255, Blue = 47 },
+					NameSet = true,
+					KeyFrames = {
+						[33] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+								Closed = true,
+								Points = {
+									{ Linear = true, X = -0.126684029897054, Y = 0.360779471321313, LX = 0, LY = 4.9608527841194e-009, RX = -0.051487269224944, RY = -0.0578378581098094 },
+									{ Linear = true, X = -0.281145837571886, Y = 0.187265896991885, LX = 0.0514872670173644, LY = 0.0578378593500226, RX = -0.0590624985871492, RY = 0 },
+									{ Linear = true, X = -0.458333333333333, Y = 0.187265896991885, LX = 0.0590625007947286, LY = 0, RX = -0.0230208333333333, RY = 0 },
+									{ X = -0.5, Y = 0.140449416645861, LX = 0, LY = 0.025866105837655, RX = 0, RY = -0.0936329606920481 },
+									{ Linear = true, X = -0.5, Y = -0.140449465430284, LX = 0, LY = 0.0936329606920481, RX = 0, RY = -0.0258465985243674 },
+									{ X = -0.458333333333333, Y = -0.187265945776308, LX = -0.0230208337306976, LY = 0, RX = 0.0590624985871491, RY = 0 },
+									{ Linear = true, X = -0.281145837571886, Y = -0.187265945776308, LX = -0.0590625007947286, LY = 0, RX = 0.0514872692249439, RY = -0.057837868031515 },
+									{ Linear = true, X = -0.126684029897054, Y = -0.360779549870853, LX = -0.0514872670173645, LY = 0.0578378593500226, RX = 0.02609375, RY = -0.0293188208166975 },
+									{ X = -0.0555555555555556, Y = -0.327676394511642, LX = 0, LY = -0.0418227234842272, RX = 0, RY = 0.218450908452101 },
+									{ Linear = true, X = -0.0555555555555556, Y = 0.327676330844661, LX = 0, LY = -0.218450908452101, RX = 0, RY = 0.0418617361760699 },
+									{ X = -0.126684029897054, Y = 0.360779486203871, LX = 0.0260590281751421, LY = 0.0292798075295526, RX = 0, RY = -4.9608527841194e-009 }
+								}
+							} }
+					}
+				},
+				SPKColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Polygon4",
+							Source = "Mask",
+						},
+						Width = Input { Value = 200, },
+						Height = Input { Value = 178, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 148.5 } },
+				},
+				M1 = Merge {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "VolMask",
+							Source = "Mask",
+						},
+						Background = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "SPKColor",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 181.5 } },
+				},
+				VolMask = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Path1",
+							Source = "Position",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 214.5 } },
+				},
+				Path1 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path1Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = 0.249201277955272, Y = 0, RX = 0.0197018104366347, RY = 0 },
+									{ Linear = true, LockY = true, X = 0.308306709265176, Y = 0, LX = -0.0197018104366347, LY = 0 }
+								}
+							},
+						},
+					},
+				},
+				Path1Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 9.66666666666667, 0 }, Flags = { LockedY = true, Loop = true } },
+						[29] = { 1, LH = { 19.3333333333333, 1 }, Flags = { LockedY = true, Loop = true } }
+					}
+				},
+				M2 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "MainText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 181.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "YTSoundOn"
+}

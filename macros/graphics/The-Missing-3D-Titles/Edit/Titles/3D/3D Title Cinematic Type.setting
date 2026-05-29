@@ -1,0 +1,1907 @@
+{
+	Tools = ordered() {
+		ThreeDTitleCinematicType = GroupOperator {
+			Inputs = ordered() {
+				TextOne = InstanceInput {
+					SourceOp = "textOne",
+					Source = "TextOne",
+					Page = "Controls",
+				},
+				Input10 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "StyledText",
+				},
+				Input8 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Font",
+					ControlGroup = 8,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Style",
+					ControlGroup = 8,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Size",
+					Default = 1,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "ExtrusionDepth",
+					Default = 0.0477,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "BevelDepth",
+					Default = 0.05,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "BevelWidth",
+					Default = 0.025,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "LineSpacing",
+					Default = 0.75,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "CharacterSpacingClone",
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "UseOneMaterial",
+					Default = 0,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Red1",
+					Name = "Text Color",
+					ControlGroup = 16,
+					Default = 1,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Green1",
+					Name = "Color",
+					ControlGroup = 16,
+					Default = 1,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Blue1",
+					Name = "Color",
+					ControlGroup = 16,
+					Default = 1,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Alpha1",
+					Name = "Color",
+					ControlGroup = 16,
+					Default = 1,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "SpecularRed",
+					Name = "Specular Color",
+					ControlGroup = 17,
+					Default = 1,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "SpecularGreen",
+					ControlGroup = 17,
+					Default = 1,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "SpecularBlue",
+					ControlGroup = 17,
+					Default = 1,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "SpecularIntensity",
+					Default = 1,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "RedBevel",
+					Name = "Text Color",
+					ControlGroup = 19,
+					Default = 1,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "GreenBevel",
+					Name = "Color",
+					ControlGroup = 19,
+					Default = 1,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "BlueBevel",
+					Name = "Color",
+					ControlGroup = 19,
+					Default = 1,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "AlphaBevel",
+					Name = "Color",
+					ControlGroup = 19,
+					Default = 1,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "SpecularRedBevel",
+					Name = "Specular Color",
+					ControlGroup = 20,
+					Default = 0,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "SpecularGreenBevel",
+					ControlGroup = 20,
+					Default = 1,
+				},
+				Input31 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "SpecularBlueBevel",
+					ControlGroup = 20,
+					Default = 1,
+				},
+				Input32 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "SpecularIntensityBevel",
+					Default = 1,
+				},
+				Input1 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Transform3DOp.Translate.X",
+					Default = -2.269,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Transform3DOp.Translate.Y",
+					Default = 0,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Transform3DOp.Translate.Z",
+					Default = -0.77,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Transform3DOp.Rotate.X",
+					Default = 0,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Transform3DOp.Rotate.Y",
+					Default = 25,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "textOne",
+					Source = "Transform3DOp.Rotate.Z",
+					Default = 0,
+				},
+				TextTwo = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "TextTwo",
+					Page = "Controls",
+				},
+				Input42 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "StyledText",
+				},
+				Input40 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Font",
+					ControlGroup = 29,
+				},
+				Input41 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Style",
+					ControlGroup = 29,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Size",
+					Default = 1,
+				},
+				Input43 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "ExtrusionDepth",
+					Default = 0.0477,
+				},
+				Input44 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "BevelDepth",
+					Default = 0.05,
+				},
+				Input45 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "BevelWidth",
+					Default = 0.025,
+				},
+				Input46 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "LineSpacing",
+					Default = 0.75,
+				},
+				Input47 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "CharacterSpacingClone",
+					Default = 1,
+				},
+				Input48 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "UseOneMaterial",
+					Default = 0,
+				},
+				Input49 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Red1",
+					Name = "Text Color",
+					ControlGroup = 37,
+					Default = 1,
+				},
+				Input50 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Green1",
+					Name = "Color",
+					ControlGroup = 37,
+					Default = 1,
+				},
+				Input51 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Blue1",
+					Name = "Color",
+					ControlGroup = 37,
+					Default = 1,
+				},
+				Input52 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Alpha1",
+					Name = "Color",
+					ControlGroup = 37,
+					Default = 1,
+				},
+				Input53 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "SpecularRed",
+					Name = "Specular Color",
+					ControlGroup = 38,
+					Default = 1,
+				},
+				Input54 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "SpecularGreen",
+					ControlGroup = 38,
+					Default = 1,
+				},
+				Input55 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "SpecularBlue",
+					ControlGroup = 38,
+					Default = 1,
+				},
+				Input56 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "SpecularIntensity",
+					Default = 1,
+				},
+				Input57 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "RedBevel",
+					Name = "Text Color",
+					ControlGroup = 40,
+					Default = 1,
+				},
+				Input58 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "GreenBevel",
+					Name = "Color",
+					ControlGroup = 40,
+					Default = 1,
+				},
+				Input59 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "BlueBevel",
+					Name = "Color",
+					ControlGroup = 40,
+					Default = 1,
+				},
+				Input60 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "AlphaBevel",
+					Name = "Color",
+					ControlGroup = 40,
+					Default = 1,
+				},
+				Input61 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "SpecularRedBevel",
+					Name = "Specular Color",
+					ControlGroup = 41,
+					Default = 0,
+				},
+				Input62 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "SpecularGreenBevel",
+					ControlGroup = 41,
+					Default = 1,
+				},
+				Input63 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "SpecularBlueBevel",
+					ControlGroup = 41,
+					Default = 1,
+				},
+				Input64 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "SpecularIntensityBevel",
+					Default = 1,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Transform3DOp.Translate.X",
+					Default = -1.499,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Transform3DOp.Translate.Y",
+					Default = -0.019,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Transform3DOp.Translate.Z",
+					Default = -20,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Transform3DOp.Rotate.X",
+					Default = 0,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Transform3DOp.Rotate.Y",
+					Default = -25,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "textTwo",
+					Source = "Transform3DOp.Rotate.Z",
+					Default = 0,
+				},
+				TextThree = InstanceInput {
+					SourceOp = "textThree",
+					Source = "TextThree",
+					Page = "Controls",
+				},
+				Input74 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "StyledText",
+				},
+				Input72 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Font",
+					ControlGroup = 50,
+				},
+				Input73 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Style",
+					ControlGroup = 50,
+				},
+				Input71 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Size",
+					Default = 1,
+				},
+				Input75 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "ExtrusionDepth",
+					Default = 0.0477,
+				},
+				Input76 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "BevelDepth",
+					Default = 0.05,
+				},
+				Input77 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "BevelWidth",
+					Default = 0.025,
+				},
+				Input78 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "LineSpacing",
+					Default = 0.75,
+				},
+				Input79 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "CharacterSpacingClone",
+					Default = 1,
+				},
+				Input80 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "UseOneMaterial",
+					Default = 0,
+				},
+				Input81 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Red1",
+					Name = "Text Color",
+					ControlGroup = 58,
+					Default = 1,
+				},
+				Input82 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Green1",
+					Name = "Color",
+					ControlGroup = 58,
+					Default = 1,
+				},
+				Input83 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Blue1",
+					Name = "Color",
+					ControlGroup = 58,
+					Default = 1,
+				},
+				Input84 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Alpha1",
+					Name = "Color",
+					ControlGroup = 58,
+					Default = 1,
+				},
+				Input85 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "SpecularRed",
+					Name = "Specular Color",
+					ControlGroup = 59,
+					Default = 1,
+				},
+				Input86 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "SpecularGreen",
+					ControlGroup = 59,
+					Default = 1,
+				},
+				Input87 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "SpecularBlue",
+					ControlGroup = 59,
+					Default = 1,
+				},
+				Input88 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "SpecularIntensity",
+					Default = 1,
+				},
+				Input89 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "RedBevel",
+					Name = "Text Color",
+					ControlGroup = 61,
+					Default = 1,
+				},
+				Input90 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "GreenBevel",
+					Name = "Color",
+					ControlGroup = 61,
+					Default = 1,
+				},
+				Input91 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "BlueBevel",
+					Name = "Color",
+					ControlGroup = 61,
+					Default = 1,
+				},
+				Input92 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "AlphaBevel",
+					Name = "Color",
+					ControlGroup = 61,
+					Default = 1,
+				},
+				Input93 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "SpecularRedBevel",
+					Name = "Specular Color",
+					ControlGroup = 62,
+					Default = 0,
+				},
+				Input94 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "SpecularGreenBevel",
+					ControlGroup = 62,
+					Default = 1,
+				},
+				Input95 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "SpecularBlueBevel",
+					ControlGroup = 62,
+					Default = 1,
+				},
+				Input96 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "SpecularIntensityBevel",
+					Default = 1,
+				},
+				Input65 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Transform3DOp.Translate.X",
+					Default = -1.404,
+				},
+				Input66 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Transform3DOp.Translate.Y",
+					Default = 0,
+				},
+				Input67 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Transform3DOp.Translate.Z",
+					Default = -40,
+				},
+				Input68 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Transform3DOp.Rotate.X",
+					Default = 0,
+				},
+				Input69 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Transform3DOp.Rotate.Y",
+					Default = 25,
+				},
+				Input70 = InstanceInput {
+					SourceOp = "textThree",
+					Source = "Transform3DOp.Rotate.Z",
+					Default = 0,
+				},
+				TextFour = InstanceInput {
+					SourceOp = "textFour",
+					Source = "TextFour",
+					Page = "Controls",
+				},
+				Input106 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "StyledText",
+				},
+				Input104 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Font",
+					ControlGroup = 71,
+				},
+				Input105 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Style",
+					ControlGroup = 71,
+				},
+				Input103 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Size",
+					Default = 1,
+				},
+				Input107 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "ExtrusionDepth",
+					Default = 0.0477,
+				},
+				Input108 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "BevelDepth",
+					Default = 0.05,
+				},
+				Input109 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "BevelWidth",
+					Default = 0.025,
+				},
+				Input110 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "LineSpacing",
+					Default = 0.75,
+				},
+				Input111 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "CharacterSpacingClone",
+					Default = 1,
+				},
+				Input112 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "UseOneMaterial",
+					Default = 0,
+				},
+				Input113 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Red1",
+					Name = "Text Color",
+					ControlGroup = 79,
+					Default = 1,
+				},
+				Input114 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Green1",
+					Name = "Color",
+					ControlGroup = 79,
+					Default = 1,
+				},
+				Input115 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Blue1",
+					Name = "Color",
+					ControlGroup = 79,
+					Default = 1,
+				},
+				Input116 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Alpha1",
+					Name = "Color",
+					ControlGroup = 79,
+					Default = 1,
+				},
+				Input117 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "SpecularRed",
+					Name = "Specular Color",
+					ControlGroup = 80,
+					Default = 1,
+				},
+				Input118 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "SpecularGreen",
+					ControlGroup = 80,
+					Default = 1,
+				},
+				Input119 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "SpecularBlue",
+					ControlGroup = 80,
+					Default = 1,
+				},
+				Input120 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "SpecularIntensity",
+					Default = 1,
+				},
+				Input121 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "RedBevel",
+					Name = "Text Color",
+					ControlGroup = 82,
+					Default = 1,
+				},
+				Input122 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "GreenBevel",
+					Name = "Color",
+					ControlGroup = 82,
+					Default = 1,
+				},
+				Input123 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "BlueBevel",
+					Name = "Color",
+					ControlGroup = 82,
+					Default = 1,
+				},
+				Input124 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "AlphaBevel",
+					Name = "Color",
+					ControlGroup = 82,
+					Default = 1,
+				},
+				Input125 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "SpecularRedBevel",
+					Name = "Specular Color",
+					ControlGroup = 83,
+					Default = 0,
+				},
+				Input126 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "SpecularGreenBevel",
+					ControlGroup = 83,
+					Default = 1,
+				},
+				Input127 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "SpecularBlueBevel",
+					ControlGroup = 83,
+					Default = 1,
+				},
+				Input128 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "SpecularIntensityBevel",
+					Default = 1,
+				},
+				Input97 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Transform3DOp.Translate.X",
+					Default = -1.654,
+				},
+				Input98 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Transform3DOp.Translate.Y",
+					Default = -0.25,
+				},
+				Input99 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Transform3DOp.Translate.Z",
+					Default = -60,
+				},
+				Input100 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Transform3DOp.Rotate.X",
+					Default = 0,
+				},
+				Input101 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Transform3DOp.Rotate.Y",
+					Default = -25,
+				},
+				Input102 = InstanceInput {
+					SourceOp = "textFour",
+					Source = "Transform3DOp.Rotate.Z",
+					Default = 0,
+				},
+				TextFive = InstanceInput {
+					SourceOp = "textFive",
+					Source = "TextFive",
+					Page = "Controls",
+				},
+				Input138 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "StyledText",
+				},
+				Input136 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Font",
+					ControlGroup = 92,
+				},
+				Input137 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Style",
+					ControlGroup = 92,
+				},
+				Input135 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Size",
+					Default = 1,
+				},
+				Input139 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "ExtrusionDepth",
+					Default = 0.0477,
+				},
+				Input140 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "BevelDepth",
+					Default = 0.05,
+				},
+				Input141 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "BevelWidth",
+					Default = 0.025,
+				},
+				Input142 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "LineSpacing",
+					Default = 0.75,
+				},
+				Input143 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "CharacterSpacingClone",
+					Default = 1,
+				},
+				Input144 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "UseOneMaterial",
+					Default = 0,
+				},
+				Input145 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Red1",
+					Name = "Text Color",
+					ControlGroup = 100,
+					Default = 1,
+				},
+				Input146 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Green1",
+					Name = "Color",
+					ControlGroup = 100,
+					Default = 1,
+				},
+				Input147 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Blue1",
+					Name = "Color",
+					ControlGroup = 100,
+					Default = 1,
+				},
+				Input148 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Alpha1",
+					Name = "Color",
+					ControlGroup = 100,
+					Default = 1,
+				},
+				Input149 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "SpecularRed",
+					Name = "Specular Color",
+					ControlGroup = 101,
+					Default = 1,
+				},
+				Input150 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "SpecularGreen",
+					ControlGroup = 101,
+					Default = 1,
+				},
+				Input151 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "SpecularBlue",
+					ControlGroup = 101,
+					Default = 1,
+				},
+				Input152 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "SpecularIntensity",
+					Default = 1,
+				},
+				Input153 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "RedBevel",
+					Name = "Text Color",
+					ControlGroup = 103,
+					Default = 1,
+				},
+				Input154 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "GreenBevel",
+					Name = "Color",
+					ControlGroup = 103,
+					Default = 1,
+				},
+				Input155 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "BlueBevel",
+					Name = "Color",
+					ControlGroup = 103,
+					Default = 1,
+				},
+				Input156 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "AlphaBevel",
+					Name = "Color",
+					ControlGroup = 103,
+					Default = 1,
+				},
+				Input157 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "SpecularRedBevel",
+					Name = "Specular Color",
+					ControlGroup = 104,
+					Default = 0,
+				},
+				Input158 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "SpecularGreenBevel",
+					ControlGroup = 104,
+					Default = 1,
+				},
+				Input159 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "SpecularBlueBevel",
+					ControlGroup = 104,
+					Default = 1,
+				},
+				Input160 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "SpecularIntensityBevel",
+					Default = 1,
+				},
+				Input129 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Transform3DOp.Translate.X",
+					Default = -1.269,
+				},
+				Input130 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Transform3DOp.Translate.Y",
+					Default = -0.25,
+				},
+				Input131 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Transform3DOp.Translate.Z",
+					Default = -80,
+				},
+				Input132 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Transform3DOp.Rotate.X",
+					Default = 0,
+				},
+				Input133 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Transform3DOp.Rotate.Y",
+					Default = 25,
+				},
+				Input134 = InstanceInput {
+					SourceOp = "textFive",
+					Source = "Transform3DOp.Rotate.Z",
+					Default = 0,
+				},
+				MainLight = InstanceInput {
+					SourceOp = "SpotLight1",
+					Source = "MainLight",
+					Page = "Controls",
+				},
+				Input164 = InstanceInput {
+					SourceOp = "SpotLight1",
+					Source = "Red",
+					Name = "Color",
+					ControlGroup = 109,
+					Default = 1,
+				},
+				Input165 = InstanceInput {
+					SourceOp = "SpotLight1",
+					Source = "Green",
+					ControlGroup = 109,
+					Default = 1,
+				},
+				Input166 = InstanceInput {
+					SourceOp = "SpotLight1",
+					Source = "Blue",
+					ControlGroup = 109,
+					Default = 1,
+				},
+				Input167 = InstanceInput {
+					SourceOp = "SpotLight1",
+					Source = "Intensity",
+					Default = 1,
+				},
+				Input168 = InstanceInput {
+					SourceOp = "SpotLight1",
+					Source = "ConeAngle",
+					Default = 42.31,
+				},
+				Input169 = InstanceInput {
+					SourceOp = "SpotLight1",
+					Source = "PenumbraAngle",
+					Default = 11.37,
+				},
+				Input161 = InstanceInput {
+					SourceOp = "SpotLight1",
+					Source = "Transform3DOp.Translate.X",
+					Default = 4.272363,
+				},
+				Input162 = InstanceInput {
+					SourceOp = "SpotLight1",
+					Source = "Transform3DOp.Translate.Y",
+					Default = 6.67632,
+				},
+				Input163 = InstanceInput {
+					SourceOp = "SpotLight1",
+					Source = "Transform3DOp.Translate.Z",
+					Default = 7.307901,
+				},
+				RimLight = InstanceInput {
+					SourceOp = "PointLight1",
+					Source = "RimLight",
+					Page = "Controls",
+				},
+				Input173 = InstanceInput {
+					SourceOp = "PointLight1",
+					Source = "Red",
+					Name = "Color",
+					ControlGroup = 116,
+					Default = 1,
+				},
+				Input174 = InstanceInput {
+					SourceOp = "PointLight1",
+					Source = "Green",
+					ControlGroup = 116,
+					Default = 1,
+				},
+				Input175 = InstanceInput {
+					SourceOp = "PointLight1",
+					Source = "Blue",
+					ControlGroup = 116,
+					Default = 1,
+				},
+				Input176 = InstanceInput {
+					SourceOp = "PointLight1",
+					Source = "Intensity",
+					Default = 1,
+				},
+				Input170 = InstanceInput {
+					SourceOp = "PointLight1",
+					Source = "Transform3DOp.Translate.X",
+					Default = -0.5888479360788,
+				},
+				Input171 = InstanceInput {
+					SourceOp = "PointLight1",
+					Source = "Transform3DOp.Translate.Y",
+					Default = -9.096,
+				},
+				Input172 = InstanceInput {
+					SourceOp = "PointLight1",
+					Source = "Transform3DOp.Translate.Z",
+					Default = -7.711395,
+				},
+				Atmosphere = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Atmosphere",
+					Page = "Controls",
+				},
+				Input202 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Detail",
+					Name = "Noise Detail",
+					Default = 10,
+				},
+				Input203 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Contrast",
+					Name = "Noise Contrast",
+					Default = 5,
+				},
+				Input204 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Brightness",
+					Name = "Noise Brightness",
+					Default = -0.444,
+				},
+				Input205 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "LockXY",
+					Default = 1,
+				},
+				Input206 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "XScale",
+					Default = 0.94,
+				},
+				Input207 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "YScale",
+					Default = 2,
+				},
+				Input208 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Angle",
+					Default = 0,
+				},
+				Input209 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "Seethe",
+					Name = "Noise Seethe",
+					Default = 0.294,
+				},
+				Input210 = InstanceInput {
+					SourceOp = "FastNoise1",
+					Source = "SeetheRate",
+					Name = "Noise Seethe Rate",
+					Default = 0.038,
+				},
+				Input177 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "Type",
+				},
+				Input178 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "TopLeftRed",
+					Name = "Top Left",
+					ControlGroup = 119,
+					Default = 0.13632,
+				},
+				Input179 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "TopLeftGreen",
+					ControlGroup = 119,
+					Default = 0.1963928797399,
+				},
+				Input180 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "TopLeftBlue",
+					ControlGroup = 119,
+					Default = 0.213,
+				},
+				Input181 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "TopLeftAlpha",
+					ControlGroup = 119,
+					Default = 1,
+				},
+				Input182 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "TopRightRed",
+					Name = "Top Right",
+					ControlGroup = 120,
+					Default = 0.1836,
+				},
+				Input183 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "TopRightGreen",
+					ControlGroup = 120,
+					Default = 0.3268560108797,
+				},
+				Input184 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "TopRightBlue",
+					ControlGroup = 120,
+					Default = 0.34,
+				},
+				Input185 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "TopRightAlpha",
+					ControlGroup = 120,
+					Default = 1,
+				},
+				Input186 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "BottomLeftRed",
+					Name = "Bottom Left",
+					ControlGroup = 121,
+					Default = 0,
+				},
+				Input187 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "BottomLeftGreen",
+					ControlGroup = 121,
+					Default = 0.0157499998219,
+				},
+				Input188 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "BottomLeftBlue",
+					ControlGroup = 121,
+					Default = 0.027,
+				},
+				Input189 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "BottomLeftAlpha",
+					ControlGroup = 121,
+					Default = 1,
+				},
+				Input190 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "BottomRightRed",
+					Name = "Bottom Right",
+					ControlGroup = 122,
+					Default = 0.0548409098387,
+				},
+				Input191 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "BottomRightGreen",
+					ControlGroup = 122,
+					Default = 0.0952500027419,
+				},
+				Input192 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "BottomRightBlue",
+					ControlGroup = 122,
+					Default = 0.127,
+				},
+				Input193 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "BottomRightAlpha",
+					ControlGroup = 122,
+					Default = 1,
+				},
+				Input194 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "GradientType",
+				},
+				Input195 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "Start",
+					DefaultX = 0,
+					DefaultY = 0.5,
+				},
+				Input196 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "End",
+					DefaultX = 1,
+					DefaultY = 0.5,
+				},
+				Input197 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "Gradient",
+				},
+				Input198 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "GradientInterpolationMethod",
+				},
+				Input199 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "Offset",
+					Default = 0,
+				},
+				Input200 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "Repeat",
+				},
+				Input201 = InstanceInput {
+					SourceOp = "ColorGradientBG21",
+					Source = "SubPixel",
+				},
+				BlurControl = InstanceInput {
+					SourceOp = "Renderer3D1",
+					Source = "BlurControl",
+					Page = "Controls",
+				},
+				Input301 = InstanceInput {
+					SourceOp = "Renderer3D1",
+					Source = "MotionBlur",
+					Default = 1,
+				},
+				Input302 = InstanceInput {
+					SourceOp = "Renderer3D1",
+					Source = "Quality",
+					Default = 2,
+				},
+				Input303 = InstanceInput {
+					SourceOp = "Renderer3D1",
+					Source = "ShutterAngle",
+					Default = 180,
+				},
+				Input304 = InstanceInput {
+					SourceOp = "Renderer3D1",
+					Source = "CenterBias",
+					Default = 0,
+				},
+				Input305 = InstanceInput {
+					SourceOp = "Renderer3D1",
+					Source = "SampleSpread",
+					Default = 1,
+				}
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "output",
+					Source = "Output",
+				},
+				Output1 = InstanceOutput {
+					SourceOp = "Path1",
+					Source = "Heading",
+				}
+			},
+			ViewInfo = GroupInfo {
+				Pos = { 313.878, -206.119 },
+				Flags = {
+					AllowPan = false,
+					ConnectedSnap = true,
+					AutoSnap = true,
+					RemoveRouters = true
+				},
+				Size = { 731, 198.364, 365.5, 24.2424 },
+				Direction = "Horizontal",
+				PipeStyle = "Direct",
+				Scale = 1,
+				Offset = { -7.28553, 7.35912 }
+			},
+			Tools = ordered() {
+				textOne = Text3D {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Alignment = Input { Value = 1, },
+						["Transform3DOp.Translate.X"] = Input { Value = -2.269, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -0.77, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 25, },
+						SelectTransform = Input { Value = 2, },
+						LineSpacing = Input { Value = 0.75, },
+						Opacity1 = Input {
+							SourceOp = "textOneOpacity",
+							Source = "Value",
+						},
+						UseOneMaterial = Input { Value = 0, },
+						SpecularRedBevel = Input { Value = 0, },
+						StyledText = Input { Value = "A Cinematic Headline\nOn a Smokey Background", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustification = Input { Value = 3, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = -1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						Extrusion = Input { Value = 1, },
+						ExtrusionProfile = Input {
+							SourceOp = "textOneExtrusionProfile",
+							Source = "Value",
+						},
+						ExtrusionDepth = Input { Value = 0.0477, },
+						BevelDepth = Input { Value = 0.05, },
+						BevelWidth = Input { Value = 0.025, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -291.455, 8.75758 } },
+					UserControls = ordered() { TextOne = { LBLC_NumInputs = 32, LINKS_Name = "First Text Controls", LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", } }
+				},
+				textOneExtrusionProfile = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.0666666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+							[0.2] = { 1, LH = { 0.133333333333333, 0.666666666666667 }, RH = { 0.4, 1 }, Flags = { Linear = true } },
+							[0.8] = { 1, LH = { 0.6, 1 }, RH = { 0.866666666666667, 0.666666666666667 }, Flags = { Linear = true } },
+							[1] = { 0, LH = { 0.933333333333333, 0.333333333333333 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 192, Green = 128, Blue = 64 },
+					CtrlWShown = false,
+				},
+				textOneOpacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 2.24999999999999, 0 }, Flags = { Linear = true } },
+						[6.75] = { 1, LH = { 4.5, 1 } }
+					}
+				},
+				textTwo = Text3D {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Alignment = Input { Value = 1, },
+						["Transform3DOp.Translate.X"] = Input { Value = -1.499, },
+						["Transform3DOp.Translate.Y"] = Input { Value = -0.019, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -20, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = -25, },
+						SelectTransform = Input { Value = 2, },
+						LineSpacing = Input { Value = 0.75, },
+						Opacity1 = Input {
+							SourceOp = "textTwoOpacity",
+							Source = "Value",
+						},
+						UseOneMaterial = Input { Value = 0, },
+						SpecularRedBevel = Input { Value = 0, },
+						StyledText = Input { Value = "Second Title\nClosely Behind", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustification = Input { Value = 3, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = -1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						Extrusion = Input { Value = 1, },
+						ExtrusionProfile = Input {
+							SourceOp = "textTwoExtrusionProfile",
+							Source = "Value",
+						},
+						ExtrusionDepth = Input { Value = 0.0477, },
+						BevelDepth = Input { Value = 0.05, },
+						BevelWidth = Input { Value = 0.025, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -291.455, 41.7576 } },
+					UserControls = ordered() { TextTwo = { LBLC_NumInputs = 32, LINKS_Name = "Second Text Controls", LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", } }
+				},
+				textTwoExtrusionProfile = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.0666666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+							[0.2] = { 1, LH = { 0.133333333333333, 0.666666666666667 }, RH = { 0.4, 1 }, Flags = { Linear = true } },
+							[0.8] = { 1, LH = { 0.6, 1 }, RH = { 0.866666666666667, 0.666666666666667 }, Flags = { Linear = true } },
+							[1] = { 0, LH = { 0.933333333333333, 0.333333333333333 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 192, Green = 128, Blue = 64 },
+					CtrlWShown = false,
+				},
+				textTwoOpacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 7.5, 0 }, Flags = { Linear = true } },
+						[22.5] = { 0, LH = { 15, 0 }, RH = { 24.75, 0 }, Flags = { Linear = true } },
+						[29.25] = { 1, LH = { 27, 1 } }
+					}
+				},
+				textThree = Text3D {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Alignment = Input { Value = 1, },
+						["Transform3DOp.Translate.X"] = Input { Value = -1.404, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -40, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 25, },
+						SelectTransform = Input { Value = 2, },
+						LineSpacing = Input { Value = 0.75, },
+						Opacity1 = Input {
+							SourceOp = "textThreeOpacity",
+							Source = "Value",
+						},
+						UseOneMaterial = Input { Value = 0, },
+						SpecularRedBevel = Input { Value = 0, },
+						StyledText = Input { Value = "Third on One Line", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustification = Input { Value = 3, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = -1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						Extrusion = Input { Value = 1, },
+						ExtrusionProfile = Input {
+							SourceOp = "textThreeExtrusionProfile",
+							Source = "Value",
+						},
+						ExtrusionDepth = Input { Value = 0.0477, },
+						BevelDepth = Input { Value = 0.05, },
+						BevelWidth = Input { Value = 0.025, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -291.455, 74.7576 } },
+					UserControls = ordered() { TextThree = { LBLC_NumInputs = 32, LINKS_Name = "Third Text Controls", LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", } }
+				},
+				textThreeExtrusionProfile = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.0666666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+							[0.2] = { 1, LH = { 0.133333333333333, 0.666666666666667 }, RH = { 0.4, 1 }, Flags = { Linear = true } },
+							[0.8] = { 1, LH = { 0.6, 1 }, RH = { 0.866666666666667, 0.666666666666667 }, Flags = { Linear = true } },
+							[1] = { 0, LH = { 0.933333333333333, 0.333333333333333 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 192, Green = 128, Blue = 64 },
+					CtrlWShown = false,
+				},
+				textThreeOpacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[45] = { 0, RH = { 47.25, 0 }, Flags = { Linear = true } },
+						[51.75] = { 1, LH = { 49.5, 1 } }
+					}
+				},
+				textFour = Text3D {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Alignment = Input { Value = 1, },
+						["Transform3DOp.Translate.X"] = Input { Value = -1.654, },
+						["Transform3DOp.Translate.Y"] = Input { Value = -0.25, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -60, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = -25, },
+						SelectTransform = Input { Value = 2, },
+						LineSpacing = Input { Value = 0.75, },
+						Opacity1 = Input {
+							SourceOp = "textFourOpacity",
+							Source = "Value",
+						},
+						UseOneMaterial = Input { Value = 0, },
+						SpecularRedBevel = Input { Value = 0, },
+						StyledText = Input { Value = "Fourth Title\non Two Lines\n", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustification = Input { Value = 3, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = -1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						Extrusion = Input { Value = 1, },
+						ExtrusionProfile = Input {
+							SourceOp = "textFourExtrusionProfile",
+							Source = "Value",
+						},
+						ExtrusionDepth = Input { Value = 0.0477, },
+						BevelDepth = Input { Value = 0.05, },
+						BevelWidth = Input { Value = 0.025, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -291.455, 107.758 } },
+					UserControls = ordered() { TextFour = { LBLC_NumInputs = 32, LINKS_Name = "Fourth Text Controls", LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", } }
+				},
+				textFourExtrusionProfile = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.0666666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+							[0.2] = { 1, LH = { 0.133333333333333, 0.666666666666667 }, RH = { 0.4, 1 }, Flags = { Linear = true } },
+							[0.8] = { 1, LH = { 0.6, 1 }, RH = { 0.866666666666667, 0.666666666666667 }, Flags = { Linear = true } },
+							[1] = { 0, LH = { 0.933333333333333, 0.333333333333333 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 192, Green = 128, Blue = 64 },
+					CtrlWShown = false,
+				},
+				textFourOpacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[67.5] = { 0, RH = { 69.75, 0 }, Flags = { Linear = true } },
+						[74.25] = { 1, LH = { 72, 1 } }
+					}
+				},
+				textFive = Text3D {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Alignment = Input { Value = 1, },
+						["Transform3DOp.Translate.X"] = Input { Value = -1.269, },
+						["Transform3DOp.Translate.Y"] = Input { Value = -0.25, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -80, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 25, },
+						SelectTransform = Input { Value = 2, },
+						LineSpacing = Input { Value = 0.75, },
+						Opacity1 = Input {
+							SourceOp = "textFiveOpacity",
+							Source = "Value",
+						},
+						UseOneMaterial = Input { Value = 0, },
+						SpecularRedBevel = Input { Value = 0, },
+						StyledText = Input { Value = "Final Title\nEnds the Intro\n", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustification = Input { Value = 3, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalLeftCenterRight = Input { Value = -1, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						Extrusion = Input { Value = 1, },
+						ExtrusionProfile = Input {
+							SourceOp = "textFiveExtrusionProfile",
+							Source = "Value",
+						},
+						ExtrusionDepth = Input { Value = 0.0477, },
+						BevelDepth = Input { Value = 0.05, },
+						BevelWidth = Input { Value = 0.025, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -291.455, 140.758 } },
+					UserControls = ordered() { TextFive = { LBLC_NumInputs = 32, LINKS_Name = "Fifth Text Controls", LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", } }
+				},
+				textFiveExtrusionProfile = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.0666666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+							[0.2] = { 1, LH = { 0.133333333333333, 0.666666666666667 }, RH = { 0.4, 1 }, Flags = { Linear = true } },
+							[0.8] = { 1, LH = { 0.6, 1 }, RH = { 0.866666666666667, 0.666666666666667 }, Flags = { Linear = true } },
+							[1] = { 0, LH = { 0.933333333333333, 0.333333333333333 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 192, Green = 128, Blue = 64 },
+					CtrlWShown = false,
+				},
+				textFiveOpacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[90] = { 0, RH = { 92.25, 0 }, Flags = { Linear = true } },
+						[96.75] = { 1, LH = { 94.5, 1 } }
+					}
+				},
+				textElements = Merge3D {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						["Transform3DOp.Translate.Y"] = Input { Value = 0.038, },
+						["Transform3DOp.Translate.Z"] = Input {
+							SourceOp = "textElementsZOffset",
+							Source = "Value",
+						},
+						SceneInput1 = Input {
+							SourceOp = "textOne",
+							Source = "Output",
+						},
+						SceneInput2 = Input {
+							SourceOp = "textTwo",
+							Source = "Output",
+						},
+						SceneInput3 = Input {
+							SourceOp = "textThree",
+							Source = "Output",
+						},
+						SceneInput5 = Input {
+							SourceOp = "textFive",
+							Source = "Output",
+						},
+						SceneInput4 = Input {
+							SourceOp = "textFour",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -181.455, 36.246 } },
+				},
+				textElementsZOffset = BezierSpline {
+					SplineColor = { Red = 254, Green = 56, Blue = 46 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { -10.9691564064949, RH = { 50, 21.7838957290034 }, Flags = { Linear = true } },
+						[150] = { 87.29, LH = { 100, 54.5369478645017 }, Flags = { Linear = true } }
+					}
+				},
+				SpotLight1 = LightSpot {
+					CtrlWShown = false,
+					Inputs = {
+						["Transform3DOp.Translate.X"] = Input { Value = 4.272363, },
+						["Transform3DOp.Translate.Y"] = Input { Value = 6.67632, },
+						["Transform3DOp.Translate.Z"] = Input { Value = 7.307901, },
+						["Transform3DOp.UseTarget"] = Input { Value = 1, },
+						ConeAngle = Input { Value = 42.31, },
+						PenumbraAngle = Input { Value = 11.37, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -24.7032, -0.845508 } },
+					UserControls = ordered() { MainLight = { LBLC_NumInputs = 9, LINKS_Name = "Main Light Controls", LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", } }
+				},
+				PointLight1 = LightPoint {
+					CtrlWShown = false,
+					Inputs = {
+						["Transform3DOp.Translate.X"] = Input { Value = -0.5888479360788, },
+						["Transform3DOp.Translate.Y"] = Input { Value = -9.096, },
+						["Transform3DOp.Translate.Z"] = Input { Value = -7.711395, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -24.7893, 72.9702 } },
+					UserControls = ordered() { RimLight = { LBLC_NumInputs = 7, LINKS_Name = "Rim Light Controls", LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", } }
+				},
+				ColorGradientBG21 = Background {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						GlobalOut = Input { Value = 96, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Type = Input { Value = FuID { "Corner" }, },
+						TopLeftRed = Input { Value = 0.13632, },
+						TopLeftGreen = Input { Value = 0.1963928797399, },
+						TopLeftBlue = Input { Value = 0.213, },
+						TopRightRed = Input { Value = 0.1836, },
+						TopRightGreen = Input { Value = 0.3268560108797, },
+						TopRightBlue = Input { Value = 0.34, },
+						BottomLeftGreen = Input { Value = 0.0157499998219, },
+						BottomLeftBlue = Input { Value = 0.027, },
+						BottomRightRed = Input { Value = 0.0548409098387, },
+						BottomRightGreen = Input { Value = 0.0952500027419, },
+						BottomRightBlue = Input { Value = 0.127, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 189.618, 114.135 } },
+				},
+				FastNoise1 = FastNoise {
+					CtrlWShown = false,
+					Inputs = {
+						GlobalOut = Input { Value = 96, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						Depth = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input {
+							SourceOp = "Path1",
+							Source = "Position",
+						},
+						Detail = Input { Value = 10, },
+						Contrast = Input { Value = 5, },
+						Brightness = Input { Value = -0.444, },
+						XScale = Input { Value = 0.94, },
+						Seethe = Input { Value = 0.294, },
+						SeetheRate = Input { Value = 0.038, },
+						Color2Red = Input { Value = 0.387, },
+						Color2Green = Input { Value = 0.387, },
+						Color2Blue = Input { Value = 0.387, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 302.667, 33.9223 } },
+					UserControls = ordered() { Atmosphere = { LBLC_NumInputs = 33, LINKS_Name = "Background Atmosphere Controls", LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", } }
+				},
+				Path1 = PolyPath {
+					DrawMode = "InsertAndModify",
+					CtrlWZoom = false,
+					Inputs = {
+						Displacement = Input {
+							SourceOp = "Path1Displacement",
+							Source = "Value",
+						},
+						PolyLine = Input {
+							Value = Polyline {
+								Points = {
+									{ Linear = true, LockY = true, X = -0.5, Y = -0.5, RX = 0, RY = 1.66666666666667 },
+									{ Linear = true, LockY = true, X = -0.5, Y = 4.5, LX = 0, LY = -1.66666666666667 }
+								}
+							},
+						},
+					},
+				},
+				Path1Displacement = BezierSpline {
+					SplineColor = { Red = 255, Green = 0, Blue = 255 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 50, 0.333333333333333 }, Flags = { Linear = true, LockedY = true } },
+						[150] = { 1, LH = { 100, 0.666666666666667 }, Flags = { Linear = true, LockedY = true } }
+					}
+				},
+				Camera3D1 = Camera3D {
+					CtrlWShown = false,
+					Inputs = {
+						["Transform3DOp.Translate.Z"] = Input { Value = 5.74572, },
+						["Transform3DOp.UseTarget"] = Input { Value = 1, },
+						AoV = Input { Value = 37.7178320985691, },
+						FLength = Input { Value = 17.39, },
+						["Stereo.Mode"] = Input { Value = FuID { "Mono" }, },
+						FilmBack = Input { Value = 1, },
+						FilmGate = Input { Value = FuID { "BMD_URSA_4K_16x9" }, },
+						ApertureW = Input { Value = 0.831496062992126, },
+						ApertureH = Input { Value = 0.467716535433071, },
+						ControlVis = Input { Value = 1, },
+						PlaneOfFocusVis = Input { Value = 1, },
+						["SurfacePlaneInputs.ObjectID.ObjectID"] = Input { Value = 5, },
+						["MtlStdInputs.MaterialID"] = Input { Value = 5, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -125.22, 100.979 } },
+				},
+				Merge3D1 = Merge3D {
+					CtrlWShown = false,
+					Inputs = {
+						SceneInput1 = Input {
+							SourceOp = "textElements",
+							Source = "Output",
+						},
+						SceneInput2 = Input {
+							SourceOp = "SpotLight1",
+							Source = "Output",
+						},
+						SceneInput3 = Input {
+							SourceOp = "Camera3D1",
+							Source = "Output",
+						},
+						SceneInput4 = Input {
+							SourceOp = "PointLight1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -45.8763, 36.246 } },
+				},
+				Renderer3D1 = Renderer3D {
+					CustomData = { ToolVersion = 2, },
+					Inputs = {
+						["RendererSoftware.ShadowsEnabled"] = Input { Value = 1, },
+						["RendererSoftware.LightingEnabled"] = Input { Value = 1, },
+						GlobalOut = Input { Value = 96, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						Depth = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						SceneInput = Input {
+							SourceOp = "KeyframeStretcher1",
+							Source = "Result",
+						},
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.AntiAliasing.Channels.RGBA.HighQuality.Enable"] = Input { Value = 1, },
+						["RendererOpenGL.AntiAliasing.Presets.Color.Supersampling.HighQuality.RateX"] = Input { Value = 3, },
+						["RendererOpenGL.AntiAliasing.Presets.Color.Supersampling.HighQuality.RateY"] = Input { Value = 8, },
+						["RendererOpenGL.AntiAliasing.Presets.Color.Multisampling.LowQuality.SampleCount"] = Input { Value = 2, },
+						["RendererOpenGL.AntiAliasing.Presets.Color.Multisampling.HighQuality.SampleCount"] = Input { Value = 3, },
+						["RendererOpenGL.AntiAliasing.Presets.Aux.Supersampling.HighQuality.RateX"] = Input { Value = 8, },
+						["RendererOpenGL.AntiAliasing.Presets.Aux.Supersampling.HighQuality.RateY"] = Input { Value = 8, },
+						["RendererOpenGL.AntiAliasing.Presets.Aux.Multisampling.LowQuality.SampleCount"] = Input { Value = 0, },
+						["RendererOpenGL.AntiAliasing.Presets.Aux.Multisampling.HighQuality.SampleCount"] = Input { Value = 0, },
+						["RendererOpenGL.AccumQuality"] = Input { Value = 2, },
+						["RendererOpenGL.LightingEnabled"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 189.618, 36.246 } },
+					UserControls = ordered() { BlurControl = { LBLC_NumInputs = 5, LINKS_Name = "Motion Blur Controls", LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", } },
+					SubInputsData = {
+						RendererOpenGL = {
+							Version = 1
+						}
+					}
+				},
+				Merge1 = Merge {
+					CtrlWShown = false,
+					Inputs = {
+						Background = Input {
+							SourceOp = "ColorGradientBG21",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Renderer3D1",
+							Source = "Output",
+						},
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 189.618, 73.5454 } },
+				},
+				output = Merge {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Background1",
+							Source = "Output",
+						},
+						Blend = Input { Value = 0.3, },
+						Background = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "FastNoise1",
+							Source = "Output",
+						},
+						ApplyMode = Input { Value = FuID { "Screen" }, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 302.667, 73.5454 } },
+				},
+				Background1 = Background {
+					CtrlWShown = false,
+					Inputs = {
+						GlobalOut = Input { Value = 96, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Type = Input { Value = FuID { "Gradient" }, },
+						Start = Input { Value = { 0, 0 }, },
+						End = Input { Value = { 0, 1 }, },
+						Gradient = Input {
+							Value = Gradient {
+								Colors = {
+									[0.147651006711409] = { 0, 0, 0, 0 },
+									[0.614093959731544] = { 1, 1, 1, 1 }
+								}
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 302.667, 111.049 } },
+				},
+				KeyframeStretcher1 = KeyStretcher {
+					CtrlWShown = false,
+					Inputs = {
+						Keyframes = Input {
+							SourceOp = "Merge3D1",
+							Source = "Output",
+						},
+						SourceEnd = Input { Value = 150, },
+						StretchStart = Input { Value = 0, },
+						StretchEnd = Input { Value = 150, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 75.0821, 36.246 } },
+				}
+			},
+		}
+	}
+}

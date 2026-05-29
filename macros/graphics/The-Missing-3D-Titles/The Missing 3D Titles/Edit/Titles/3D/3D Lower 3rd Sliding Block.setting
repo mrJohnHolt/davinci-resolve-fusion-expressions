@@ -1,0 +1,483 @@
+{
+	Tools = ordered() {
+		ThreeDLowerThirdSlidingBlock = GroupOperator {
+			Inputs = ordered() {
+				MainText = InstanceInput {
+					SourceOp = "Text1",
+					Source = "MainText",
+					Page = "Controls",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "StyledText",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Size",
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterSpacingClone",
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Red1",
+					Name = "Main Text Color",
+					ControlGroup = 5,
+					Default = 1.5,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Green1",
+					Name = "Color",
+					ControlGroup = 5,
+					Default = 1.5,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Blue1",
+					Name = "Color",
+					ControlGroup = 5,
+					Default = 1.5,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Alpha1",
+					Name = "Color",
+					ControlGroup = 5,
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SpecularRed",
+					Name = "Specular Color",
+					ControlGroup = 6,
+					Default = 1,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SpecularGreen",
+					ControlGroup = 6,
+					Default = 1,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SpecularBlue",
+					ControlGroup = 6,
+					Default = 1,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SpecularIntensity",
+					Default = 1,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SpecularExponent",
+					Default = 100,
+				},
+				MainLight = InstanceInput {
+					SourceOp = "mainLight",
+					Source = "MainLight",
+					Page = "Controls",
+				},
+				Input15 = InstanceInput {
+					SourceOp = "mainLight",
+					Source = "Enabled",
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "mainLight",
+					Source = "Red",
+					Name = "Color",
+					ControlGroup = 10,
+					Default = 0.37,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "mainLight",
+					Source = "Green",
+					ControlGroup = 10,
+					Default = 0.7210669626407,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "mainLight",
+					Source = "Blue",
+					ControlGroup = 10,
+					Default = 1,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "mainLight",
+					Source = "Intensity",
+					Default = 1.718,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "mainLight",
+					Source = "ConeAngle",
+					Default = 23.85,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "mainLight",
+					Source = "PenumbraAngle",
+					Default = 20,
+				}
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "output",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo {
+				Pos = { 551.047, -104.679 },
+				Flags = {
+					AllowPan = false,
+					ConnectedSnap = true,
+					AutoSnap = true,
+					RemoveRouters = true
+				},
+				Size = { 628.686, 204.712, 255.5, 24.2424 },
+				Direction = "Horizontal",
+				PipeStyle = "Direct",
+				Scale = 1,
+				Offset = { 27.3885, 1.96684 }
+			},
+			Tools = ordered() {
+				mainLight = LightSpot {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						["Transform3DOp.Translate.X"] = Input { Value = 10.83293, },
+						["Transform3DOp.Translate.Y"] = Input { Value = 8.917347, },
+						["Transform3DOp.Translate.Z"] = Input { Value = 8.962311, },
+						["Transform3DOp.UseTarget"] = Input { Value = 1, },
+						["Transform3DOp.Target.X"] = Input { Value = 4.14258, },
+						["Transform3DOp.Target.Z"] = Input { Value = -0.838446793155, },
+						Red = Input { Value = 0.37, },
+						Green = Input { Value = 0.7210669626407, },
+						Intensity = Input { Value = 1.718, },
+						ConeAngle = Input { Value = 23.85, },
+						PenumbraAngle = Input { Value = 20, },
+						["ShadowLightInputs3D.Nest"] = Input { Value = 1, },
+						["ShadowLightInputs3D.SoftnessType"] = Input { Value = FuID { "Constant" }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 57.8998, 89.5498 } },
+					UserControls = ordered() { 
+						MainLight = {
+							LBLC_NumInputs = 7,
+							INPID_InputControl = "LabelControl",
+							LBLC_DropDownButton = true,
+							LINKS_Name = "Main Light Controls",
+						}
+					}
+				},
+				sideBlock = Shape3D {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						["SurfacePlaneInputs.ObjectID.ObjectID"] = Input { Value = 6, },
+						["Transform3DOp.Translate.X"] = Input {
+							SourceOp = "sideBlockXOffset",
+							Source = "Value",
+						},
+						["Transform3DOp.ScaleLock"] = Input { Value = 0, },
+						["Transform3DOp.Scale.X"] = Input { Value = 1.25, },
+						["Transform3DOp.Scale.Y"] = Input { Value = 2.1, },
+						["Transform3DOp.Scale.Z"] = Input { Value = 0.5, },
+						Shape = Input { Value = FuID { "SurfaceCubeInputs" }, },
+						["MtlStdInputs.Diffuse.Color.Red"] = Input { Value = 0.413, },
+						["MtlStdInputs.Diffuse.Color.Green"] = Input { Value = 0.413, },
+						["MtlStdInputs.Diffuse.Color.Blue"] = Input { Value = 0.413, },
+						["MtlStdInputs.Diffuse.Opacity"] = Input {
+							SourceOp = "sideBlockOpacity",
+							Source = "Value",
+						},
+						["MtlStdInputs.MaterialID"] = Input { Value = 4, },
+						["SurfaceCubeInputs.ObjectID.ObjectID"] = Input { Value = 7, }
+					},
+					ViewInfo = OperatorInfo { Pos = { -193, 41.2576 } },
+				},
+				sideBlockXOffset = BezierSpline {
+					SplineColor = { Red = 250, Green = 59, Blue = 49 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[10] = { -6, RH = { 14, -2.53418962534343 }, Flags = { Linear = true } },
+						[22] = { 4.39743112396972, LH = { 13.2, 4.39743112396972 }, RH = { 61.3333333333334, 4.39743112396972 } },
+						[140] = { 4.39743112396972, LH = { 100.666666666667, 4.39743112396972 }, RH = { 143.333333333333, 4.39743112396972 } },
+						[150] = { -6, LH = { 146.666666666667, -2.53418962534343 } }
+					}
+				},
+				sideBlockOpacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[140] = { 0.603, RH = { 143.333333333333, 0.402 }, Flags = { Linear = true } },
+						[150] = { 0, LH = { 146.666666666667, 0.201 }, Flags = { Linear = true } }
+					}
+				},
+				Merge3D1_1 = Merge3D {
+					CtrlWShown = false,
+					Inputs = {
+						["Transform3DOp.Translate.X"] = Input { Value = 2.153, },
+						["Transform3DOp.Translate.Y"] = Input { Value = 0.097, },
+						["Transform3DOp.Rotate.X"] = Input {
+							SourceOp = "Merge3D1_1XRotation",
+							Source = "Value",
+						},
+						["Transform3DOp.Rotate.Y"] = Input { Value = 13.8, },
+						["Transform3DOp.Rotate.Z"] = Input { Value = -6.9, },
+						["Transform3DOp.Scale.X"] = Input { Value = 0.678, },
+						PassThroughLights = Input { Value = 1, },
+						SceneInput1 = Input {
+							SourceOp = "sideBlock",
+							Source = "Output",
+						},
+						SceneInput2 = Input {
+							SourceOp = "backingPlane_2",
+							Source = "Output",
+						},
+						SceneInput3 = Input {
+							SourceOp = "ImagePlane3D1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -83, 41.2576 } },
+				},
+				Merge3D1_1XRotation = BezierSpline {
+					SplineColor = { Red = 255, Green = 128, Blue = 128 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { -265.423492491888, RH = { 1.75214575782384, -188.91312773358 }, Flags = { Linear = true } },
+						[15] = { -51.9306166852195, LH = { 5.2, -51.9306166852195 }, RH = { 56.6666666666667, -51.9306166852195 } },
+						[140] = { -37.0324630568917, LH = { 98.3333333333333, -37.0324630568915 }, RH = { 145.8, -37.0324630568917 } },
+						[150] = { 191.358566378104, LH = { 148.039841134668, 113.528564917286 } }
+					}
+				},
+				backingPlane_2 = Shape3D {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						["SurfacePlaneInputs.ObjectID.ObjectID"] = Input { Value = 6, },
+						["Transform3DOp.ScaleLock"] = Input { Value = 0, },
+						["Transform3DOp.Scale.X"] = Input { Value = 10, },
+						["Transform3DOp.Scale.Y"] = Input { Value = 2, },
+						["Transform3DOp.Scale.Z"] = Input { Value = 0.15, },
+						Shape = Input { Value = FuID { "SurfaceCubeInputs" }, },
+						["MtlStdInputs.Diffuse.Color.Red"] = Input { Value = 0.65, },
+						["MtlStdInputs.Diffuse.Color.Green"] = Input { Value = 0.65, },
+						["MtlStdInputs.Diffuse.Color.Blue"] = Input { Value = 0.65, },
+						["MtlStdInputs.Diffuse.Opacity"] = Input {
+							SourceOp = "backingPlane_2Opacity",
+							Source = "Value",
+						},
+						["MtlStdInputs.MaterialID"] = Input { Value = 4, },
+						["SurfaceCubeInputs.ObjectID.ObjectID"] = Input { Value = 7, }
+					},
+					ViewInfo = OperatorInfo { Pos = { -61.3648, -1.46561 } },
+				},
+				backingPlane_2Opacity = BezierSpline {
+					SplineColor = { Red = 179, Green = 28, Blue = 244 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 0, RH = { 2.66666666666667, 0.133333333333333 }, Flags = { Linear = true } },
+						[8] = { 0.4, LH = { 5.33333333333333, 0.266666666666667 }, RH = { 52, 0.4 }, Flags = { Linear = true } },
+						[140] = { 0.4, LH = { 96, 0.4 }, RH = { 143.333333333333, 0.266666666666667 }, Flags = { Linear = true } },
+						[150] = { 0, LH = { 146.666666666667, 0.133333333333333 }, Flags = { Linear = true } }
+					}
+				},
+				sceneMerge = Merge3D {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						SceneInput1 = Input {
+							SourceOp = "mainCam",
+							Source = "Output",
+						},
+						SceneInput2 = Input {
+							SourceOp = "Merge3D1_1",
+							Source = "Output",
+						},
+						SceneInput4 = Input {
+							SourceOp = "mainLight",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 36.5661, 41.2576 } },
+				},
+				mainCam = Camera3D {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						["Transform3DOp.Translate.X"] = Input { Value = 4.298428, },
+						["Transform3DOp.Translate.Y"] = Input { Value = 6.19229, },
+						["Transform3DOp.Translate.Z"] = Input { Value = 11.10893, },
+						["Transform3DOp.Rotate.X"] = Input { Value = 8.799943, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = -14.80003, },
+						["Transform3DOp.UseTarget"] = Input { Value = 1, },
+						["Transform3DOp.Target.X"] = Input { Value = 3.835774, },
+						["Transform3DOp.Target.Y"] = Input { Value = 1.603708, },
+						AoV = Input { Value = 44.9999872574146, },
+						FLength = Input { Value = 18.21235, },
+						["Stereo.Mode"] = Input { Value = FuID { "Mono" }, },
+						FilmGate = Input { Value = FuID { "BMD_URSA_4K_16x9" }, },
+						["SurfacePlaneInputs.ObjectID.ObjectID"] = Input { Value = 1, },
+						["MtlStdInputs.MaterialID"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 59.0314, -0.941321 } },
+				},
+				output = Renderer3D {
+					NameSet = true,
+					CustomData = { ToolVersion = 2, },
+					Inputs = {
+						["RendererSoftware.ShadowsEnabled"] = Input { Value = 1, },
+						["RendererSoftware.LightingEnabled"] = Input { Value = 1, },
+						GlobalOut = Input { Value = 155, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						Depth = Input { Value = 1, },
+						["Gamut.ColorSpaceNest"] = Input { Value = 0, },
+						["Gamut.GammaSpaceNest"] = Input { Value = 0, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						SceneInput = Input {
+							SourceOp = "KeyframeStretcher1",
+							Source = "Result",
+						},
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.AntiAliasing.Channels.RGBA.HighQuality.Enable"] = Input { Value = 1, },
+						["RendererOpenGL.AntiAliasing.Presets.Color.Supersampling.HighQuality.RateX"] = Input { Value = 3, },
+						["RendererOpenGL.AntiAliasing.Presets.Color.Supersampling.HighQuality.RateY"] = Input { Value = 8, },
+						["RendererOpenGL.AntiAliasing.Presets.Color.Multisampling.LowQuality.SampleCount"] = Input { Value = 2, },
+						["RendererOpenGL.AntiAliasing.Presets.Color.Multisampling.HighQuality.SampleCount"] = Input { Value = 3, },
+						["RendererOpenGL.AntiAliasing.Presets.Aux.Supersampling.HighQuality.RateX"] = Input { Value = 8, },
+						["RendererOpenGL.AntiAliasing.Presets.Aux.Supersampling.HighQuality.RateY"] = Input { Value = 8, },
+						["RendererOpenGL.AntiAliasing.Presets.Aux.Multisampling.LowQuality.SampleCount"] = Input { Value = 0, },
+						["RendererOpenGL.AntiAliasing.Presets.Aux.Multisampling.HighQuality.SampleCount"] = Input { Value = 0, },
+						["RendererOpenGL.AccumQuality"] = Input { Value = 2, },
+						["RendererOpenGL.LightingEnabled"] = Input { Value = 1, },
+						["RendererOpenGL.TransparencySorting"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 270.403, 41.2576 } },
+					SubInputsData = {
+						RendererOpenGL = {
+							Version = 1
+						}
+					}
+				},
+				Text1 = TextPlus {
+					ExtentSet = true,
+					CtrlWShown = false,
+					Inputs = {
+						GlobalOut = Input { Value = 10000, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						Depth = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						SelectTransform = Input { Value = 2, },
+						LineSpacing = Input { Value = 0.786, },
+						Red1 = Input { Value = 1.5, },
+						Green1 = Input { Value = 1.5, },
+						Blue1 = Input { Value = 1.5, },
+						ShadingMappingLevel1 = Input { Value = 1, },
+						StyledText = Input { Value = "Two Lines here,\nor Just One", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.189, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						AdvancedFontControls = Input { Value = 1, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -197.225, 132.761 } },
+					UserControls = ordered() {
+						MainText = {
+							LBLC_NumInputs = 8,
+							INPID_InputControl = "LabelControl",
+							LBLC_DropDownButton = true,
+							LINKS_Name = "Main Text Controls",
+						}
+					},
+				},
+				Shadow1_1 = Shadow {
+					CtrlWShown = false,
+					Inputs = {
+						ShadowOffset = Input { Value = { 0.488461360159473, 0.481883208255159 }, },
+						Alpha = Input { Value = 0.7, },
+						Input = Input {
+							SourceOp = "Text1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -83, 132.761 } },
+				},
+				ImagePlane3D1 = ImagePlane3D {
+					CtrlWShown = false,
+					Inputs = {
+						["Transform3DOp.Translate.X"] = Input { Value = 0.363007241953679, },
+						["Transform3DOp.Translate.Y"] = Input { Value = 0.0576961972248267, },
+						["Transform3DOp.Translate.Z"] = Input { Value = 0.188460296259581, },
+						["Transform3DOp.Scale.X"] = Input { Value = 5.388, },
+						["SurfacePlaneInputs.SubdivisionWidth"] = Input { Value = 1, },
+						["SurfacePlaneInputs.ObjectID.ObjectID"] = Input { Value = 2, },
+						MaterialInput = Input {
+							SourceOp = "Shadow1_1",
+							Source = "Output",
+						},
+						["MtlStdInputs.Diffuse.Opacity"] = Input {
+							SourceOp = "ImagePlane3D1Opacity",
+							Source = "Value",
+						},
+						["MtlStdInputs.MaterialID"] = Input { Value = 2, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -83, 89.4911 } },
+				},
+				KeyframeStretcher1 = KeyStretcher {
+					CtrlWShown = false,
+					Inputs = {
+						Keyframes = Input {
+							SourceOp = "sceneMerge",
+							Source = "Output",
+						},
+						SourceEnd = Input { Value = 150, },
+						StretchStart = Input { Value = 30, },
+						StretchEnd = Input { Value = 135, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 154.347, 41.2576 } },
+				}
+			},
+		},
+		ImagePlane3D1Opacity = BezierSpline {
+			SplineColor = { Red = 179, Green = 28, Blue = 244 },
+			CtrlWShown = false,
+			NameSet = true,
+			KeyFrames = {
+				[20] = { 0, RH = { 23.3333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+				[30] = { 1, LH = { 26.6666666666667, 1 }, RH = { 64.9999999999999, 1 } },
+				[135] = { 1, LH = { 100, 1 }, RH = { 139.333333333333, 1 } },
+				[148] = { 0, LH = { 143.666666666667, 0.433333333333333 } }
+			}
+		}
+	}
+}

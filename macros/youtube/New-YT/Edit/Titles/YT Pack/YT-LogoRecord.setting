@@ -1,0 +1,1007 @@
+{
+	Tools = ordered() {
+		YTLogoRecord01 = GroupOperator {
+			Inputs = ordered() {
+				-- label instance
+			TLText = InstanceInput {
+				SourceOp = "TLText",
+				Source = "TLText",
+			},
+		-- end of label instance
+				Input1 = InstanceInput {
+					SourceOp = "TLText",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "TLText",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "TLText",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "TLText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "TLText",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "TLText",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "TLText",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "TLText",
+					Source = "Size",
+					Default = 0.0512,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "TLText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "TLText",
+					Source = "Center",
+				},
+				-- label instance
+			TRText = InstanceInput {
+				SourceOp = "TRText",
+				Source = "TRText",
+			},
+		-- end of label instance
+				Input11 = InstanceInput {
+					SourceOp = "TRText",
+					Source = "StyledText",
+				},
+				Input12 = InstanceInput {
+					SourceOp = "TRText",
+					Source = "Font",
+					ControlGroup = 8,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "TRText",
+					Source = "Style",
+					ControlGroup = 8,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "TRText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "TRText",
+					Source = "Green1Clone",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "TRText",
+					Source = "Blue1Clone",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "TRText",
+					Source = "Alpha1Clone",
+					ControlGroup = 9,
+					Default = 1,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "TRText",
+					Source = "Size",
+					Default = 0.0512,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "TRText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "TRText",
+					Source = "Center",
+				},
+				-- label instance
+			BRText = InstanceInput {
+				SourceOp = "BRText",
+				Source = "BRText",
+			},
+		-- end of label instance
+				Input21 = InstanceInput {
+					SourceOp = "BRText",
+					Source = "StyledText",
+				},
+				Input22 = InstanceInput {
+					SourceOp = "BRText",
+					Source = "Font",
+					ControlGroup = 14,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "BRText",
+					Source = "Style",
+					ControlGroup = 14,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "BRText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "BRText",
+					Source = "Green1Clone",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "BRText",
+					Source = "Blue1Clone",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "BRText",
+					Source = "Alpha1Clone",
+					ControlGroup = 15,
+					Default = 1,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "BRText",
+					Source = "Size",
+					Default = 0.0512,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "BRText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "BRText",
+					Source = "Center",
+				},
+				-- label instance
+			BLText = InstanceInput {
+				SourceOp = "BLText",
+				Source = "BLText",
+			},
+		-- end of label instance
+				
+				Input32 = InstanceInput {
+					SourceOp = "BLText",
+					Source = "Font",
+					ControlGroup = 20,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "BLText",
+					Source = "Style",
+					ControlGroup = 20,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "BLText",
+					Source = "Red1Clone",
+					Name = "Color",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "BLText",
+					Source = "Green1Clone",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "BLText",
+					Source = "Blue1Clone",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "BLText",
+					Source = "Alpha1Clone",
+					ControlGroup = 21,
+					Default = 1,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "BLText",
+					Source = "Size",
+					Default = 0.0512,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "BLText",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "BLText",
+					Source = "Center",
+				},
+				-- label instance
+			LED = InstanceInput {
+				SourceOp = "LED",
+				Source = "LED",
+			},
+		-- end of label instance
+				Input41 = InstanceInput {
+					SourceOp = "LED",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 25,
+					Default = 0.032,
+				},
+				Input42 = InstanceInput {
+					SourceOp = "LED",
+					Source = "TopLeftGreen",
+					ControlGroup = 25,
+					Default = 1,
+				},
+				Input43 = InstanceInput {
+					SourceOp = "LED",
+					Source = "TopLeftBlue",
+					ControlGroup = 25,
+					Default = 0,
+				},
+				Input44 = InstanceInput {
+					SourceOp = "LED",
+					Source = "TopLeftAlpha",
+					ControlGroup = 25,
+					Default = 1,
+				},
+				-- label instance
+			LineColor = InstanceInput {
+				SourceOp = "LineColor",
+				Source = "LineColor",
+			},
+		-- end of label instance
+				Input45 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftRed",
+					Name = "Color",
+					ControlGroup = 26,
+					Default = 1,
+				},
+				Input46 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftGreen",
+					ControlGroup = 26,
+					Default = 1,
+				},
+				Input47 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftBlue",
+					ControlGroup = 26,
+					Default = 1,
+				},
+				Input48 = InstanceInput {
+					SourceOp = "LineColor",
+					Source = "TopLeftAlpha",
+					ControlGroup = 26,
+					Default = 1,
+				},
+				-- label instance
+			LogoLoader = InstanceInput {
+				SourceOp = "Loader1",
+				Source = "LogoLoader",
+			},
+		-- end of label instance
+				Input49 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Clip",
+					Name = "Filename",
+				},
+				Input50 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "ProxyFilename",
+				},
+				Input51 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "ClipTimeStart",
+					Name = "In",
+					ControlGroup = 29,
+					Default = 0,
+				},
+				Input52 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "ClipTimeEnd",
+					Name = "Out",
+					ControlGroup = 29,
+				},
+				Input53 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "HoldFirstFrame",
+				},
+				Input54 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "HoldLastFrame",
+				},
+				Input55 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Reverse",
+					Default = 0,
+				},
+				Input56 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Loop",
+					Default = 1,
+				},
+				Input57 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "MissingFrames",
+					Default = 0,
+				},
+				Input58 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Red",
+					Name = "Missing Frame Color",
+					ControlGroup = 35,
+					Default = 0,
+				},
+				Input59 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Green",
+					ControlGroup = 35,
+					Default = 0,
+				},
+				Input60 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Blue",
+					ControlGroup = 35,
+					Default = 0,
+				},
+				Input61 = InstanceInput {
+					SourceOp = "Loader1",
+					Source = "Alpha",
+					ControlGroup = 35,
+					Default = 0,
+				},
+				Input62 = InstanceInput {
+					SourceOp = "Resize",
+					Source = "Width",
+					Default = 512,
+				},
+				Input63 = InstanceInput {
+					SourceOp = "Resize",
+					Source = "Height",
+					Default = 512,
+				},
+				Input64 = InstanceInput {
+					SourceOp = "Resize",
+					Source = "UseFrameFormatSettings",
+					Default = 0,
+				},
+				Input65 = InstanceInput {
+					SourceOp = "Resize",
+					Source = "ResetSize",
+				},
+				Input66 = InstanceInput {
+					SourceOp = "Resize",
+					Source = "KeepAspect",
+					Default = 0,
+				},
+				-- label instance
+			LogoPosition = InstanceInput {
+				SourceOp = "LogoPosition",
+				Source = "LogoPosition",
+			},
+		-- end of label instance
+				Input67 = InstanceInput {
+					SourceOp = "LogoPosition",
+					Source = "Center",
+				},
+				Input68 = InstanceInput {
+					SourceOp = "LogoPosition",
+					Source = "Pivot",
+				},
+				Input69 = InstanceInput {
+					SourceOp = "LogoPosition",
+					Source = "UseSizeAndAspect",
+					Default = 1,
+				},
+				Input70 = InstanceInput {
+					SourceOp = "LogoPosition",
+					Source = "Size",
+					Default = 1,
+				},
+				Input71 = InstanceInput {
+					SourceOp = "LogoPosition",
+					Source = "XSize",
+					Default = 1,
+				},
+				Input72 = InstanceInput {
+					SourceOp = "LogoPosition",
+					Source = "YSize",
+					Default = 1,
+				},
+				Input73 = InstanceInput {
+					SourceOp = "LogoPosition",
+					Source = "Angle",
+					Default = 0,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "Merge1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Loader1 = Loader {
+					Clips = {
+						Clip {
+							ID = "Clip1",
+							Filename = "E:\\Davinci Pack Production\\Mega Pack\\YouTube End Screens\\Logos\\11.YouTube Red.png",
+							FormatID = "PNGFormat",
+							StartFrame = -1,
+							LengthSetManually = true,
+							TrimIn = 0,
+							TrimOut = 0,
+							ExtendFirst = 0,
+							ExtendLast = 0,
+							Loop = 0,
+							AspectMode = 0,
+							Depth = 0,
+							TimeCode = 0,
+							GlobalStart = 0,
+							GlobalEnd = 0
+						}
+					},
+					Inputs = {
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 0 } },
+					UserControls = ordered() {
+						LogoLoader = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 18,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "LogoLoader",
+						}
+					}
+				},
+				TLText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.487220447284345, 0.505681818181818 }, },
+						StyledText = Input { Value = "LIVE", },
+						Font = Input { Value = "Courier New", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.0512, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, -49.5 } },
+					UserControls = ordered() {
+						TLText = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "TLText",
+						}
+					}
+				},
+				TRText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 1.18778541903576, 0.505681818181818 }, },
+						StyledText = Input { Value = "STREAM", },
+						Font = Input { Value = "Courier New", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.0512, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, -16.5 } },
+					UserControls = ordered() {
+						TRText = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "TRText",
+						}
+					}
+				},
+				BRText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 1.18778541903576, -0.309579225994889 }, },
+						StyledText = Input { Value = "11/01/2020", },
+						Font = Input { Value = "Courier New", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.0512, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 16.5 } },
+					UserControls = ordered() {
+						BRText = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 10,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "BRText",
+						}
+					}
+				},
+				BLText = TextPlus {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Center = Input { Value = { 0.468107088436158, -0.309579225994889 }, },
+						StyledText = Input {
+							Value = "00000037",
+							Expression = "Text(\"000000\"..time)",
+						},
+						Font = Input { Value = "Courier New", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.0512, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 275, 49.5 } },
+					UserControls = ordered() {
+						BLText = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 9,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "BLText",
+						}
+					}
+				},
+				LED = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "LEDMask",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0.032, },
+						TopLeftGreen = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 49.5 } },
+					UserControls = ordered() {
+						LED = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 4,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "LED",
+						}
+					}
+				},
+				LineColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "LMask04",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 82.5 } },
+					UserControls = ordered() {
+						LineColor = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 4,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "LineColor",
+						}
+					}
+				},
+				Resize = BetterResize {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 512, },
+						Height = Input { Value = 512, },
+						HiQOnly = Input { Value = 0, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						Input = Input {
+							SourceOp = "Loader1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 33 } },
+				},
+				LogoPosition = Transform {
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Resize",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 66 } },
+					UserControls = ordered() {
+						LogoPosition = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 7,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "LogoPosition",
+						}
+					}
+				},
+				BGMask01 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1280, },
+						MaskHeight = Input { Value = 720, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Width = Input { Value = 0.95, },
+						Height = Input { Value = 0.95, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 49.5 } },
+				},
+				BGMask02 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BGMask01",
+							Source = "Mask",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						SoftEdge = Input { Value = 0.011, },
+						Invert = Input { Value = 1, },
+						MaskWidth = Input { Value = 1280, },
+						MaskHeight = Input { Value = 720, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.3881188118812, 0.5 }, },
+						Width = Input { Value = 0.732, },
+						Height = Input { Value = 0.9, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 82.5 } },
+				},
+				BGColor = Background {
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "BGMask02",
+							Source = "Mask",
+						},
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 1, },
+						TopLeftGreen = Input { Value = 1, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -55, 115.5 } },
+					UserControls = ordered() {
+						BGColor = {
+							INP_External = false,
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 25,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "BGColor",
+						}
+					}
+				},
+				LMask01 = RectangleMask {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						PaintMode = Input { Value = FuID { "Subtract" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.5, 0.482954545454545 }, },
+						Width = Input { Value = 0.8610223642173, },
+						Height = Input { Value = 0.7272727272727, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, -66 } },
+				},
+				LMask02 = RectangleMask {
+					NameSet = true,
+					SourceOp = "LMask01",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "LMask01",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						BorderWidth = Input { Value = -0.013, },
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, -33 } },
+				},
+				LMask03 = RectangleMask {
+					NameSet = true,
+					SourceOp = "LMask02",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "LMask02",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						Width = Input { Value = 0.5894568690096, },
+						Height = Input { Value = 1.198864, },
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 0 } },
+				},
+				LMask04 = RectangleMask {
+					NameSet = true,
+					SourceOp = "LMask03",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "LMask03",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						Width = Input { Value = 1.119808, },
+						Height = Input { Value = 0.3579545454545, },
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 55, 49.5 } },
+				},
+				LEDMask = EllipseMask {
+					NameSet = true,
+					Inputs = {
+						Level = Input {
+							SourceOp = "LEDMaskLevel",
+							Source = "Value",
+						},
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						SoftEdge = Input { Value = 0.011, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.100638977635783, 0.889204545454545 }, },
+						Width = Input { Value = 0.0232591370265, },
+						Height = Input { Value = 0.0232591370265, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 16.5 } },
+				},
+				LEDMaskLevel = BezierSpline {
+					SplineColor = { Red = 130, Green = 246, Blue = 132 },
+					CtrlWShown = false,
+					NameSet = true,
+					KeyFrames = {
+						[0] = { 1, RH = { 3.33333333333333, 0.666666666666667 }, Flags = { Linear = true, Loop = true } },
+						[10] = { 0, LH = { 6.66666666666667, 0.333333333333333 }, RH = { 13.3333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+						[20] = { 1, LH = { 16.6666666666667, 0.666666666666667 }, Flags = { Linear = true, Loop = true } }
+					}
+				},
+				M1 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "LineColor",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "LED",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 82.5 } },
+				},
+				M2 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "TLText",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "TRText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 385, -16.5 } },
+				},
+				M3 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "BRText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 385, 16.5 } },
+				},
+				M4 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "BLText",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 385, 49.5 } },
+				},
+				M5 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "M4",
+							Source = "Output",
+						},
+						Center = Input { Value = { 0.166134185303514, 0.886363636363636 }, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 385, 82.5 } },
+				},
+				M6 = Merge {
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "BGColor",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "M5",
+							Source = "Output",
+						},
+						Center = Input { Value = { 0.387005649717514, 0.50829086943785 }, },
+						Size = Input { Value = 0.7486899293407, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 385, 115.5 } },
+				},
+				Merge1 = Merge {
+					CtrlWZoom = false,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M6",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "LogoPosition",
+							Source = "Output",
+						},
+						Center = Input { Value = { 0.868606701940035, 0.5 }, },
+						Size = Input { Value = 0.6693769592476, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 132 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "YTLogoRecord01"
+}

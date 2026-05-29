@@ -1,0 +1,797 @@
+-- Gravity Title Suite
+-- Effects Library Entry: Gravity Forty Four
+-- Build Version 1.0
+-- Default Font: Open Sans
+-- Tested on DaVinci Resolve Version 17.3 Studio
+{
+	Tools = ordered() {
+		GTS44 = GroupOperator {
+			Inputs = ordered() {
+				
+					-- label instance
+					Label01 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Label01",
+					},
+					-- end of label instance		
+				Input1 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "StyledText",
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Font",
+					ControlGroup = 2,
+				},
+
+				Input3 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Style",
+					ControlGroup = 2,
+				},
+				Input57 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "TextOutline",
+					Default = 0,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Red1Clone",
+					Name = "Font Color",
+					ControlGroup = 3,
+					Default = 0.3333333333333,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Green1Clone",
+					ControlGroup = 3,
+					Default = 0.6666666666667,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Blue1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Alpha1Clone",
+					ControlGroup = 3,
+					Default = 1,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Size",
+					Name = "Font Size",
+					Default = 0.25,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterSpacingClone",
+					Name = "Tracking",
+					Default = 1,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "LineSpacingClone",
+					Default = 1.165,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "VerticalJustificationTop",
+					Name = "V Anchor",
+					ControlGroup = 7,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "VerticalJustificationCenter",
+					ControlGroup = 7,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "VerticalJustificationBottom",
+					ControlGroup = 7,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "VerticalTopCenterBottom",
+					Default = 0,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CenterOnBaseOfFirstLine",
+					Default = 0,
+				},
+				-- Input16 = InstanceInput {
+				-- 	SourceOp = "Text1",
+				-- 	Source = "VerticallyJustified",
+				-- 	Default = 0,
+				-- },
+				Input17 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "HorizontalJustificationLeft",
+					Name = "H Anchor",
+					ControlGroup = 11,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "HorizontalJustificationCenter",
+					ControlGroup = 11,
+				},
+				Input19 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "HorizontalJustificationRight",
+					ControlGroup = 11,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "HorizontalLeftCenterRight",
+					Default = 0,
+				},
+				-- Input21 = InstanceInput {
+				-- 	SourceOp = "Text1",
+				-- 	Source = "HorizontallyJustified",
+				-- 	Default = 0,
+				-- },
+				Input22 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Scroll",
+				},
+				Input23 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "ScrollPosition",
+					Default = 0.5,
+				},
+				
+				Input26 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Strikeout",
+					Name = "Emphasis",
+					ControlGroup = 18,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Underline",
+					Name = "Emphasis",
+					ControlGroup = 18,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Start",
+					ControlGroup = 19,
+					Default = 0,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "End",
+					ControlGroup = 19,
+					Default = 1,
+				},
+				-- label instance
+				Label20 = InstanceInput {
+				SourceOp = "Text1",
+				Source = "Label20",
+				},
+				-- end of label instance
+				Input30 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "LayoutType",
+				},
+				Input24 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Direction",
+					Default = 0,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "LineDirection",
+					Default = 0,
+				},
+				Input31 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Center",
+					Name = "Text Positioning",
+				},
+				Input32 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CenterZ",
+					Default = 0,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "LayoutSize",
+					Default = 1,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "LayoutWidth",
+					Default = 0.5,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "LayoutHeight",
+					Default = 1,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Perspective",
+					Default = 1,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "FitCharacters",
+					Default = 1,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "PositionOnPath",
+					Default = 0.5,
+				},
+				-- label instance
+				Label21 = InstanceInput {
+				SourceOp = "Text1",
+				Source = "Label21",
+				},
+				-- end of label instance
+				Input39 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "RotationOrder",
+				},
+				Input40 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "AngleX",
+					Default = 0,
+					Name = "Title X Position",
+				},
+				Input41 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "AngleY",
+					Default = 0,
+					Name = "Title Y Position",
+				},
+				Input42 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "AngleZ",
+					Default = 0,
+					Name = "Title Z Position",
+				},
+				-- label instance
+				Label22 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Label22",
+					},
+					-- end of label instance
+					Input49 = InstanceInput {
+						SourceOp = "Text1",
+						Source = "CharacterRotationOrder",
+						Name = "Order",
+					},
+					Input50 = InstanceInput {
+						SourceOp = "Text1",
+						Source = "CharacterAngleX",
+						Name = "Character Position X",
+						Default = 0,
+					},
+					Input51 = InstanceInput {
+						SourceOp = "Text1",
+						Source = "CharacterAngleY",
+						Name = "Character Position Y",
+						Default = 0,
+					},
+					Input52 = InstanceInput {
+						SourceOp = "Text1",
+						Source = "CharacterAngleZ",
+						Name = "Character Position Z",
+						Default = 0,
+					},
+				
+				Input47 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "SelectTransform",
+					Name = "Transform",
+					Default = 0,
+				},
+				Input48 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "LineSpacing",
+					Name = "Spacing",
+					Default = 1.165,
+				},
+				
+				Input53 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterShearX",
+					Default = 0,
+					Name = "Character Shear x",
+				},
+				Input54 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterShearY",
+					Name = "Character Shear Y",
+					Default = 0,
+				},
+				Input55 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterSizeX",
+					Default = 1,
+					Name = "Character Size Y",
+				},
+				Input56 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "CharacterSizeY",
+					Default = 1,
+					Name = "Character Size Y",
+				},
+				-- label instance
+				Label30 = InstanceInput {
+					SourceOp = "Text1",
+					Source = "Label30",
+					},
+					-- end of label instance
+					Input43 = InstanceInput {
+						SourceOp = "Text1",
+						Source = "Red",
+						Name = "Color",
+						ControlGroup = 33,
+						Default = 0,
+					},
+					Input44 = InstanceInput {
+						SourceOp = "Text1",
+						Source = "Green",
+						Name = "Color",
+						ControlGroup = 33,
+						Default = 0,
+					},
+					Input45 = InstanceInput {
+						SourceOp = "Text1",
+						Source = "Blue",
+						Name = "Color",
+						ControlGroup = 33,
+						Default = 0,
+					},
+					Input46 = InstanceInput {
+						SourceOp = "Text1",
+						Source = "Alpha",
+						Name = "Color",
+						ControlGroup = 33,
+						Default = 0,
+					},
+					-- label instance
+					Label02 = InstanceInput {
+					SourceOp = "TV1",
+					Source = "Label02",
+					},
+					-- end of label instance
+				Input58 = InstanceInput {
+					SourceOp = "TV1",
+					Source = "ScanLines",
+					Default = 1,
+				},
+				Input59 = InstanceInput {
+					SourceOp = "Perturb2",
+					Source = "Value",
+					Default = 0.131,
+					Name = "Wiggle",
+				},
+				Input60 = InstanceInput {
+					SourceOp = "Perturb2",
+					Source = "RandomSeed",
+					Default = 0,
+					Name = "Wiggle Seed",
+				},
+				Input61 = InstanceInput {
+					SourceOp = "Perturb2",
+					Source = "Randomize",
+				},
+				Input62 = InstanceInput {
+					SourceOp = "Perturb2",
+					Source = "Strength",
+					Default = 1,
+					Name = "Wiggle Strength",
+				},
+				Input63 = InstanceInput {
+					SourceOp = "Perturb2",
+					Source = "Wobble",
+					Default = 1,
+					Name = "Wiggle Size",
+				},
+				Input64 = InstanceInput {
+					SourceOp = "Perturb2",
+					Source = "Speed",
+					Default = 1,
+					Name = "Wiggle Speed",
+				},
+				-- label instance
+				Label03 = InstanceInput {
+				SourceOp = "Drip1",
+				Source = "Label03",
+				},
+				-- end of label instance
+				Input65 = InstanceInput {
+					SourceOp = "Drip1",
+					Source = "Shape",
+					Name = "Animation Shape",
+					Default = 2,
+				},
+				Input66 = InstanceInput {
+					SourceOp = "Drip1",
+					Source = "Center",
+					Name = "Animation Center",
+				},
+				Input67 = InstanceInput {
+					SourceOp = "Drip1",
+					Source = "Aspect",
+					Name = "Animation Aspect",
+					Default = 0.988,
+				},
+				Input69 = InstanceInput {
+					SourceOp = "Drip1",
+					Source = "Dampening",
+					Name = "Animation Suppression",
+					Default = 0,
+				},
+				Input70 = InstanceInput {
+					SourceOp = "Drip1",
+					Source = "Frequency",
+					Name = "Animation Freq",
+					Default = 55,
+				},
+				Input71 = InstanceInput {
+					SourceOp = "Drip1",
+					Source = "Phase",
+					Name = "Animation Phase",
+					Default = 0,
+				},
+				-- label instance
+				Label04 = InstanceInput {
+				SourceOp = "BrightnessContrast1",
+				Source = "Label04",
+				},
+				-- end of label instance
+				Input72 = InstanceInput {
+					SourceOp = "BrightnessContrast1",
+					Source = "Gain",
+					Name = "Brightness",
+					Default = 1,
+				},
+				Input73 = InstanceInput {
+					SourceOp = "BrightnessContrast1",
+					Source = "Contrast",
+					Default = 0,
+				},
+				Input74 = InstanceInput {
+					SourceOp = "BrightnessContrast1",
+					Source = "Saturation",
+					Default = 1,
+				},
+				Input75 = InstanceInput {
+					SourceOp = "BrightnessContrast1",
+					Source = "ClipBlack",
+					Name = "Black",
+					Default = 1,
+				},
+				Input76 = InstanceInput {
+					SourceOp = "BrightnessContrast1",
+					Source = "ClipWhite",
+					Name = "White",
+					Default = 1,
+				},
+				-- label instance
+				Label05 = InstanceInput {
+				SourceOp = "TimeSpeed1",
+				Source = "Label05",
+				},
+				-- end of label instance
+				Input77 = InstanceInput {
+					SourceOp = "TimeSpeed1",
+					Source = "Speed",
+					Name = "Animation Speed",
+					Default = 1,
+				},
+				Input78 = InstanceInput {
+					SourceOp = "TimeSpeed1",
+					Source = "Comments",
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "TimeSpeed1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Text1 = TextPlus {
+					ExtentSet = true,
+					Inputs = {
+						Green2 = Input { Value = 1, },
+						Blue2 = Input { Value = 1, },
+						GlobalIn = Input { Value = 1, },
+						GlobalOut = Input { Value = 236, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Layout = Input { Value = 0, },
+						LayoutHeight = Input { Value = 1, },
+						Background = Input { Value = 0, },
+						Path = Input {
+							SourceOp = "Text1Path",
+							Source = "Value",
+						},
+						TransformTransform = Input { Value = 0, },
+						LineSpacing = Input { Value = 1.165, },
+						LinePivotZ = Input { Value = 0.262, },
+						CharacterAngleY = Input { Value = -33.9, },
+						TransformSize = Input { Value = 1, },
+						Properties1 = Input { Value = 0, },
+						ElementShape1 = Input { Expression = "TextOutline", },
+						Red1 = Input { Value = 0.3333333333333, },
+						Green1 = Input { Value = 0.6666666666667, },
+						ImageSource1 = Input { Value = 1, },
+						ColorBrush1 = Input {
+							Value = 48,
+							UserString1 = "swirl",
+						},
+						ShadingMappingSize1 = Input { Value = 1.102, },
+						ShadingMappingAspect1 = Input { Value = 1.26, },
+						ShearX1 = Input { Value = 0.02, },
+						StyledText = Input { Value = "SPY GAMES", },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.25, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+						ManualFontKerningPlacement = Input {
+							Value = StyledText {
+								Array = {
+								},
+								Value = ""
+							},
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 49.5 } },
+					UserControls = ordered() { TextOutline = { 
+						CBC_TriState = false, 
+						INP_Integer = false, 
+						INPID_InputControl = "CheckboxControl", 
+						LINKID_DataType = "Number", 
+						INP_MinScale = 0, INP_Default = 0, 
+						INP_MaxScale = 1, 
+						LINKS_Name = "TextOutline", }, 
+					Label01 = {
+							LINKS_Name = "Text",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 25,
+							INP_External = false,
+						},
+						Label20 = {
+							LINKS_Name = "Text Layout",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 10,
+							INP_External = false,
+						},
+						Label21 = {
+							LINKS_Name = "Title Positioning",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 4,
+							INP_External = false,
+						},
+						Label22 = {
+							LINKS_Name = "Character Positioning",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 10,
+							INP_External = false,
+						},
+						Label30 = {
+							LINKS_Name = "Alert Color",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 4,
+							INP_External = false,
+						},
+						ScriptButton = {
+						LINKS_Name = "ScriptButton",
+						LINKID_DataType = "Number",
+						INPID_InputControl = "ButtonControl",
+						INP_Integer = false,
+						BTNCS_Execute = [[
+						os.execute('open "" "https://www.buymeacoffee.com/mrjholt"')
+						os.execute('start "" "https://www.buymeacoffee.com/mrjholt"')
+						]],
+						ICS_ControlPage = "Controls"
+						}
+					}
+				},
+				Text1Path = BezierSpline {
+					SplineColor = { Red = 186, Green = 244, Blue = 89 },
+					KeyFrames = {
+						[122] = { 0, Flags = { LockedY = true }, Value = Polyline {
+							} }
+					}
+				},
+				TV1 = TV {
+					Inputs = {
+						Amplitude = Input {
+							SourceOp = "Perturb2",
+							Source = "Value",
+						},
+						Frequency = Input { Value = 3.2, },
+						Input = Input {
+							SourceOp = "Text1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 82.5 } },
+					UserControls = ordered() {
+						Label02 = {
+							LINKS_Name = "CRT Animation",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 7,
+							INP_External = false,
+						}
+					}
+				},
+				Perturb2 = PerturbNumber {
+					CtrlWZoom = false,
+					Inputs = {
+						Value = Input { Value = 0.131, },
+					},
+				},
+				Drip1 = Drip {
+					Inputs = {
+						Shape = Input { Value = 2, },
+						Aspect = Input { Value = 0.988, },
+						Amplitude = Input {
+							Value = 0,
+							Expression = "(1-(time/comp.RenderEnd)*2)",
+						},
+						Frequency = Input { Value = 55, },
+						Input = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 550, 148.5 } },
+					UserControls = ordered() {
+						Label03 = {
+							LINKS_Name = "Animation Controls",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							INP_MinScale = 0,
+							INP_MaxScale = 1,
+							INP_MinAllowed = -1000000,
+							INP_MaxAllowed = 1000000,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 6,
+							INP_External = false,
+						}
+					}
+				},
+				BrightnessContrast1 = BrightnessContrast {
+					Inputs = {
+						Contrast = Input { Value = 0, },
+						ClipBlack = Input { Value = 1, },
+						ClipWhite = Input { Value = 1, },
+						Input = Input {
+							SourceOp = "Highlight1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 770, 148.5 } },
+					UserControls = ordered() {
+						Label04 = {
+							LINKS_Name = "Brightness/Contrast",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 5,
+							INP_External = false,
+						}
+						
+					}
+				},
+				TimeSpeed1 = TimeSpeed {
+					CtrlWZoom = false,
+					Inputs = {
+						Input = Input {
+							SourceOp = "BrightnessContrast1",
+							Source = "Output",
+						},
+						Comments = Input { Value = "Speed controls the animation speed -1 will play the animation in reverse.", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 880, 148.5 } },
+					UserControls = ordered() {
+						Direction = {
+							LINKS_Name = "Direction",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "CheckboxControl",
+							INP_Default = 1,
+							INP_Integer = false,
+							INP_MinScale = -1,
+							INP_MaxScale = 1,
+							CBC_TriState = false,
+						},
+						Label05 = {
+							LINKS_Name = "Forward/Reverse",
+							LINKID_DataType = "Number",
+							INPID_InputControl = "LabelControl",
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							LBLC_NumInputs = 2,
+							INP_External = false,
+						}
+					}
+				},
+				Highlight1 = Highlight {
+					Inputs = {
+						Low = Input { Value = 0, },
+						High = Input { Value = 0.078, },
+						Curve = Input { Expression = "max(floor(5-(time/30)),1)", },
+						Length = Input {
+							Value = 0,
+							Expression = "max(floor(.5-(time/30)),.0)",
+						},
+						Angle = Input { Value = 0, },
+						Input = Input {
+							SourceOp = "Drip1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 660, 148.5 } },
+				},
+				Merge1 = Merge {
+					Inputs = {
+						Background = Input {
+							SourceOp = "BG",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "TV1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 440, 148.5 } },
+				},
+				BG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftAlpha = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 148.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "GTS44"
+}
+
+--[[
+	No Warranty Implied
+THE MACRO PACK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+]]
+
