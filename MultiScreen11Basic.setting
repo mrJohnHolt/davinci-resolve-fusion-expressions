@@ -1,0 +1,3761 @@
+{
+	Tools = ordered() {
+		MutliScreen11Basic1 = GroupOperator {
+			CtrlWZoom = false,
+			CustomData = {
+				Path = {
+					Map = {
+						["Setting:"] = "Templates:\\Edit\\Effects\\Picture in Picture\\Pip 11 Track\\"
+					}
+				},
+			},
+			Inputs = ordered() {
+				Comments = Input { Value = "Created by Resolve Assets\n\nRender in Place Recommended", },
+				BA = InstanceInput {
+					SourceOp = "M1",
+					Source = "BA",
+					Page = "Controls",
+				},
+				LabelPositionPresets = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelPositionPresets",
+					Page = "Controls",
+				},
+				Logo1 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Logo1",
+					Width = 0.3,
+					Page = "Controls",
+				},
+				Logo2 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Logo2",
+					Width = 0.3,
+					Page = "Controls",
+				},
+				Logo3 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Logo3",
+					Width = 0.3,
+					Page = "Controls",
+				},
+				Presets01 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Presets01",
+					Width = 0.33,
+					Page = "Controls",
+				},
+				Presets02 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Presets02",
+					Width = 0.33,
+					Page = "Controls",
+				},
+				Presets03 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Presets03",
+					Width = 0.33,
+					Page = "Controls",
+				},
+				Logo4 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Logo4",
+					Width = 0.3,
+					Page = "Controls",
+				},
+				Logo5 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Logo5",
+					Width = 0.3,
+					Page = "Controls",
+				},
+				Logo6 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Logo6",
+					Width = 0.3,
+					Page = "Controls",
+				},
+				Presets04 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Presets04",
+					Width = 0.33,
+					Page = "Controls",
+				},
+				Presets05 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Presets05",
+					Width = 0.33,
+					Page = "Controls",
+				},
+				Presets06 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Presets06",
+					Width = 0.33,
+					Page = "Controls",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "ShadowColor",
+					Source = "Red1Clone",
+					Name = "Shadow Color",
+					ControlGroup = 1,
+					Default = 0,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "ShadowColor",
+					Source = "Green1Clone",
+					ControlGroup = 1,
+					Default = 0,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "ShadowColor",
+					Source = "Blue1Clone",
+					ControlGroup = 1,
+					Default = 0,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "ShadowColor",
+					Source = "Alpha1Clone",
+					ControlGroup = 1,
+					Default = 1,
+				},
+				LabelShadowOffset = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelShadowOffset",
+					Page = "Controls",
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Shadow1",
+					Source = "ShadowOffset",
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Shadow1",
+					Source = "Softness",
+					Default = 0.0015,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Publish6",
+					Source = "Value",
+					Name = "Corner Radius",
+					Default = 0,
+				},
+				LabelAdvanceControlsHide = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelAdvanceControlsHide",
+					Expression = "iif(BA == 1,1,0)",
+					Page = "Controls",
+				},
+				LabelTrackSelector = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelTrackSelector",
+					Page = "Controls",
+				},
+				Input8 = InstanceInput {
+					SourceOp = "MediaIn1_1",
+					Source = "Layer",
+					Name = "Layer 01",
+				},
+				Input9 = InstanceInput {
+					SourceOp = "MediaIn2",
+					Source = "Layer",
+					Name = "Layer 02",
+				},
+				Input10 = InstanceInput {
+					SourceOp = "MediaIn3",
+					Source = "Layer",
+					Name = "Layer 03",
+				},
+				Input11 = InstanceInput {
+					SourceOp = "MediaIn4",
+					Source = "Layer",
+					Name = "Layer 04",
+				},
+				Input12 = InstanceInput {
+					SourceOp = "MediaIn5",
+					Source = "Layer",
+					Name = "Layer 05",
+				},
+				Input13 = InstanceInput {
+					SourceOp = "MediaIn6",
+					Source = "Layer",
+					Name = "Layer 06",
+				},
+				Input14 = InstanceInput {
+					SourceOp = "MediaIn7",
+					Source = "Layer",
+					Name = "Layer 07",
+				},
+				Input15 = InstanceInput {
+					SourceOp = "MediaIn8",
+					Source = "Layer",
+					Name = "Layer 08",
+				},
+				Input16 = InstanceInput {
+					SourceOp = "MediaIn9",
+					Source = "Layer",
+					Name = "Layer 09",
+				},
+				Input17 = InstanceInput {
+					SourceOp = "MediaIn10",
+					Source = "Layer",
+					Name = "Layer 10",
+				},
+				Input18 = InstanceInput {
+					SourceOp = "MediaIn11",
+					Source = "Layer",
+					Name = "Layer 11",
+				},
+				LabelMediaControls = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelMediaControls",
+					Page = "Controls",
+				},
+				Input19 = InstanceInput {
+					SourceOp = "Transform1",
+					Source = "Size",
+					Name = "Media 01 Size",
+					Default = 0.6,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "Offset1",
+					Source = "Offset",
+					Name = "Media 01 Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "Transform1_1",
+					Source = "Size",
+					Name = "Media 02 Size",
+					Default = 0.6,
+				},
+				Input26 = InstanceInput {
+					SourceOp = "Offset1_1",
+					Source = "Offset",
+					Name = "Media 02 Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "Transform1_2",
+					Source = "Size",
+					Name = "Media 03 Size",
+					Default = 0.6,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "Offset1_2",
+					Source = "Offset",
+					Name = "Media 03 Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "Transform1_3",
+					Source = "Size",
+					Name = "Media 04 Size",
+					Default = 0.25,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "Offset1_3",
+					Source = "Offset",
+					Name = "Media 04 Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input27 = InstanceInput {
+					SourceOp = "Transform1_4",
+					Source = "Size",
+					Name = "Media 05 Size",
+					Default = 0.25,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "Offset1_4",
+					Source = "Offset",
+					Name = "Media 05 Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input29 = InstanceInput {
+					SourceOp = "Transform1_5",
+					Source = "Size",
+					Name = "SMedia 06 Size",
+					Default = 0.25,
+				},
+				Input30 = InstanceInput {
+					SourceOp = "Offset1_5",
+					Source = "Offset",
+					Name = "Media 06 Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input31 = InstanceInput {
+					SourceOp = "Transform1_6",
+					Source = "Size",
+					Name = "Media 07 Size",
+					Default = 0.25,
+				},
+				Input32 = InstanceInput {
+					SourceOp = "Offset1_6",
+					Source = "Offset",
+					Name = "Media 07 Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input33 = InstanceInput {
+					SourceOp = "Transform1_7",
+					Source = "Size",
+					Name = "Media 08 Size",
+					Default = 0.25,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "Offset1_7",
+					Source = "Offset",
+					Name = "Media 08 Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input35 = InstanceInput {
+					SourceOp = "Transform1_8",
+					Source = "Size",
+					Name = "Media 09 Size",
+					Default = 0.25,
+				},
+				Input36 = InstanceInput {
+					SourceOp = "Offset1_8",
+					Source = "Offset",
+					Name = "Media 09 Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input37 = InstanceInput {
+					SourceOp = "Transform1_9",
+					Source = "Size",
+					Name = "Media 10 Size",
+					Default = 0.25,
+				},
+				Input38 = InstanceInput {
+					SourceOp = "Offset1_9",
+					Source = "Offset",
+					Name = "Media 10 Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input39 = InstanceInput {
+					SourceOp = "Transform1_10",
+					Source = "Size",
+					Name = "Media 11 Size",
+					Default = 0.25,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "Offset1_10",
+					Source = "Offset",
+					Name = "Media 11 Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Tutorial = InstanceInput {
+					SourceOp = "M1",
+					Source = "Tutorial",
+					Width = 1,
+					Page = "Common",
+				}
+			},
+			Outputs = {
+				Output33 = InstanceOutput {
+					SourceOp = "Offset1_10",
+					Source = "Distance",
+				},
+				Output10 = InstanceOutput {
+					SourceOp = "Offset1_1",
+					Source = "Position",
+				},
+				Output4 = InstanceOutput {
+					SourceOp = "Offset1_2",
+					Source = "Position",
+				},
+				Output9 = InstanceOutput {
+					SourceOp = "Offset1_3",
+					Source = "Distance",
+				},
+				Output3 = InstanceOutput {
+					SourceOp = "Offset1",
+					Source = "Distance",
+				},
+				Output21 = InstanceOutput {
+					SourceOp = "Offset1_6",
+					Source = "Distance",
+				},
+				Output5 = InstanceOutput {
+					SourceOp = "Offset1_2",
+					Source = "Angle",
+				},
+				Output6 = InstanceOutput {
+					SourceOp = "Offset1_2",
+					Source = "Distance",
+				},
+				Output1 = InstanceOutput {
+					SourceOp = "Offset1",
+					Source = "Position",
+				},
+				Output16 = InstanceOutput {
+					SourceOp = "Offset1_5",
+					Source = "Position",
+				},
+				Output22 = InstanceOutput {
+					SourceOp = "Offset1_7",
+					Source = "Position",
+				},
+				Output20 = InstanceOutput {
+					SourceOp = "Offset1_6",
+					Source = "Angle",
+				},
+				Output28 = InstanceOutput {
+					SourceOp = "Offset1_9",
+					Source = "Position",
+				},
+				Output17 = InstanceOutput {
+					SourceOp = "Offset1_5",
+					Source = "Angle",
+				},
+				Output11 = InstanceOutput {
+					SourceOp = "Offset1_1",
+					Source = "Angle",
+				},
+				Output8 = InstanceOutput {
+					SourceOp = "Offset1_3",
+					Source = "Angle",
+				},
+				Output32 = InstanceOutput {
+					SourceOp = "Offset1_10",
+					Source = "Angle",
+				},
+				Output24 = InstanceOutput {
+					SourceOp = "Offset1_7",
+					Source = "Distance",
+				},
+				Output7 = InstanceOutput {
+					SourceOp = "Offset1_3",
+					Source = "Position",
+				},
+				Output18 = InstanceOutput {
+					SourceOp = "Offset1_5",
+					Source = "Distance",
+				},
+				Output19 = InstanceOutput {
+					SourceOp = "Offset1_6",
+					Source = "Position",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "Offset1",
+					Source = "Angle",
+				},
+				Output13 = InstanceOutput {
+					SourceOp = "Offset1_4",
+					Source = "Position",
+				},
+				Output29 = InstanceOutput {
+					SourceOp = "Offset1_9",
+					Source = "Angle",
+				},
+				Output15 = InstanceOutput {
+					SourceOp = "Offset1_4",
+					Source = "Distance",
+				},
+				Output26 = InstanceOutput {
+					SourceOp = "Offset1_8",
+					Source = "Angle",
+				},
+				Output23 = InstanceOutput {
+					SourceOp = "Offset1_7",
+					Source = "Angle",
+				},
+				Output25 = InstanceOutput {
+					SourceOp = "Offset1_8",
+					Source = "Position",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "M1",
+					Source = "Output",
+				},
+				Output27 = InstanceOutput {
+					SourceOp = "Offset1_8",
+					Source = "Distance",
+				},
+				Output31 = InstanceOutput {
+					SourceOp = "Offset1_10",
+					Source = "Position",
+				},
+				Output30 = InstanceOutput {
+					SourceOp = "Offset1_9",
+					Source = "Distance",
+				},
+				Output14 = InstanceOutput {
+					SourceOp = "Offset1_4",
+					Source = "Angle",
+				},
+				Output12 = InstanceOutput {
+					SourceOp = "Offset1_1",
+					Source = "Distance",
+				}
+			},
+			ViewInfo = GroupInfo {
+				Pos = { 220, 49.5 },
+				Flags = {
+					AllowPan = false,
+					GridSnap = true,
+					ConnectedSnap = true,
+					AutoSnap = true,
+					ShowInstance = false,
+					Thumbnails = false,
+					RemoveRouters = true
+				},
+				Size = { 786, 429.364, 393, 24.2424 },
+				Direction = "Horizontal",
+				PipeStyle = "Orthogonal",
+				Scale = 1,
+				Offset = { 0, 0 }
+			},
+			Tools = ordered() {
+				ShadowColor = TextPlus {
+					PassThrough = true,
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LayoutRotation = Input { Value = 1, },
+						TransformRotation = Input { Value = 1, },
+						Red1 = Input { Value = 0, },
+						Green1 = Input { Value = 0, },
+						Blue1 = Input { Value = 0, },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 8.25757 } },
+				},
+				Shadow1 = Shadow {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Softness = Input { Value = 0.0015, },
+						Red = Input { Expression = "ShadowColor.Red1", },
+						Green = Input { Expression = "ShadowColor.Green1", },
+						Blue = Input { Expression = "ShadowColor.Blue1", },
+						Alpha = Input { Expression = "ShadowColor.Alpha1", },
+						Input = Input {
+							SourceOp = "Merge1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 41.2576 } },
+				},
+				BorderSize = BrightnessContrast {
+					PassThrough = true,
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Border = Input {
+							SourceOp = "Publish5",
+							Source = "Value",
+						},
+						CornerRadius = Input {
+							SourceOp = "Publish6",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 8.25757 } },
+					UserControls = ordered() { Border = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "Border", INPID_InputControl = "SliderControl", INP_Default = 0.25, }, CornerRadius = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "CornerRadius", INPID_InputControl = "SliderControl", INP_Default = 0, } }
+				},
+				Publish5 = PublishNumber {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Value = Input { Value = 0.333333, },
+					},
+				},
+				Publish6 = PublishNumber {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } }, },
+				},
+				MediaIn1_1 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 } }, MEDIA_WIDTH = 1920, MEDIA_NAME = "Fusion Clip 2", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "30b3f63a-aee8-414d-8370-6a72f610cba3", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 2", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 } }, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_IS_SOURCE_RES = false, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_HAS_AUDIO = true, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_NUM_LAYERS = 11 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "0", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 41.2576 } },
+				},
+				MediaIn2 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 } }, MEDIA_WIDTH = 1920, MEDIA_NAME = "Fusion Clip 2", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "30b3f63a-aee8-414d-8370-6a72f610cba3", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 2", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 } }, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_IS_SOURCE_RES = false, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_HAS_AUDIO = true, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_NUM_LAYERS = 11 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "1", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 74.2576 } },
+				},
+				MediaIn3 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 } }, MEDIA_WIDTH = 1920, MEDIA_NAME = "Fusion Clip 2", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "30b3f63a-aee8-414d-8370-6a72f610cba3", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 2", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 } }, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_IS_SOURCE_RES = false, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_HAS_AUDIO = true, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_NUM_LAYERS = 11 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "2", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 107.258 } },
+				},
+				MediaIn4 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 } }, MEDIA_WIDTH = 1920, MEDIA_NAME = "Fusion Clip 2", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "30b3f63a-aee8-414d-8370-6a72f610cba3", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 2", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 } }, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_IS_SOURCE_RES = false, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_HAS_AUDIO = true, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_NUM_LAYERS = 11 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "3", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 140.258 } },
+				},
+				MediaIn5 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 } }, MEDIA_WIDTH = 1920, MEDIA_NAME = "Fusion Clip 2", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "30b3f63a-aee8-414d-8370-6a72f610cba3", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 2", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 } }, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_IS_SOURCE_RES = false, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_HAS_AUDIO = true, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_NUM_LAYERS = 11 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "4", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 173.258 } },
+				},
+				MediaIn6 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 } }, MEDIA_WIDTH = 1920, MEDIA_NAME = "Fusion Clip 2", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "30b3f63a-aee8-414d-8370-6a72f610cba3", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 2", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 } }, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_IS_SOURCE_RES = false, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_HAS_AUDIO = true, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_NUM_LAYERS = 11 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "5", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 206.258 } },
+				},
+				MediaIn7 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 } }, MEDIA_WIDTH = 1920, MEDIA_NAME = "Fusion Clip 2", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "30b3f63a-aee8-414d-8370-6a72f610cba3", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 2", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 } }, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_IS_SOURCE_RES = false, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_HAS_AUDIO = true, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_NUM_LAYERS = 11 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "6", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 239.258 } },
+				},
+				MediaIn8 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 } }, MEDIA_WIDTH = 1920, MEDIA_NAME = "Fusion Clip 2", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "30b3f63a-aee8-414d-8370-6a72f610cba3", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 2", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 } }, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_IS_SOURCE_RES = false, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_HAS_AUDIO = true, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_NUM_LAYERS = 11 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "7", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 272.258 } },
+				},
+				MediaIn9 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 } }, MEDIA_WIDTH = 1920, MEDIA_NAME = "Fusion Clip 2", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "30b3f63a-aee8-414d-8370-6a72f610cba3", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 2", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 } }, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_IS_SOURCE_RES = false, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_HAS_AUDIO = true, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_NUM_LAYERS = 11 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "8", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 305.258 } },
+				},
+				MediaIn10 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 } }, MEDIA_WIDTH = 1920, MEDIA_NAME = "Fusion Clip 2", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "30b3f63a-aee8-414d-8370-6a72f610cba3", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 2", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 } }, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_IS_SOURCE_RES = false, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_HAS_AUDIO = true, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_NUM_LAYERS = 11 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "9", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 338.258 } },
+				},
+				MediaIn11 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 }, { 0, 150 } }, MEDIA_WIDTH = 1920, MEDIA_NAME = "Fusion Clip 2", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "30b3f63a-aee8-414d-8370-6a72f610cba3", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 2", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 } }, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_IS_SOURCE_RES = false, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_HAS_AUDIO = true, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_NUM_LAYERS = 11 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "10", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -330, 371.258 } },
+				},
+				Group1 = GroupOperator {
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = ordered() {
+						Input1 = InstanceInput {
+							SourceOp = "Transform1",
+							Source = "Input",
+						}
+					},
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Merge1",
+							Source = "Output",
+						}
+					},
+					ViewInfo = GroupInfo {
+						Pos = { -165, 41.2576 },
+						Flags = {
+							AllowPan = false,
+							GridSnap = true,
+							ConnectedSnap = true,
+							AutoSnap = true,
+							ShowInstance = false,
+							Thumbnails = false,
+							RemoveRouters = true
+						},
+						Size = { 236, 99.3636, 118, 24.2424 },
+						Direction = "Horizontal",
+						PipeStyle = "Orthogonal",
+						Scale = 1,
+						Offset = { 0, 0 }
+					},
+					Tools = ordered() {
+						Merge1 = Merge {
+							CtrlWShown = false,
+							Inputs = {
+								Background = Input {
+									SourceOp = "Transform1",
+									Source = "Output",
+								},
+								Foreground = Input {
+									SourceOp = "Background1",
+									Source = "Output",
+								},
+								Operator = Input { Value = FuID { "Mask" }, },
+								PerformDepthMerge = Input { Value = 0, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 41.2576 } },
+						},
+						Transform1 = Transform {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1",
+									Source = "Mask",
+								},
+								MultiplyByMask = Input { Value = 1, },
+								Center = Input {
+									SourceOp = "Offset1",
+									Source = "Position",
+								},
+								Size = Input { Value = 0.5, },
+								Input = Input {
+									SourceOp = "MediaIn1_1",
+									Source = "Output",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 41.2576 } },
+						},
+						Background1 = Background {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1",
+									Source = "Mask",
+								},
+								GlobalOut = Input { Value = 149, },
+								Width = Input { Value = 1920, },
+								Height = Input { Value = 1080, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 8.25758 } },
+						},
+						Rectangle1 = RectangleMask {
+							Inputs = {
+								ShowViewControls = Input { Value = 0, },
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Center = Input { Value = { 0.1666, 0.75 }, },
+								Width = Input { Value = 0.333333, },
+								CornerRadius = Input {
+									SourceOp = "Publish6",
+									Source = "Value",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 8.25758 } },
+						}
+					},
+				},
+				Offset1 = Offset {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Position = Input {
+							Value = { 0.1666, 0.75 },
+							Expression = "Rectangle1.Center",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				Group3 = GroupOperator {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = ordered() {
+						Input1 = InstanceInput {
+							SourceOp = "Transform1_2",
+							Source = "Input",
+						}
+					},
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Merge1_2",
+							Source = "Output",
+						}
+					},
+					ViewInfo = GroupInfo {
+						Pos = { -165, 107.258 },
+						Flags = {
+							AllowPan = false,
+							GridSnap = true,
+							ConnectedSnap = true,
+							AutoSnap = true,
+							ShowInstance = false,
+							Thumbnails = false,
+							RemoveRouters = true
+						},
+						Size = { 236, 99.3636, 118, 24.2424 },
+						Direction = "Horizontal",
+						PipeStyle = "Orthogonal",
+						Scale = 1,
+						Offset = { 0, 0 }
+					},
+					Tools = ordered() {
+						Transform1_2 = Transform {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_2",
+									Source = "Mask",
+								},
+								MultiplyByMask = Input { Value = 1, },
+								Center = Input {
+									SourceOp = "Offset1_2",
+									Source = "Position",
+								},
+								Size = Input { Value = 0.5, },
+								Input = Input {
+									SourceOp = "MediaIn3",
+									Source = "Output",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 41.2576 } },
+						},
+						Merge1_2 = Merge {
+							CtrlWShown = false,
+							Inputs = {
+								Background = Input {
+									SourceOp = "Transform1_2",
+									Source = "Output",
+								},
+								Foreground = Input {
+									SourceOp = "Background1_2",
+									Source = "Output",
+								},
+								Operator = Input { Value = FuID { "Mask" }, },
+								PerformDepthMerge = Input { Value = 0, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 41.2576 } },
+						},
+						Background1_2 = Background {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_2",
+									Source = "Mask",
+								},
+								GlobalOut = Input { Value = 149, },
+								Width = Input { Value = 1920, },
+								Height = Input { Value = 1080, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 8.25758 } },
+						},
+						Rectangle1_2 = RectangleMask {
+							Inputs = {
+								ShowViewControls = Input { Value = 0, },
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Center = Input { Value = { 0.8334, 0.75 }, },
+								Width = Input { Value = 0.333333, },
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 8.25758 } },
+						}
+					},
+				},
+				Offset1_2 = Offset {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Position = Input {
+							Value = { 0.8334, 0.75 },
+							Expression = "Rectangle1_2.Center",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				Group4 = GroupOperator {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = ordered() {
+						Input1 = InstanceInput {
+							SourceOp = "Transform1_3",
+							Source = "Input",
+						}
+					},
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Merge1_3",
+							Source = "Output",
+						}
+					},
+					ViewInfo = GroupInfo {
+						Pos = { -165, 140.258 },
+						Flags = {
+							AllowPan = false,
+							GridSnap = true,
+							ConnectedSnap = true,
+							AutoSnap = true,
+							ShowInstance = false,
+							Thumbnails = false,
+							RemoveRouters = true
+						},
+						Size = { 236, 99.3636, 118, 24.2424 },
+						Direction = "Horizontal",
+						PipeStyle = "Orthogonal",
+						Scale = 1,
+						Offset = { 0, 0 }
+					},
+					Tools = ordered() {
+						Merge1_3 = Merge {
+							CtrlWShown = false,
+							Inputs = {
+								Background = Input {
+									SourceOp = "Transform1_3",
+									Source = "Output",
+								},
+								Foreground = Input {
+									SourceOp = "Background1_3",
+									Source = "Output",
+								},
+								Operator = Input { Value = FuID { "Mask" }, },
+								PerformDepthMerge = Input { Value = 0, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 41.2576 } },
+						},
+						Background1_3 = Background {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_3",
+									Source = "Mask",
+								},
+								GlobalOut = Input { Value = 149, },
+								Width = Input { Value = 1920, },
+								Height = Input { Value = 1080, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 8.25758 } },
+						},
+						Transform1_3 = Transform {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_3",
+									Source = "Mask",
+								},
+								MultiplyByMask = Input { Value = 1, },
+								Center = Input {
+									SourceOp = "Offset1_3",
+									Source = "Position",
+								},
+								Size = Input { Value = 0.25, },
+								Input = Input {
+									SourceOp = "MediaIn4",
+									Source = "Output",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 41.2576 } },
+						},
+						Rectangle1_3 = RectangleMask {
+							CtrlWShown = false,
+							Inputs = {
+								ShowViewControls = Input { Value = 0, },
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Center = Input { Value = { 0.875, 0.374079 }, },
+								Width = Input { Value = 0.333333, },
+								Height = Input {
+									Value = 0.333333,
+									Expression = "Width",
+								},
+								CornerRadius = Input {
+									SourceOp = "Publish6",
+									Source = "Value",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 8.25758 } },
+						}
+					},
+				},
+				Offset1_3 = Offset {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Position = Input {
+							Value = { 0.875, 0.374079 },
+							Expression = "Rectangle1_3.Center",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				Group2 = GroupOperator {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = ordered() {
+						Input1 = InstanceInput {
+							SourceOp = "Transform1_1",
+							Source = "Input",
+						}
+					},
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Merge1_1",
+							Source = "Output",
+						}
+					},
+					ViewInfo = GroupInfo {
+						Pos = { -165, 74.2576 },
+						Flags = {
+							AllowPan = false,
+							GridSnap = true,
+							ConnectedSnap = true,
+							AutoSnap = true,
+							ShowInstance = false,
+							Thumbnails = false,
+							RemoveRouters = true
+						},
+						Size = { 236, 99.3636, 118, 24.2424 },
+						Direction = "Horizontal",
+						PipeStyle = "Orthogonal",
+						Scale = 1,
+						Offset = { 0, 0 }
+					},
+					Tools = ordered() {
+						Merge1_1 = Merge {
+							CtrlWShown = false,
+							Inputs = {
+								Background = Input {
+									SourceOp = "Transform1_1",
+									Source = "Output",
+								},
+								Foreground = Input {
+									SourceOp = "Background1_1",
+									Source = "Output",
+								},
+								Operator = Input { Value = FuID { "Mask" }, },
+								PerformDepthMerge = Input { Value = 0, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 41.2576 } },
+						},
+						Transform1_1 = Transform {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_1",
+									Source = "Mask",
+								},
+								MultiplyByMask = Input { Value = 1, },
+								Center = Input {
+									SourceOp = "Offset1_1",
+									Source = "Position",
+								},
+								Size = Input { Value = 0.5, },
+								Input = Input {
+									SourceOp = "MediaIn2",
+									Source = "Output",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 41.2576 } },
+						},
+						Background1_1 = Background {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_1",
+									Source = "Mask",
+								},
+								GlobalOut = Input { Value = 149, },
+								Width = Input { Value = 1920, },
+								Height = Input { Value = 1080, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 8.25758 } },
+						},
+						Rectangle1_1 = RectangleMask {
+							CtrlWShown = false,
+							Inputs = {
+								ShowViewControls = Input { Value = 0, },
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Center = Input { Value = { 0.5, 0.75 }, },
+								Width = Input { Value = 0.333333, },
+								CornerRadius = Input {
+									SourceOp = "Publish6",
+									Source = "Value",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 8.25758 } },
+						}
+					},
+				},
+				Offset1_1 = Offset {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Position = Input {
+							Value = { 0.5, 0.75 },
+							Expression = "Rectangle1_1.Center",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				Group5 = GroupOperator {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = ordered() {
+						Input1 = InstanceInput {
+							SourceOp = "Transform1_4",
+							Source = "Input",
+						}
+					},
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Merge1_4",
+							Source = "Output",
+						}
+					},
+					ViewInfo = GroupInfo {
+						Pos = { -165, 173.258 },
+						Flags = {
+							AllowPan = false,
+							GridSnap = true,
+							ConnectedSnap = true,
+							AutoSnap = true,
+							ShowInstance = false,
+							Thumbnails = false,
+							RemoveRouters = true
+						},
+						Size = { 236, 99.3636, 118, 24.2424 },
+						Direction = "Horizontal",
+						PipeStyle = "Orthogonal",
+						Scale = 1,
+						Offset = { 0, 0 }
+					},
+					Tools = ordered() {
+						Transform1_4 = Transform {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_4",
+									Source = "Mask",
+								},
+								MultiplyByMask = Input { Value = 1, },
+								Center = Input {
+									SourceOp = "Offset1_4",
+									Source = "Position",
+								},
+								Size = Input { Value = 0.25, },
+								Input = Input {
+									SourceOp = "MediaIn5",
+									Source = "Output",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 41.2576 } },
+						},
+						Merge1_4 = Merge {
+							CtrlWShown = false,
+							Inputs = {
+								Background = Input {
+									SourceOp = "Transform1_4",
+									Source = "Output",
+								},
+								Foreground = Input {
+									SourceOp = "Background1_4",
+									Source = "Output",
+								},
+								Operator = Input { Value = FuID { "Mask" }, },
+								PerformDepthMerge = Input { Value = 0, },
+								ReferenceSize = Input { Value = 1, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 41.2576 } },
+						},
+						Background1_4 = Background {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_4",
+									Source = "Mask",
+								},
+								GlobalOut = Input { Value = 149, },
+								Width = Input { Value = 1920, },
+								Height = Input { Value = 1080, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 8.25757 } },
+						},
+						Rectangle1_4 = RectangleMask {
+							CtrlWShown = false,
+							Inputs = {
+								ShowViewControls = Input { Value = 0, },
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Center = Input { Value = { 0.6255, 0.374679 }, },
+								Width = Input { Value = 0.333333, },
+								Height = Input {
+									Value = 0.333333,
+									Expression = "Width",
+								},
+								CornerRadius = Input {
+									SourceOp = "Publish6",
+									Source = "Value",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 8.25757 } },
+						}
+					},
+				},
+				Offset1_4 = Offset {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Position = Input {
+							Value = { 0.6255, 0.374679 },
+							Expression = "Rectangle1_4.Center",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				Group6 = GroupOperator {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = ordered() {
+						Input1 = InstanceInput {
+							SourceOp = "Transform1_5",
+							Source = "Input",
+						}
+					},
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Merge1_5",
+							Source = "Output",
+						}
+					},
+					ViewInfo = GroupInfo {
+						Pos = { -165, 206.258 },
+						Flags = {
+							AllowPan = false,
+							GridSnap = true,
+							ConnectedSnap = true,
+							AutoSnap = true,
+							ShowInstance = false,
+							Thumbnails = false,
+							RemoveRouters = true
+						},
+						Size = { 236, 99.3636, 118, 24.2424 },
+						Direction = "Horizontal",
+						PipeStyle = "Orthogonal",
+						Scale = 1,
+						Offset = { 0, 0 }
+					},
+					Tools = ordered() {
+						Merge1_5 = Merge {
+							CtrlWShown = false,
+							Inputs = {
+								Background = Input {
+									SourceOp = "Transform1_5",
+									Source = "Output",
+								},
+								Foreground = Input {
+									SourceOp = "Background1_6",
+									Source = "Output",
+								},
+								Operator = Input { Value = FuID { "Mask" }, },
+								PerformDepthMerge = Input { Value = 0, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 41.2576 } },
+						},
+						Transform1_5 = Transform {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_5",
+									Source = "Mask",
+								},
+								MultiplyByMask = Input { Value = 1, },
+								Center = Input {
+									SourceOp = "Offset1_5",
+									Source = "Position",
+								},
+								Size = Input { Value = 0.25, },
+								Input = Input {
+									SourceOp = "MediaIn6",
+									Source = "Output",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 41.2576 } },
+						},
+						Background1_6 = Background {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_5",
+									Source = "Mask",
+								},
+								GlobalOut = Input { Value = 149, },
+								Width = Input { Value = 1920, },
+								Height = Input { Value = 1080, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 8.25757 } },
+						},
+						Rectangle1_5 = RectangleMask {
+							CtrlWShown = false,
+							Inputs = {
+								ShowViewControls = Input { Value = 0, },
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Center = Input { Value = { 0.375, 0.374679 }, },
+								Width = Input { Value = 0.333333, },
+								Height = Input {
+									Value = 0.333333,
+									Expression = "Width",
+								},
+								CornerRadius = Input {
+									SourceOp = "Publish6",
+									Source = "Value",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 8.25757 } },
+						}
+					},
+				},
+				Offset1_5 = Offset {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Position = Input {
+							Value = { 0.375, 0.374679 },
+							Expression = "Rectangle1_5.Center",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				Group7 = GroupOperator {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = ordered() {
+						Input1 = InstanceInput {
+							SourceOp = "Transform1_6",
+							Source = "Input",
+						}
+					},
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Merge1_6",
+							Source = "Output",
+						}
+					},
+					ViewInfo = GroupInfo {
+						Pos = { -165, 239.258 },
+						Flags = {
+							AllowPan = false,
+							GridSnap = true,
+							ConnectedSnap = true,
+							AutoSnap = true,
+							ShowInstance = false,
+							Thumbnails = false,
+							RemoveRouters = true
+						},
+						Size = { 236, 99.3636, 118, 24.2424 },
+						Direction = "Horizontal",
+						PipeStyle = "Orthogonal",
+						Scale = 1,
+						Offset = { 0, 0 }
+					},
+					Tools = ordered() {
+						Merge1_6 = Merge {
+							CtrlWShown = false,
+							Inputs = {
+								Background = Input {
+									SourceOp = "Transform1_6",
+									Source = "Output",
+								},
+								Foreground = Input {
+									SourceOp = "Background1_5",
+									Source = "Output",
+								},
+								Operator = Input { Value = FuID { "Mask" }, },
+								PerformDepthMerge = Input { Value = 0, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 41.2576 } },
+						},
+						Transform1_6 = Transform {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_6",
+									Source = "Mask",
+								},
+								MultiplyByMask = Input { Value = 1, },
+								Center = Input {
+									SourceOp = "Offset1_6",
+									Source = "Position",
+								},
+								Size = Input { Value = 0.25, },
+								Input = Input {
+									SourceOp = "MediaIn7",
+									Source = "Output",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 41.2576 } },
+						},
+						Background1_5 = Background {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_6",
+									Source = "Mask",
+								},
+								GlobalOut = Input { Value = 149, },
+								Width = Input { Value = 1920, },
+								Height = Input { Value = 1080, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 8.25757 } },
+						},
+						Rectangle1_6 = RectangleMask {
+							CtrlWShown = false,
+							Inputs = {
+								ShowViewControls = Input { Value = 0, },
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Center = Input { Value = { 0.1251, 0.376379 }, },
+								Width = Input { Value = 0.333333, },
+								Height = Input {
+									Value = 0.333333,
+									Expression = "Width",
+								},
+								CornerRadius = Input {
+									SourceOp = "Publish6",
+									Source = "Value",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 8.25757 } },
+						}
+					},
+				},
+				Offset1_6 = Offset {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Position = Input {
+							Value = { 0.1251, 0.376379 },
+							Expression = "Rectangle1_6.Center",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				Group8 = GroupOperator {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = ordered() {
+						Input1 = InstanceInput {
+							SourceOp = "Transform1_7",
+							Source = "Input",
+						}
+					},
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Merge1_7",
+							Source = "Output",
+						}
+					},
+					ViewInfo = GroupInfo {
+						Pos = { -165, 272.258 },
+						Flags = {
+							AllowPan = false,
+							GridSnap = true,
+							ConnectedSnap = true,
+							AutoSnap = true,
+							ShowInstance = false,
+							Thumbnails = false,
+							RemoveRouters = true
+						},
+						Size = { 236, 99.3636, 118, 24.2424 },
+						Direction = "Horizontal",
+						PipeStyle = "Orthogonal",
+						Scale = 1,
+						Offset = { 0, 0 }
+					},
+					Tools = ordered() {
+						Transform1_7 = Transform {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_7",
+									Source = "Mask",
+								},
+								MultiplyByMask = Input { Value = 1, },
+								Center = Input {
+									SourceOp = "Offset1_7",
+									Source = "Position",
+								},
+								Size = Input { Value = 0.25, },
+								Input = Input {
+									SourceOp = "MediaIn8",
+									Source = "Output",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 41.2576 } },
+						},
+						Merge1_7 = Merge {
+							CtrlWShown = false,
+							Inputs = {
+								Background = Input {
+									SourceOp = "Transform1_7",
+									Source = "Output",
+								},
+								Foreground = Input {
+									SourceOp = "Background1_7",
+									Source = "Output",
+								},
+								Operator = Input { Value = FuID { "Mask" }, },
+								PerformDepthMerge = Input { Value = 0, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 41.2576 } },
+						},
+						Background1_7 = Background {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_7",
+									Source = "Mask",
+								},
+								GlobalOut = Input { Value = 149, },
+								Width = Input { Value = 1920, },
+								Height = Input { Value = 1080, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 8.25757 } },
+						},
+						Rectangle1_7 = RectangleMask {
+							CtrlWShown = false,
+							Inputs = {
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Center = Input { Value = { 0.1243, 0.125579 }, },
+								Width = Input { Value = 0.333333, },
+								Height = Input {
+									Value = 0.333333,
+									Expression = "Width",
+								},
+								CornerRadius = Input {
+									SourceOp = "Publish6",
+									Source = "Value",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 8.25757 } },
+						}
+					},
+				},
+				Offset1_7 = Offset {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Position = Input {
+							Value = { 0.1243, 0.125579 },
+							Expression = "Rectangle1_7.Center",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				Group9 = GroupOperator {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = ordered() {
+						Input1 = InstanceInput {
+							SourceOp = "Transform1_8",
+							Source = "Input",
+						}
+					},
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Merge1_8",
+							Source = "Output",
+						}
+					},
+					ViewInfo = GroupInfo {
+						Pos = { -165, 305.258 },
+						Flags = {
+							AllowPan = false,
+							GridSnap = true,
+							ConnectedSnap = true,
+							AutoSnap = true,
+							ShowInstance = false,
+							Thumbnails = false,
+							RemoveRouters = true
+						},
+						Size = { 236, 99.3636, 118, 24.2424 },
+						Direction = "Horizontal",
+						PipeStyle = "Orthogonal",
+						Scale = 1,
+						Offset = { 0, 0 }
+					},
+					Tools = ordered() {
+						Merge1_8 = Merge {
+							CtrlWShown = false,
+							Inputs = {
+								Background = Input {
+									SourceOp = "Transform1_8",
+									Source = "Output",
+								},
+								Foreground = Input {
+									SourceOp = "Background1_8",
+									Source = "Output",
+								},
+								Operator = Input { Value = FuID { "Mask" }, },
+								PerformDepthMerge = Input { Value = 0, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 41.2576 } },
+						},
+						Transform1_8 = Transform {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_8",
+									Source = "Mask",
+								},
+								MultiplyByMask = Input { Value = 1, },
+								Center = Input {
+									SourceOp = "Offset1_8",
+									Source = "Position",
+								},
+								Size = Input { Value = 0.25, },
+								Input = Input {
+									SourceOp = "MediaIn9",
+									Source = "Output",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 41.2576 } },
+						},
+						Background1_8 = Background {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_8",
+									Source = "Mask",
+								},
+								GlobalOut = Input { Value = 149, },
+								Width = Input { Value = 1920, },
+								Height = Input { Value = 1080, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 8.25758 } },
+						},
+						Rectangle1_8 = RectangleMask {
+							CtrlWShown = false,
+							Inputs = {
+								ShowViewControls = Input { Value = 0, },
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Center = Input { Value = { 0.3742, 0.124579 }, },
+								Width = Input { Value = 0.333333, },
+								Height = Input {
+									Value = 0.333333,
+									Expression = "Width",
+								},
+								CornerRadius = Input {
+									SourceOp = "Publish6",
+									Source = "Value",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 8.25758 } },
+						}
+					},
+				},
+				Offset1_8 = Offset {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Position = Input {
+							Value = { 0.3742, 0.124579 },
+							Expression = "Rectangle1_8.Center",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				Group10 = GroupOperator {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = ordered() {
+						Input1 = InstanceInput {
+							SourceOp = "Transform1_9",
+							Source = "Input",
+						}
+					},
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Merge1_9",
+							Source = "Output",
+						}
+					},
+					ViewInfo = GroupInfo {
+						Pos = { -165, 338.258 },
+						Flags = {
+							AllowPan = false,
+							GridSnap = true,
+							ConnectedSnap = true,
+							AutoSnap = true,
+							ShowInstance = false,
+							Thumbnails = false,
+							RemoveRouters = true
+						},
+						Size = { 236, 99.3636, 118, 24.2424 },
+						Direction = "Horizontal",
+						PipeStyle = "Orthogonal",
+						Scale = 1,
+						Offset = { 0, 0 }
+					},
+					Tools = ordered() {
+						Merge1_9 = Merge {
+							CtrlWShown = false,
+							Inputs = {
+								Background = Input {
+									SourceOp = "Transform1_9",
+									Source = "Output",
+								},
+								Foreground = Input {
+									SourceOp = "Background1_9",
+									Source = "Output",
+								},
+								Operator = Input { Value = FuID { "Mask" }, },
+								PerformDepthMerge = Input { Value = 0, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 41.2576 } },
+						},
+						Transform1_9 = Transform {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_9",
+									Source = "Mask",
+								},
+								MultiplyByMask = Input { Value = 1, },
+								Center = Input {
+									SourceOp = "Offset1_9",
+									Source = "Position",
+								},
+								Size = Input { Value = 0.25, },
+								Input = Input {
+									SourceOp = "MediaIn10",
+									Source = "Output",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 41.2576 } },
+						},
+						Background1_9 = Background {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_9",
+									Source = "Mask",
+								},
+								GlobalOut = Input { Value = 149, },
+								Width = Input { Value = 1920, },
+								Height = Input { Value = 1080, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 8.25758 } },
+						},
+						Rectangle1_9 = RectangleMask {
+							CtrlWShown = false,
+							Inputs = {
+								ShowViewControls = Input { Value = 0, },
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Center = Input { Value = { 0.6248, 0.124579 }, },
+								Width = Input { Value = 0.333333, },
+								Height = Input {
+									Value = 0.333333,
+									Expression = "Width",
+								},
+								CornerRadius = Input {
+									SourceOp = "Publish6",
+									Source = "Value",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 8.25758 } },
+						}
+					},
+				},
+				Offset1_9 = Offset {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Position = Input {
+							Value = { 0.6248, 0.124579 },
+							Expression = "Rectangle1_9.Center",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				Group11 = GroupOperator {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = ordered() {
+						Input1 = InstanceInput {
+							SourceOp = "Transform1_10",
+							Source = "Input",
+						}
+					},
+					Outputs = {
+						Output1 = InstanceOutput {
+							SourceOp = "Merge1_10",
+							Source = "Output",
+						}
+					},
+					ViewInfo = GroupInfo {
+						Pos = { -165, 371.258 },
+						Flags = {
+							AllowPan = false,
+							GridSnap = true,
+							ConnectedSnap = true,
+							AutoSnap = true,
+							ShowInstance = false,
+							Thumbnails = false,
+							RemoveRouters = true
+						},
+						Size = { 236, 99.3636, 118, 24.2424 },
+						Direction = "Horizontal",
+						PipeStyle = "Orthogonal",
+						Scale = 1,
+						Offset = { 0, 0 }
+					},
+					Tools = ordered() {
+						Transform1_10 = Transform {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_10",
+									Source = "Mask",
+								},
+								MultiplyByMask = Input { Value = 1, },
+								Center = Input {
+									SourceOp = "Offset1_10",
+									Source = "Position",
+								},
+								Size = Input { Value = 0.25, },
+								Input = Input {
+									SourceOp = "MediaIn11",
+									Source = "Output",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 41.2576 } },
+						},
+						Merge1_10 = Merge {
+							CtrlWShown = false,
+							Inputs = {
+								Background = Input {
+									SourceOp = "Transform1_10",
+									Source = "Output",
+								},
+								Foreground = Input {
+									SourceOp = "Background1_10",
+									Source = "Output",
+								},
+								Operator = Input { Value = FuID { "Mask" }, },
+								PerformDepthMerge = Input { Value = 0, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 41.2576 } },
+						},
+						Background1_10 = Background {
+							CtrlWShown = false,
+							Inputs = {
+								EffectMask = Input {
+									SourceOp = "Rectangle1_10",
+									Source = "Mask",
+								},
+								GlobalOut = Input { Value = 149, },
+								Width = Input { Value = 1920, },
+								Height = Input { Value = 1080, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+							},
+							ViewInfo = OperatorInfo { Pos = { 55, 8.25758 } },
+						},
+						Rectangle1_10 = RectangleMask {
+							CtrlWShown = false,
+							Inputs = {
+								ShowViewControls = Input { Value = 0, },
+								Filter = Input { Value = FuID { "Fast Gaussian" }, },
+								MaskWidth = Input { Value = 1920, },
+								MaskHeight = Input { Value = 1080, },
+								PixelAspect = Input { Value = { 1, 1 }, },
+								UseFrameFormatSettings = Input { Value = 1, },
+								ClippingMode = Input { Value = FuID { "None" }, },
+								Center = Input { Value = { 0.875, 0.124579 }, },
+								Width = Input { Value = 0.333333, },
+								Height = Input {
+									Value = 0.333333,
+									Expression = "Width",
+								},
+								CornerRadius = Input {
+									SourceOp = "Publish6",
+									Source = "Value",
+								},
+							},
+							ViewInfo = OperatorInfo { Pos = { -55, 8.25758 } },
+						}
+					},
+				},
+				Offset1_10 = Offset {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Position = Input {
+							Value = { 0.875, 0.124579 },
+							Expression = "Rectangle1_10.Center",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				AnimControl = Transform {
+					PassThrough = true,
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Center = Input { Expression = "Point(xAxis, yAxis)", },
+						yAxis = Input {
+							SourceOp = "AnimCurves1_1",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 8.25757 } },
+					UserControls = ordered() { yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimCurves1_1 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input {
+							Value = 1,
+							Expression = "iif(((time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate)) < 1, (time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate),1)",
+						},
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						EaseOut = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Lookup = Input {
+							SourceOp = "AnimCurvesonAnimControlLookup",
+							Source = "Value",
+						},
+						Offset = Input { Value = -0.5, },
+						TimeScale = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						TimeOffset = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+					},
+				},
+				Publish1 = PublishFuID {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Value = Input { Value = FuID { "Quart" }, }
+					},
+				},
+				Publish2 = PublishFuID {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Value = Input { Value = FuID { "Cubic" }, }
+					},
+				},
+				AnimCurvesonAnimControlLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				Publish3 = PublishNumber {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Value = Input { Value = 3, },
+					},
+				},
+				Publish4 = PublishNumber {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				AnimIntro = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Center = Input { Expression = "Point(xAxis, yAxis)", },
+						Input = Input {
+							SourceOp = "Shadow1",
+							Source = "Output",
+						},
+						yAxis = Input {
+							SourceOp = "AnimCurves1",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 41.2576 } },
+					UserControls = ordered() { yAxis = { INP_Integer = false, LINKID_DataType = "Number", INP_Default = 0.5, ICS_ControlPage = "Controls", INPID_InputControl = "ScrewControl", LINKS_Name = "yAxis", }, xAxis = { INP_Integer = false, LINKID_DataType = "Number", INP_Default = 0.5, ICS_ControlPage = "Controls", INPID_InputControl = "ScrewControl", LINKS_Name = "xAxis", } }
+				},
+				AnimCurves1 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input {
+							Value = 1,
+							Expression = "iif(((time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate)) < 1, (time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate),1)",
+						},
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						EaseOut = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Lookup = Input {
+							SourceOp = "AnimCurves1Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+					},
+				},
+				AnimCurves1Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				Instance_Shadow1_2 = Shadow {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "Shadow1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Red = Input { Expression = "ShadowColor.Red1" },
+						Green = Input { Expression = "ShadowColor.Green1" },
+						Blue = Input { Expression = "ShadowColor.Blue1" },
+						Alpha = Input { Expression = "ShadowColor.Alpha1" },
+						Input = Input {
+							SourceOp = "Merge1_3",
+							Source = "Output",
+						},
+						Depth = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 140.258 } },
+				},
+				Instance_Shadow1_3 = Shadow {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "Shadow1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Red = Input { Expression = "ShadowColor.Red1" },
+						Green = Input { Expression = "ShadowColor.Green1" },
+						Blue = Input { Expression = "ShadowColor.Blue1" },
+						Alpha = Input { Expression = "ShadowColor.Alpha1" },
+						Input = Input {
+							SourceOp = "Merge1_4",
+							Source = "Output",
+						},
+						Depth = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 173.258 } },
+				},
+				Instance_Shadow1_4 = Shadow {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "Shadow1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Red = Input { Expression = "ShadowColor.Red1" },
+						Green = Input { Expression = "ShadowColor.Green1" },
+						Blue = Input { Expression = "ShadowColor.Blue1" },
+						Alpha = Input { Expression = "ShadowColor.Alpha1" },
+						Input = Input {
+							SourceOp = "Merge1_5",
+							Source = "Output",
+						},
+						Depth = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 206.258 } },
+				},
+				Instance_Shadow1_5 = Shadow {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "Shadow1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Red = Input { Expression = "ShadowColor.Red1" },
+						Green = Input { Expression = "ShadowColor.Green1" },
+						Blue = Input { Expression = "ShadowColor.Blue1" },
+						Alpha = Input { Expression = "ShadowColor.Alpha1" },
+						Input = Input {
+							SourceOp = "Merge1_6",
+							Source = "Output",
+						},
+						Depth = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 239.258 } },
+				},
+				Instance_Shadow1_6 = Shadow {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "Shadow1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Red = Input { Expression = "ShadowColor.Red1" },
+						Green = Input { Expression = "ShadowColor.Green1" },
+						Blue = Input { Expression = "ShadowColor.Blue1" },
+						Alpha = Input { Expression = "ShadowColor.Alpha1" },
+						Input = Input {
+							SourceOp = "Merge1_7",
+							Source = "Output",
+						},
+						Depth = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 272.258 } },
+				},
+				Instance_Shadow1_7 = Shadow {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "Shadow1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Red = Input { Expression = "ShadowColor.Red1" },
+						Green = Input { Expression = "ShadowColor.Green1" },
+						Blue = Input { Expression = "ShadowColor.Blue1" },
+						Alpha = Input { Expression = "ShadowColor.Alpha1" },
+						Input = Input {
+							SourceOp = "Merge1_8",
+							Source = "Output",
+						},
+						Depth = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 305.258 } },
+				},
+				Instance_Shadow1_8 = Shadow {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "Shadow1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Red = Input { Expression = "ShadowColor.Red1" },
+						Green = Input { Expression = "ShadowColor.Green1" },
+						Blue = Input { Expression = "ShadowColor.Blue1" },
+						Alpha = Input { Expression = "ShadowColor.Alpha1" },
+						Input = Input {
+							SourceOp = "Merge1_9",
+							Source = "Output",
+						},
+						Depth = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 338.258 } },
+				},
+				Instance_Shadow1_9 = Shadow {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "Shadow1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Red = Input { Expression = "ShadowColor.Red1" },
+						Green = Input { Expression = "ShadowColor.Green1" },
+						Blue = Input { Expression = "ShadowColor.Blue1" },
+						Alpha = Input { Expression = "ShadowColor.Alpha1" },
+						Input = Input {
+							SourceOp = "Merge1_10",
+							Source = "Output",
+						},
+						Depth = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 371.258 } },
+				},
+				iAnimIntro5 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "AnimIntro",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						TransformNest = Input { },
+						Center = Input { Expression = "Point(xAxis, yAxis)" },
+						ReferenceSize = Input { },
+						Input = Input {
+							SourceOp = "Instance_Shadow1_3",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						yAxis = Input {
+							SourceOp = "AnimCurves6",
+							Source = "Value",
+						},
+						xAxis = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 173.258 } },
+					UserControls = ordered() { yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimCurves6 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input {
+							Value = 1,
+							Expression = "iif(((time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate)) < 1, (time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate),1)",
+						},
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						EaseOut = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Lookup = Input {
+							SourceOp = "AnimCurves6Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						TimeOffset = Input {
+							SourceOp = "Calculation4",
+							Source = "Result",
+						},
+					},
+				},
+				AnimCurves6Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				Calculation4 = Calculation {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						FirstOperand = Input { Value = 0.04, },
+						SecondOperand = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+					},
+				},
+				Merge5 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "iAnimIntro5",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge4",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 173.258 } },
+				},
+				Instance_Shadow1_1 = Shadow {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "Shadow1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Red = Input { Expression = "ShadowColor.Red1" },
+						Green = Input { Expression = "ShadowColor.Green1" },
+						Blue = Input { Expression = "ShadowColor.Blue1" },
+						Alpha = Input { Expression = "ShadowColor.Alpha1" },
+						Input = Input {
+							SourceOp = "Merge1_2",
+							Source = "Output",
+						},
+						Depth = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 107.258 } },
+				},
+				Instance_Shadow1 = Shadow {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "Shadow1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Red = Input { Expression = "ShadowColor.Red1" },
+						Green = Input { Expression = "ShadowColor.Green1" },
+						Blue = Input { Expression = "ShadowColor.Blue1" },
+						Alpha = Input { Expression = "ShadowColor.Alpha1" },
+						Input = Input {
+							SourceOp = "Merge1_1",
+							Source = "Output",
+						},
+						Depth = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 74.2576 } },
+				},
+				iAnimIntro7 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "AnimIntro",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						TransformNest = Input { },
+						Center = Input { Expression = "Point(xAxis, yAxis)" },
+						ReferenceSize = Input { },
+						Input = Input {
+							SourceOp = "Instance_Shadow1_5",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						yAxis = Input {
+							SourceOp = "AnimCurves7",
+							Source = "Value",
+						},
+						xAxis = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 239.258 } },
+					UserControls = ordered() { yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimCurves7 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input {
+							Value = 1,
+							Expression = "iif(((time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate)) < 1, (time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate),1)",
+						},
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						EaseOut = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Lookup = Input {
+							SourceOp = "AnimCurves7Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						TimeOffset = Input {
+							SourceOp = "Calculation6",
+							Source = "Result",
+						},
+					},
+				},
+				AnimCurves7Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				Calculation6 = Calculation {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						FirstOperand = Input { Value = 0.06, },
+						SecondOperand = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+					},
+				},
+				Merge7 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "iAnimIntro7",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge6",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 239.258 } },
+				},
+				iAnimIntro3 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "AnimIntro",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						TransformNest = Input { },
+						Center = Input { Expression = "Point(xAxis, yAxis)" },
+						ReferenceSize = Input { },
+						Input = Input {
+							SourceOp = "Instance_Shadow1_1",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						yAxis = Input {
+							SourceOp = "AnimCurves3",
+							Source = "Value",
+						},
+						xAxis = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 107.258 } },
+					UserControls = ordered() { yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimCurves3 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input {
+							Value = 0.6,
+							Expression = "iif(((time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate)) < 1, (time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate),1)",
+						},
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						EaseOut = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Lookup = Input {
+							SourceOp = "AnimCurves3Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						TimeOffset = Input {
+							SourceOp = "Calculation2",
+							Source = "Result",
+						},
+					},
+				},
+				AnimCurves3Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				Calculation2 = Calculation {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						FirstOperand = Input { Value = 0.02, },
+						SecondOperand = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+					},
+				},
+				Merge3 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "iAnimIntro3",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge2",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 107.258 } },
+				},
+				Merge2 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "iAnimIntro2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "AnimIntro",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 74.2576 } },
+				},
+				Merge4 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "iAnimIntro4",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge3",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 140.258 } },
+				},
+				iAnimIntro8 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "AnimIntro",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						TransformNest = Input { },
+						Center = Input { Expression = "Point(xAxis, yAxis)" },
+						ReferenceSize = Input { },
+						Input = Input {
+							SourceOp = "Instance_Shadow1_6",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						yAxis = Input {
+							SourceOp = "AnimCurves8",
+							Source = "Value",
+						},
+						xAxis = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 272.258 } },
+					UserControls = ordered() { yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimCurves8 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input {
+							Value = 1,
+							Expression = "iif(((time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate)) < 1, (time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate),1)",
+						},
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						EaseOut = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Lookup = Input {
+							SourceOp = "AnimCurves8Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						TimeOffset = Input {
+							SourceOp = "Calculation7",
+							Source = "Result",
+						},
+					},
+				},
+				AnimCurves8Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				Calculation7 = Calculation {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						FirstOperand = Input { Value = 0.07, },
+						SecondOperand = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+					},
+				},
+				iAnimIntro6 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "AnimIntro",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						TransformNest = Input { },
+						Center = Input { Expression = "Point(xAxis, yAxis)" },
+						ReferenceSize = Input { },
+						Input = Input {
+							SourceOp = "Instance_Shadow1_4",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						yAxis = Input {
+							SourceOp = "AnimCurves5",
+							Source = "Value",
+						},
+						xAxis = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 206.258 } },
+					UserControls = ordered() { yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimCurves5 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input {
+							Value = 1,
+							Expression = "iif(((time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate)) < 1, (time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate),1)",
+						},
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						EaseOut = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Lookup = Input {
+							SourceOp = "AnimCurves5Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						TimeOffset = Input {
+							SourceOp = "Calculation5",
+							Source = "Result",
+						},
+					},
+				},
+				AnimCurves5Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				Calculation5 = Calculation {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						FirstOperand = Input { Value = 0.05, },
+						SecondOperand = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+					},
+				},
+				iAnimIntro4 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "AnimIntro",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						TransformNest = Input { },
+						Center = Input { Expression = "Point(xAxis, yAxis)" },
+						ReferenceSize = Input { },
+						Input = Input {
+							SourceOp = "Instance_Shadow1_2",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						yAxis = Input {
+							SourceOp = "AnimCurves4",
+							Source = "Value",
+						},
+						xAxis = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 140.258 } },
+					UserControls = ordered() { yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimCurves4 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input {
+							Value = 1,
+							Expression = "iif(((time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate)) < 1, (time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate),1)",
+						},
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						EaseOut = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Lookup = Input {
+							SourceOp = "AnimCurves4Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						TimeOffset = Input {
+							SourceOp = "Calculation3",
+							Source = "Result",
+						},
+					},
+				},
+				AnimCurves4Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				Calculation3 = Calculation {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						FirstOperand = Input { Value = 0.03, },
+						SecondOperand = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+					},
+				},
+				Merge6 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "iAnimIntro6",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge5",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 206.258 } },
+				},
+				iAnimIntro2 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "AnimIntro",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						TransformNest = Input { },
+						Center = Input { Expression = "Point(xAxis, yAxis)" },
+						ReferenceSize = Input { },
+						Input = Input {
+							SourceOp = "Instance_Shadow1",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						yAxis = Input {
+							SourceOp = "AnimCurves2",
+							Source = "Value",
+						},
+						xAxis = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 74.2576 } },
+					UserControls = ordered() { yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimCurves2 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input {
+							Value = 0.6,
+							Expression = "iif(((time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate)) < 1, (time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate),1)",
+						},
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						EaseOut = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Lookup = Input {
+							SourceOp = "AnimCurves2Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						TimeOffset = Input {
+							SourceOp = "Calculation1",
+							Source = "Result",
+						},
+					},
+				},
+				AnimCurves2Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				Calculation1 = Calculation {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						FirstOperand = Input { Value = 0.01, },
+						SecondOperand = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+					},
+				},
+				iAnimImtro11 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "AnimIntro",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						TransformNest = Input { },
+						Center = Input { Expression = "Point(xAxis, yAxis)" },
+						ReferenceSize = Input { },
+						Input = Input {
+							SourceOp = "Instance_Shadow1_9",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						yAxis = Input {
+							SourceOp = "AnimCurves11",
+							Source = "Value",
+						},
+						xAxis = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 371.258 } },
+					UserControls = ordered() { yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimCurves11 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input {
+							Value = 1,
+							Expression = "iif(((time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate)) < 1, (time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate),1)",
+						},
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						EaseOut = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Lookup = Input {
+							SourceOp = "AnimCurves11Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						TimeOffset = Input {
+							SourceOp = "Calculation10",
+							Source = "Result",
+						},
+					},
+				},
+				AnimCurves11Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				Calculation10 = Calculation {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						FirstOperand = Input { Value = 0.1, },
+						SecondOperand = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+					},
+				},
+				Merge8 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "iAnimIntro8",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge7",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 272.258 } },
+				},
+				Merge9 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "iAnimIntro9",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge8",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 305.258 } },
+				},
+				iAnimIntro9 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "AnimIntro",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						TransformNest = Input { },
+						Center = Input { Expression = "Point(xAxis, yAxis)" },
+						ReferenceSize = Input { },
+						Input = Input {
+							SourceOp = "Instance_Shadow1_7",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						yAxis = Input {
+							SourceOp = "AnimCurves9",
+							Source = "Value",
+						},
+						xAxis = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 305.258 } },
+					UserControls = ordered() { yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimCurves9 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input {
+							Value = 1,
+							Expression = "iif(((time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate)) < 1, (time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate),1)",
+						},
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						EaseOut = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Lookup = Input {
+							SourceOp = "AnimCurves9Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						TimeOffset = Input {
+							SourceOp = "Calculation8",
+							Source = "Result",
+						},
+					},
+				},
+				AnimCurves9Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				Calculation8 = Calculation {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						FirstOperand = Input { Value = 0.08, },
+						SecondOperand = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+					},
+				},
+				iAnimIntro10 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					SourceOp = "AnimIntro",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						TransformNest = Input { },
+						Center = Input { Expression = "Point(xAxis, yAxis)" },
+						ReferenceSize = Input { },
+						Input = Input {
+							SourceOp = "Instance_Shadow1_8",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						yAxis = Input {
+							SourceOp = "AnimCurves10",
+							Source = "Value",
+						},
+						xAxis = Input { }
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 338.258 } },
+					UserControls = ordered() { yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimCurves10 = LUTLookup {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input {
+							Value = 1,
+							Expression = "iif(((time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate)) < 1, (time-comp.RenderStart)/(comp:GetPrefs().Comp.FrameFormat.Rate),1)",
+						},
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						EaseOut = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Lookup = Input {
+							SourceOp = "AnimCurves10Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input {
+							SourceOp = "Publish3",
+							Source = "Value",
+						},
+						TimeOffset = Input {
+							SourceOp = "Calculation9",
+							Source = "Result",
+						},
+					},
+				},
+				AnimCurves10Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+				},
+				Calculation9 = Calculation {
+					CtrlWZoom = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						FirstOperand = Input { Value = 0.09, },
+						SecondOperand = Input {
+							SourceOp = "Publish4",
+							Source = "Value",
+						},
+					},
+				},
+				Merge10 = Merge {
+					CtrlWShown = false,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "iAnimIntro10",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge9",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 338.258 } },
+				},
+				M1 = Merge {
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					NameSet = true,
+					CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Collage\\" } } },
+					Inputs = {
+						Background = Input {
+							SourceOp = "iAnimImtro11",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Merge10",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+						BA = Input { Value = 1, },
+						LabelAdvanceControlsHide = Input { Expression = "iif(BA == 1,1,0)", },
+						LabelMediaControls = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 330, 371.258 } },
+					UserControls = ordered() {
+						BA = {
+							{ MBTNCS_ToolTip = "Basic Controls", MBTNC_AddButton = "Basic" },
+							{ MBTNCS_ToolTip = "Advanced Controls", MBTNC_AddButton = "Advanced" },
+							INP_Integer = false,
+							INPID_InputControl = "MultiButtonControl",
+							MBTNC_ShowBasicButton = true,
+							LINKID_DataType = "Number",
+							INP_Passive = true,
+							INP_External = false,
+							IC_NoLabel = true,
+							MBTNC_ShowName = true,
+							MBTNC_StretchToFit = true,
+							MBTNC_ShowToolTip = true,
+							LINKS_Name = "BA",
+						},
+						LabelAdvanceControlsHide = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							INPID_InputControl = "LabelControl",
+							LBLC_NumInputs = 36,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							INP_Passive = true,
+							LINKS_Name = "",
+							IC_Visible = false,
+						},
+						LabelTrackSelector = {
+							LBLC_DropDownButton = true,
+							INP_Integer = false,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 11,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "<p style=\"font-size: 12px; color:orange; font-style:normal; text-align:left;\">Track Selector</p>",
+						},
+						LabelMediaControls = {
+							LBLC_DropDownButton = true,
+							INP_Integer = false,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LBLC_NumInputs = 22,
+							INP_Passive = true,
+							INPID_InputControl = "LabelControl",
+							LINKS_Name = "<p style=\"font-size: 12px; color:orange; font-style:normal; text-align:left;\">Media Controls</p>",
+						},
+						LabelShadowOffset = {
+							INP_Integer = false,
+							LBLC_DropDownButton = true,
+							INPID_InputControl = "LabelControl",
+							LBLC_NumInputs = 2,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							INP_Passive = true,
+							LINKS_Name = "",
+							IC_Visible = false,
+						},
+						Tutorial = {
+							ICD_Width = 1,
+							INP_Integer = false,
+							LINKID_DataType = "Number",
+							ICS_ControlPage = "Common",
+							BTNCS_Execute = "",
+							INPID_InputControl = "ButtonControl",
+							IC_NoLabel = false,
+							LINKS_Name = "Resolve Assets",
+						},
+						LabelPositionPresets = {
+							INP_Integer = false,
+							LBLC_DropDownButton = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_NumInputs = 3,
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							LINKS_Name = "<p style=\"font-size: 14px; color:yellow; font-style:normal; text-align:center;\">Animation Presets</p>",
+						},
+						Presets01 = {
+							ICD_Width = 0.33,
+							INP_Integer = true,
+							LBLC_MultiLine = true,
+							LINKID_DataType = "Number",
+							BTNCS_Execute = "AnimCurves1:SetInput('Scale', -1.0)\n AnimCurves1:SetInput('Offset', 1.5)\n AnimCurves2:SetInput('Scale', -1.0)\n AnimCurves2:SetInput('Offset', 1.5)AnimCurves3:SetInput('Scale', -1.0)\n AnimCurves3:SetInput('Offset', 1.5)AnimCurves4:SetInput('Scale', -1.0)\n AnimCurves4:SetInput('Offset', 1.5)AnimCurves5:SetInput('Scale', -1.0)\n AnimCurves5:SetInput('Offset', 1.5)AnimCurves6:SetInput('Scale', -1.0)\n AnimCurves6:SetInput('Offset', 1.5)AnimCurves7:SetInput('Scale', -1.0)\n AnimCurves7:SetInput('Offset', 1.5)AnimCurves8:SetInput('Scale', -1.0)\n AnimCurves8:SetInput('Offset', 1.5)AnimCurves9:SetInput('Scale', -1.0)\n AnimCurves9:SetInput('Offset', 1.5)AnimCurves10:SetInput('Scale', -1.0)\n AnimCurves10:SetInput('Offset', 1.5)AnimCurves11:SetInput('Scale', -1.0)\n AnimCurves11:SetInput('Offset', 1.5)AnimCurves12:SetInput('Scale', -1.0)\n AnimCurves12:SetInput('Offset', 1.5)AnimCurves13:SetInput('Scale', -1.0)\n AnimCurves13:SetInput('Offset', 1.5)AnimCurves14:SetInput('Scale', -1.0)\n AnimCurves14:SetInput('Offset', 1.5)AnimCurves15:SetInput('Scale', -1.0)\n AnimCurves15:SetInput('Offset', 1.5)AnimCurves16:SetInput('Scale', -1.0)\n AnimCurves16:SetInput('Offset', 1.5)\n AnimCurves1:SetInput('TimeOffset', 0.00)\n AnimCurves2:SetInput('TimeOffset', 0.01)\n AnimCurves3:SetInput('TimeOffset', 0.02)\n AnimCurves4:SetInput('TimeOffset', 0.03)\n AnimCurves5:SetInput('TimeOffset', 0.05)\n AnimCurves6:SetInput('TimeOffset', 0.04)\n AnimCurves7:SetInput('TimeOffset', 0.06)\n AnimCurves8:SetInput('TimeOffset', 0.07)\n AnimCurves9:SetInput('TimeOffset', 0.08)\n AnimCurves10:SetInput('TimeOffset', 0.09)\n AnimCurves11:SetInput('TimeOffset', 0.10)\n AnimCurves12:SetInput('TimeOffset', 0.11)\n AnimCurves13:SetInput('TimeOffset', 0.12)\n AnimCurves14:SetInput('TimeOffset', 0.13)\n AnimCurves15:SetInput('TimeOffset', 0.14)\n AnimCurves16:SetInput('TimeOffset', 0.15)",
+							INPID_InputControl = "ButtonControl",
+							IC_NoLabel = true,
+							LINKS_Name = "Drop Down",
+						},
+						Presets02 = {
+							ICD_Width = 0.33,
+							INP_Integer = false,
+							LINKID_DataType = "Number",
+							BTNCS_Execute = "AnimCurves1:SetInput('Scale', -1.0)\n AnimCurves1:SetInput('Offset', 1.5)\n AnimCurves2:SetInput('Scale', -1.0)\n AnimCurves2:SetInput('Offset', 1.5)AnimCurves3:SetInput('Scale', -1.0)\n AnimCurves3:SetInput('Offset', 1.5)AnimCurves4:SetInput('Scale', -1.0)\n AnimCurves4:SetInput('Offset', 1.5)AnimCurves5:SetInput('Scale', -1.0)\n AnimCurves5:SetInput('Offset', 1.5)AnimCurves6:SetInput('Scale', -1.0)\n AnimCurves6:SetInput('Offset', 1.5)AnimCurves7:SetInput('Scale', -1.0)\n AnimCurves7:SetInput('Offset', 1.5)AnimCurves8:SetInput('Scale', -1.0)\n AnimCurves8:SetInput('Offset', 1.5)AnimCurves9:SetInput('Scale', 1.0)\n AnimCurves9:SetInput('Offset', -0.5)AnimCurves10:SetInput('Scale', 1.0)\n AnimCurves10:SetInput('Offset', -0.5)AnimCurves11:SetInput('Scale', 1.0)\n AnimCurves11:SetInput('Offset', -0.5)AnimCurves12:SetInput('Scale', 1.0)\n AnimCurves12:SetInput('Offset', -0.5)AnimCurves13:SetInput('Scale', 1.0)\n AnimCurves13:SetInput('Offset', -0.5)AnimCurves14:SetInput('Scale', 1.0)\n AnimCurves14:SetInput('Offset', -0.5)AnimCurves15:SetInput('Scale', 1.0)\n AnimCurves15:SetInput('Offset', -0.5)AnimCurves16:SetInput('Scale', 1.0)\n AnimCurves16:SetInput('Offset', -0.5)\n AnimCurves1:SetInput('TimeOffset', 0.04)\n AnimCurves2:SetInput('TimeOffset', 0.05)\n AnimCurves3:SetInput('TimeOffset', 0.06)\n AnimCurves4:SetInput('TimeOffset', 0.07)\n AnimCurves5:SetInput('TimeOffset', 0.01)\n AnimCurves6:SetInput('TimeOffset', 0.00)\n AnimCurves7:SetInput('TimeOffset', 0.02)\n AnimCurves8:SetInput('TimeOffset', 0.03)\n AnimCurves9:SetInput('TimeOffset', 0.00)\n AnimCurves10:SetInput('TimeOffset', 0.01)\n AnimCurves11:SetInput('TimeOffset', 0.02)\n AnimCurves12:SetInput('TimeOffset', 0.03)\n AnimCurves13:SetInput('TimeOffset', 0.04)\n AnimCurves14:SetInput('TimeOffset', 0.05)\n AnimCurves15:SetInput('TimeOffset', 0.06)\n AnimCurves16:SetInput('TimeOffset', 0.07)",
+							IC_NoLabel = true,
+							INPID_InputControl = "ButtonControl",
+							LINKS_Name = "Opposite Direction",
+						},
+						Presets03 = {
+							ICD_Width = 0.33,
+							INP_Integer = false,
+							LINKID_DataType = "Number",
+							BTNCS_Execute = "AnimCurves1:SetInput('Scale', 1.0)\n AnimCurves1:SetInput('Offset', -0.5)\n AnimCurves2:SetInput('Scale', 1.0)\n AnimCurves2:SetInput('Offset', -0.5)AnimCurves3:SetInput('Scale', 1.0)\n AnimCurves3:SetInput('Offset', -0.5)AnimCurves4:SetInput('Scale', 1.0)\n AnimCurves4:SetInput('Offset', -0.5)AnimCurves5:SetInput('Scale', 1.0)\n AnimCurves5:SetInput('Offset', -0.5)AnimCurves6:SetInput('Scale', 1.0)\n AnimCurves6:SetInput('Offset', -0.5)AnimCurves7:SetInput('Scale', 1.0)\n AnimCurves7:SetInput('Offset', -0.5)AnimCurves8:SetInput('Scale', 1.0)\n AnimCurves8:SetInput('Offset', -0.5)AnimCurves9:SetInput('Scale', 1.0)\n AnimCurves9:SetInput('Offset', -0.5)AnimCurves10:SetInput('Scale', 1.0)\n AnimCurves10:SetInput('Offset', -0.5)AnimCurves11:SetInput('Scale', 1.0)\n AnimCurves11:SetInput('Offset', -0.5)AnimCurves12:SetInput('Scale', 1.0)\n AnimCurves12:SetInput('Offset', -0.5)AnimCurves13:SetInput('Scale', 1.0)\n AnimCurves13:SetInput('Offset', -0.5)AnimCurves14:SetInput('Scale', 1.0)\n AnimCurves14:SetInput('Offset', -0.5)AnimCurves15:SetInput('Scale', 1.0)\n AnimCurves15:SetInput('Offset', -0.5)AnimCurves16:SetInput('Scale', 1.0)\n AnimCurves16:SetInput('Offset', -0.5)\n AnimCurves1:SetInput('TimeOffset', 0.00)\n AnimCurves2:SetInput('TimeOffset', 0.01)\n AnimCurves3:SetInput('TimeOffset', 0.02)\n AnimCurves4:SetInput('TimeOffset', 0.03)\n AnimCurves5:SetInput('TimeOffset', 0.05)\n AnimCurves6:SetInput('TimeOffset', 0.04)\n AnimCurves7:SetInput('TimeOffset', 0.06)\n AnimCurves8:SetInput('TimeOffset', 0.07)\n AnimCurves9:SetInput('TimeOffset', 0.08)\n AnimCurves10:SetInput('TimeOffset', 0.09)\n AnimCurves11:SetInput('TimeOffset', 0.10)\n AnimCurves12:SetInput('TimeOffset', 0.11)\n AnimCurves13:SetInput('TimeOffset', 0.12)\n AnimCurves14:SetInput('TimeOffset', 0.13)\n AnimCurves15:SetInput('TimeOffset', 0.14)\n AnimCurves16:SetInput('TimeOffset', 0.15)",
+							IC_NoLabel = true,
+							INPID_InputControl = "ButtonControl",
+							LINKS_Name = "Double Up",
+						},
+						Logo1 = {
+							ICD_Width = 0.3,
+							INP_Integer = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_Align = { Name = "Center" },
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LINKS_Name = "							 <img src='data:image/png;base64,>iVBORw0KGgoAAAANSUhEUgAAAGgAAAA6CAYAAABcWhxdAAAFWWlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwNCIKICAgZXhpZjpQaXhlbFlEaW1lbnNpb249IjU4IgogICBleGlmOkNvbG9yU3BhY2U9IjEiCiAgIHRpZmY6SW1hZ2VXaWR0aD0iMTA0IgogICB0aWZmOkltYWdlTGVuZ3RoPSI1OCIKICAgdGlmZjpSZXNvbHV0aW9uVW5pdD0iMiIKICAgdGlmZjpYUmVzb2x1dGlvbj0iNzIvMSIKICAgdGlmZjpZUmVzb2x1dGlvbj0iNzIvMSIKICAgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIKICAgcGhvdG9zaG9wOklDQ1Byb2Zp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					 ",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							IC_NoReset = true,
+						},
+						Logo2 = {
+							ICD_Width = 0.3,
+							INP_Integer = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_Align = { Name = "Center" },
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LINKS_Name = "							 <img src='data:image/png;base64,>iVBORw0KGgoAAAANSUhEUgAAAGgAAAA6CAYAAABcWhxdAAAFWWlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwNCIKICAgZXhpZjpQaXhlbFlEaW1lbnNpb249IjU4IgogICBleGlmOkNvbG9yU3BhY2U9IjEiCiAgIHRpZmY6SW1hZ2VXaWR0aD0iMTA0IgogICB0aWZmOkltYWdlTGVuZ3RoPSI1OCIKICAgdGlmZjpSZXNvbHV0aW9uVW5pdD0iMiIKICAgdGlmZjpYUmVzb2x1dGlvbj0iNzIvMSIKICAgdGlmZjpZUmVzb2x1dGlvbj0iNzIvMSIKICAgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIKICAgcGhvdG9zaG9wOklDQ1Byb2Zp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						 ",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							IC_NoReset = true,
+						},
+						Logo3 = {
+							ICD_Width = 0.3,
+							INP_Integer = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_Align = { Name = "Left" },
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LINKS_Name = "<img src='data:image/png;base64,>iVBORw0KGgoAAAANSUhEUgAAAGgAAAA6CAYAAABcWhxdAAAFWWlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwNCIKICAgZXhpZjpQaXhlbFlEaW1lbnNpb249IjU4IgogICBleGlmOkNvbG9yU3BhY2U9IjEiCiAgIHRpZmY6SW1hZ2VXaWR0aD0iMTA0IgogICB0aWZmOkltYWdlTGVuZ3RoPSI1OCIKICAgdGlmZjpSZXNvbHV0aW9uVW5pdD0iMiIKICAgdGlmZjpYUmVzb2x1dGlvbj0iNzIvMSIKICAgdGlmZjpZUmVzb2x1dGlvbj0iNzIvMSIKICAgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIKICAgcGhvdG9zaG9wOklDQ1Byb2Zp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						 ",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							IC_NoReset = true,
+						},
+						Presets04 = {
+							ICD_Width = 0.33,
+							INP_Integer = false,
+							LINKID_DataType = "Number",
+							BTNCS_Execute = "AnimCurves1:SetInput('Scale', -1.0)\n AnimCurves1:SetInput('Offset', 1.5)\n AnimCurves2:SetInput('Scale', -1.0)\n AnimCurves2:SetInput('Offset', 1.5)AnimCurves3:SetInput('Scale', -1.0)\n AnimCurves3:SetInput('Offset', 1.5)AnimCurves4:SetInput('Scale', -1.0)\n AnimCurves4:SetInput('Offset', 1.5)AnimCurves5:SetInput('Scale', -1.0)\n AnimCurves5:SetInput('Offset', 1.5)AnimCurves6:SetInput('Scale', -1.0)\n AnimCurves6:SetInput('Offset', 1.5)AnimCurves7:SetInput('Scale', -1.0)\n AnimCurves7:SetInput('Offset', 1.5)AnimCurves8:SetInput('Scale', -1.0)\n AnimCurves8:SetInput('Offset', 1.5)AnimCurves9:SetInput('Scale', -1.0)\n AnimCurves9:SetInput('Offset', 1.5)AnimCurves10:SetInput('Scale', -1.0)\n AnimCurves10:SetInput('Offset', 1.5)AnimCurves11:SetInput('Scale', -1.0)\n AnimCurves11:SetInput('Offset', 1.5)AnimCurves12:SetInput('Scale', -1.0)\n AnimCurves12:SetInput('Offset', 1.5)AnimCurves13:SetInput('Scale', -1.0)\n AnimCurves13:SetInput('Offset', 1.5)AnimCurves14:SetInput('Scale', -1.0)\n AnimCurves14:SetInput('Offset', 1.5)AnimCurves15:SetInput('Scale', -1.0)\n AnimCurves15:SetInput('Offset', 1.5)AnimCurves16:SetInput('Scale', -1.0)\n AnimCurves16:SetInput('Offset', 1.5)\n AnimCurves1:SetInput('TimeOffset', 0.00)\n AnimCurves2:SetInput('TimeOffset', 0.00)\n AnimCurves3:SetInput('TimeOffset', 0.00)\n AnimCurves4:SetInput('TimeOffset', 0.00)\n AnimCurves5:SetInput('TimeOffset', 0.05)\n AnimCurves6:SetInput('TimeOffset', 0.05)\n AnimCurves7:SetInput('TimeOffset', 0.05)\n AnimCurves8:SetInput('TimeOffset', 0.05)\n AnimCurves9:SetInput('TimeOffset', 0.10)\n AnimCurves10:SetInput('TimeOffset', 0.10)\n AnimCurves11:SetInput('TimeOffset', 0.10)\n AnimCurves12:SetInput('TimeOffset', 0.10)\n AnimCurves13:SetInput('TimeOffset', 0.15)\n AnimCurves14:SetInput('TimeOffset', 0.15)\n AnimCurves15:SetInput('TimeOffset', 0.15)\n AnimCurves16:SetInput('TimeOffset', 0.15)",
+							IC_NoLabel = true,
+							INPID_InputControl = "ButtonControl",
+							LINKS_Name = "Line Down",
+						},
+						Presets05 = {
+							ICD_Width = 0.33,
+							INP_Integer = false,
+							LINKID_DataType = "Number",
+							BTNCS_Execute = "AnimCurves1:SetInput('Scale', 1.0)\n AnimCurves1:SetInput('Offset', -0.5)\n AnimCurves2:SetInput('Scale', -1.0)\n AnimCurves2:SetInput('Offset', 1.5)AnimCurves3:SetInput('Scale', 1.0)\n AnimCurves3:SetInput('Offset', -0.5)AnimCurves4:SetInput('Scale', -1.0)\n AnimCurves4:SetInput('Offset', 1.5)AnimCurves5:SetInput('Scale', -1.0)\n AnimCurves5:SetInput('Offset', 1.5)AnimCurves6:SetInput('Scale', 1.0)\n AnimCurves6:SetInput('Offset', -0.5)AnimCurves7:SetInput('Scale', 1.0)\n AnimCurves7:SetInput('Offset', -0.5)AnimCurves8:SetInput('Scale', -1.0)\n AnimCurves8:SetInput('Offset', 1.5)AnimCurves9:SetInput('Scale', 1.0)\n AnimCurves9:SetInput('Offset', -0.5)AnimCurves10:SetInput('Scale', -1.0)\n AnimCurves10:SetInput('Offset', 1.5)AnimCurves11:SetInput('Scale', 1.0)\n AnimCurves11:SetInput('Offset', -0.5)AnimCurves12:SetInput('Scale', -1.0)\n AnimCurves12:SetInput('Offset',1.5)AnimCurves13:SetInput('Scale', 1.0)\n AnimCurves13:SetInput('Offset', -0.5)AnimCurves14:SetInput('Scale', -1.0)\n AnimCurves14:SetInput('Offset', 1.5)AnimCurves15:SetInput('Scale', 1.0)\n AnimCurves15:SetInput('Offset', -0.5)AnimCurves16:SetInput('Scale', -1.0)\n AnimCurves16:SetInput('Offset', 1.5)\n AnimCurves1:SetInput('TimeOffset', 0.00)\n AnimCurves2:SetInput('TimeOffset', 0.15)\n AnimCurves3:SetInput('TimeOffset', 0.00)\n AnimCurves4:SetInput('TimeOffset', 0.15)\n AnimCurves5:SetInput('TimeOffset', 0.10)\n AnimCurves6:SetInput('TimeOffset', 0.05)\n AnimCurves7:SetInput('TimeOffset', 0.05)\n AnimCurves8:SetInput('TimeOffset', 0.10)\n AnimCurves9:SetInput('TimeOffset', 0.10)\n AnimCurves10:SetInput('TimeOffset', 0.05)\n AnimCurves11:SetInput('TimeOffset', 0.10)\n AnimCurves12:SetInput('TimeOffset', 0.05)\n AnimCurves13:SetInput('TimeOffset', 0.15)\n AnimCurves14:SetInput('TimeOffset', 0.00)\n AnimCurves15:SetInput('TimeOffset', 0.15)\n AnimCurves16:SetInput('TimeOffset', 0.00)",
+							IC_NoLabel = true,
+							INPID_InputControl = "ButtonControl",
+							LINKS_Name = "Split Slide",
+						},
+						Presets06 = {
+							ICD_Width = 0.33,
+							INP_Integer = false,
+							LINKID_DataType = "Number",
+							BTNCS_Execute = "AnimCurves1:SetInput('Scale', 1.0)\n AnimCurves1:SetInput('Offset', -0.5)\n AnimCurves2:SetInput('Scale', 1.0)\n AnimCurves2:SetInput('Offset', -0.5)AnimCurves3:SetInput('Scale', 1.0)\n AnimCurves3:SetInput('Offset', -0.5)AnimCurves4:SetInput('Scale', 1.0)\n AnimCurves4:SetInput('Offset', -0.5)AnimCurves5:SetInput('Scale', 1.0)\n AnimCurves5:SetInput('Offset', -0.5)AnimCurves6:SetInput('Scale', 1.0)\n AnimCurves6:SetInput('Offset', -0.5)AnimCurves7:SetInput('Scale', 1.0)\n AnimCurves7:SetInput('Offset', -0.5)AnimCurves8:SetInput('Scale', 1.0)\n AnimCurves8:SetInput('Offset', -0.5)AnimCurves9:SetInput('Scale', 1.0)\n AnimCurves9:SetInput('Offset', -0.5)AnimCurves10:SetInput('Scale', 1.0)\n AnimCurves10:SetInput('Offset', -0.5)AnimCurves11:SetInput('Scale', 1.0)\n AnimCurves11:SetInput('Offset', -0.5)AnimCurves12:SetInput('Scale', 1.0)\n AnimCurves12:SetInput('Offset', -0.5)AnimCurves13:SetInput('Scale', 1.0)\n AnimCurves13:SetInput('Offset', -0.5)AnimCurves14:SetInput('Scale', 1.0)\n AnimCurves14:SetInput('Offset', -0.5)AnimCurves15:SetInput('Scale', 1.0)\n AnimCurves15:SetInput('Offset', -0.5)AnimCurves16:SetInput('Scale', 1.0)\n AnimCurves16:SetInput('Offset', -0.5)\n AnimCurves1:SetInput('TimeOffset', 0.00)\n AnimCurves2:SetInput('TimeOffset', 0.00)\n AnimCurves3:SetInput('TimeOffset', 0.00)\n AnimCurves4:SetInput('TimeOffset', 0.00)\n AnimCurves5:SetInput('TimeOffset', 0.05)\n AnimCurves6:SetInput('TimeOffset', 0.05)\n AnimCurves7:SetInput('TimeOffset', 0.05)\n AnimCurves8:SetInput('TimeOffset', 0.05)\n AnimCurves9:SetInput('TimeOffset', 0.10)\n AnimCurves10:SetInput('TimeOffset', 0.10)\n AnimCurves11:SetInput('TimeOffset', 0.10)\n AnimCurves12:SetInput('TimeOffset', 0.10)\n AnimCurves13:SetInput('TimeOffset', 0.15)\n AnimCurves14:SetInput('TimeOffset', 0.15)\n AnimCurves15:SetInput('TimeOffset', 0.15)\n AnimCurves16:SetInput('TimeOffset', 0.15)",
+							IC_NoLabel = true,
+							INPID_InputControl = "ButtonControl",
+							LINKS_Name = "Line Up",
+						},
+						Logo4 = {
+							ICD_Width = 0.3,
+							INP_Integer = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_Align = { Name = "Left" },
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LINKS_Name = "							 <img src='data:image/png;base64,>iVBORw0KGgoAAAANSUhEUgAAAGgAAAA6CAIAAADTOIsKAAAACXBIWXMAAAsTAAALEwEAmpwYAAACRklEQVR4nO2csYriUBSGz81OIyzMG9guWEqEjYgmpvEVAmOjbzGN3fbbWFgPYmkjWFhaLPgCjp2NxU2hA7Z6p3BWZFd2xv+cicierzGa/H8OXy5RFDT3Pycv376TciGGxttrz3CT3L09Nr5edYxbY7z1rj3CraLiQFQciIoDUXEgd+8f8hdBEDQajcO2c24ymUyn0wyysj3MBmTFNZtN3/f3+71zrlgstlqtbLKyPcwGZMUZY0ajUbfbJaJ2u10ul7PJyvYwG7j3OGOMcy77rGwP0ICIOz2NMSazrGwPswFccafX59JrxcnK9nAawBV3dvuzs7I9zAbuigPuDpysbA+ngXuPyzIr28Ns0HdVsOGjn+MKhUKSJETknPN9fzabHXf5vt/pdA67BoPBYrEQzMr2SE1CRF/o4ZGI6OnHv4/L5/O9Xm+32y2Xy/l8PhwON5sNEa3X61wu53lepVJJkqTf769WK8GsbI/UJPTwSDTefvDb8zAM0zSNoujsLmvt2V38rGyPzCTj7QXijmcNw/D0xXq9bq3940XZrGyPwCSXiiOiKIqstbVa7fA0juM0TY9PPy8r28NtAMTR74tTrVaBiTlZ2R5WAyaOiOI4ttYeTpxlVrYHb4DFEVEQBKVSCQgys7I9YANH3H+N/q4Ko+JAVByIigNRcSAqDkTFgag4EBUHouJAVByIigNRcSAqDkTFgag4EBUHouJAVByIigNRcSAqDkTFgag4EBUHouJAVByIigNRcSD69xkg3v3zr2vPcJO8AkzrQJGD/0A0AAAAAElFTkSuQmCC						 ",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							IC_NoReset = true,
+						},
+						Logo5 = {
+							ICD_Width = 0.3,
+							INP_Integer = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_Align = { Name = "Left" },
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LINKS_Name = "							 <img src='data:image/png;base64,>iVBORw0KGgoAAAANSUhEUgAAAGgAAAA6CAIAAADTOIsKAAAACXBIWXMAAAsTAAALEwEAmpwYAAADmklEQVR4nO2cwUsiURyA32uCwlHT6hBEjlCwUkhXQbKOi9ClU6foUN2iLl1CT4FUQrR1yr8gOhRdQsLDMBO1CNVAgSxEhecIBCe0jLeHtyutFTE/9T1d3nfpzZscPz608c1UuONHKvctgAQWwSiZ5+3QlLT++frdzlWj2UjmW3grNCsiHBARDogIB6T162+pKb29vf39/eXN6+vrx8dHxg4UjLHNZitvFovFUqlk5QDJPMtPJHt7e5lMRtM0TdPu7+9XVlaYPXUFU1NTpVLJNE3TNAuFwvHxsYUHsz+rSpIUiURCoVAoFEokEpIkMRYo43A4dnZ2ZFmWZXlsbMzpdFp6uPgZB0SEAyLCARHhgIhwQEQ4ICIcEBYrB5fL5ff76bi7u/vtLo/HMzIyQsfpdLpYLNZbxmazYYwRQm1tbW/nJUmSZZmOC4XC6+vrV0eq/8phZmaGEHJ1daXruqZpw8PDdD4cDuu6ruv6zc0NIWR0dLSuGgihoaEhQsjz8zNdMEQiETrv8/lyuZxpmk9PT4SQWCz2xYGSeRbhMMbxePzi4qKzs/P93oGBgWw2Ozc3V1eHMtFoNJPJ9PT0vN+FMd7a2kqn0y6X64ujsAmHPm/HuBrlw3YWqiGG4dBH7bhUo1S0s1YNsQ2H/m3HsRql3M5yNcQ8HPrbzjAMvtUotF0ikbBWDfEIhxDCGEej0enpaZZP+hnLy8uqqlqrhjiF+x8QtwfBiHBARDggIhwQEQ6ICAek2nBut9vhcNREpUoYm1QVzuPxnJ+fn5ycVFxlYw97E3g4RVFUVd3e3j46OkqlUl1dXTXUagYT0MpBUZTb29vFxUWEEMZ4dXXVMAwu7fiYwJZcXq/37u5uYWGhPIMxXltbu7y8ZNyOmwkgHHWdn5+vmMcYr6+vf3aZtx7wNLG6VvV6vaqqnp2dGYYRDAbb29vpvN1uDwQCBwcHDw8PqVTK7XbXQbaxTKyF8/v92Wy2r68vFosdHh6Oj4/T+dnZ2f39/Y2NDafT+fLyMjg4WAfVRjOBXlba3d2dnJyk46WlpXg8XlOtxjap5rISvTv5fsweLiZVhSOElDffjhnDxaQ2a9UKdY4wM6nNK477W5W9SVWvuAZ5q3IxEScHIOLkAKSqX/Py+XzBYJAQoigKr7/z4GUCD3d6ejoxMREOh+nm5uZmjZSaxUTckAYgbkiDEeGAiHBARDggIhwQ8e8zgLR0/PrJ26Ep+Q0FnwPHC8cabAAAAABJRU5ErkJggg==						 ",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							IC_NoReset = true,
+						},
+						Logo6 = {
+							ICD_Width = 0.3,
+							INP_Integer = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_Align = { Name = "Left" },
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LINKS_Name = "							 <img src='data:image/png;base64,>iVBORw0KGgoAAAANSUhEUgAAAGgAAAA6CAIAAADTOIsKAAAACXBIWXMAAAsTAAALEwEAmpwYAAACQUlEQVR4nO2cvYriUBiGc4YpLNQhaqtJNyLYC7mBRbCx8gYsRRtvQfwBcfEmrBQbsUiRSrfSWG4TwVqEATuLbOEyLMMOu3k/TZB5n8bk4Pfm4+Eck0hUvXy3315LGgmI0pbnqHt4SJ5/v36LR9rGo7E8P0XdwqNCcSAUB0JxIBQHQnEgFAdCcSAUB0JxIBQHQnEgFAdCcSAUB0JxIBQHQnEgFAdCcSAUB0JxIBQHQnEgFAdCcSAUB0JxIBQHIhWn63oikYg2QZ4D1S7P8CNyuVzO87zdbpfJZKJKkOcgtZLHvAzDcBxnPB4vFgvbttPpdPgJ8hxBLTTjDMPwPK/VammappTqdruu6wbtWJggz8Frl2dEnGma+/2+2Wy+jyiler3edrv9z47lCfIcUQ+AuOvxGo3Gh3GlVL/f32w2qVTq3gnyHGkPQT/jTNN0HGe9Xruua1lWLBa7jsfj8VKpNJvNjsejbdu6rt8vQZ5zkx6CiSsWi4fDIZvNdjqd+XxeqVSu4/V6fTqdDofDZDJ5uVwKhcL9EuQ5N+oBvRyZTCa1Wu263W63B4NB+AnyHLBWcjmilPrrdpgJ8hy4ViTO9/333T+3Q0uQ58C1t7lX/XD4SBLkOYFqbzPj4KUqTJDnwLWiGSdfaDdZqsKcsJcqTw4gX/zk8Pzvt3xOPp+3LMv3fcMwTqdTJAnyHKwWF7dararVarlcvu6ORqPwE+Q5glrBF5lfF/5eFYbiQCgOhOJAKA6Ef58B8vTy80fUPTwkvwAdPvnXSF+JDgAAAABJRU5ErkJggg==							 ",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							IC_NoReset = true,
+						}
+					}
+				}
+			},
+			UserControls = ordered() {
+				Logo1a = {
+					ICD_Width = 1,
+					INP_Integer = false,
+					INPID_InputControl = "LabelControl",
+					IC_ControlPage = -1,
+					LBLC_Align = { Name = "Center" },
+					LBLC_MultiLine = true,
+					INP_External = false,
+					LINKID_DataType = "Number",
+					IC_NoReset = true,
+					INP_Passive = true,
+					IC_NoLabel = true,
+					LINKS_Name = "						<center>	 <img src='data:image/png;base64,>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					 ",
+				}
+			}
+		},
+		Left = AudioDisplay {
+			CtrlWZoom = false,
+		},
+		Right = AudioDisplay {
+			CtrlWZoom = false,
+		}
+	},
+	ActiveTool = "MutliScreen11Basic1"
+}
