@@ -1,0 +1,2 @@
+# FloatingPanels
+ Floating Panel Template
