@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- <link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+		/> -->
+		<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+		<link rel="stylesheet" type="text/css" href="css/styles.css" />
+		<script src="js/search.js" defer></script>
+		<!-- <script src="js/insert.js" defer></script> -->
+		<!-- <script src="js/append.js" defer></script> -->
+
+		<title>Expression Search</title>
+	</head>
+	<body>
+		<div class="tags">
+			<a href="index.html">Builder</a>
+			<a href="expressions.html">Glossary</a>
+			<a href="search.html">Search</a>
+			<!-- <a href="search.html">Tutorials</a> -->
+			<a href="hints.html">Hints</a>
+		</div>
+		<h1 id="status"></h1>
+		<div class="search-info">
+			<p class="search-info-text" id="test">
+				This is a full text search on the description, expression and keywords. This
+				is to assist those that are unsure what expression to use.
+			</p>
+		</div>
+		<div class="container-search">
+			<h3 class="search-title">Search</h3>
+			<div class="form-group">
+				<input
+					type="text"
+					id="search"
+					class="search-input"
+					placeholder="Enter Expression or Keyword"
+				/>
+			</div>
+		</div>
+		<div id="match-list"></div>
+	</body>
+</html>

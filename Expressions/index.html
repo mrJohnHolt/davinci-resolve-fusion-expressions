@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<title>ExpressionBuilder</title>
+		<script type="text/javascript" src="js/app.js"></script>
+		<script type="text/javascript" src="js/download.js" defer></script>
+		<script type="text/javascript" src="./renderer.js"></script>
+		<link rel="stylesheet" type="text/css" href="css/reset.css" />
+		<link rel="stylesheet" type="text/css" href="css/styles.css" />
+	</head>
+	<body>
+		<header class="header"></header>
+		<div class="tags">
+			<a href="index.html">Builder</a>
+			<a href="expressions.html">Glossary</a>
+			<a href="search.html">Search</a>
+			<!-- <a href="search.html">Tutorials</a> -->
+			<a href="hints.html">Hints</a>
+		</div>
+		<div class="builder-container">
+			<div class="builder">
+				<button class="copy-to" onclick="myFunction()" onmouseout="outFunc()">
+					<span class="tooltiptext" id="myTooltip">Copy</span>
+				</button>
+				<textarea
+					autofocus
+					class="textarea tooltip"
+					placeholder="Build Your Expression here..."
+					id="output"
+				></textarea>
+				<input class="filename" id="filename" placeholder="Filename.txt" />
+				<input class="load" type="file" name="inputFile" id="inputFile" />
+				<br />
+				<!-- <pre id="output"></pre> -->
+				<button class="download" id="download">Save Expression</button>
+				<p class="builder-info">
+					You can save the contents of the expression builder to a file for future
+					use. Ensure you add a filename and the extension. .txt, .setting, .comp
+				</p>
+			</div>
+		</div>
+		<script type="text/javascript">
+			document.getElementById('inputFile').addEventListener('change', function () {
+				var file = new FileReader();
+				file.onload = () => {
+					document.getElementById('output').textContent = file.result;
+				};
+				file.readAsText(this.files[0]);
+			});
+		</script>
+		<script>
+			function myFunction() {
+				// Get the text field
+				var copyText = document.getElementById('output');
+				// Select the text field
+				copyText.select();
+				copyText.setSelectionRange(0, 99999); // For mobile devices
+				// Copy the text inside the text field
+				navigator.clipboard.writeText(copyText.value);
+				// Alert the copied text
+				// alert('Copied the text: ' + copyText.value);
+				var tooltip = document.getElementById('myTooltip');
+				tooltip.innerHTML = 'Copied: ';
+			}
+			function outFunc() {
+				var tooltip = document.getElementById('myTooltip');
+				tooltip.innerHTML = 'Copy';
+			}
+		</script>
+	</body>
+</html>
