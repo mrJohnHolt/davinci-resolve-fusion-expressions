@@ -1,0 +1,2168 @@
+{
+	Tools = ordered() {
+		MultiScreen01 = GroupOperator {
+			CtrlWZoom = false,
+			CustomData = { Path = { Map = { ["Setting:"] = "Templates:\\Edit\\Effects\\Picture in Picture\\Pip 2 Track\\" } }, },
+			Inputs = ordered() {
+				Comments = Input { Value = "Created by Resolve Assets", },
+				BA = InstanceInput {
+					SourceOp = "M1",
+					Source = "BA",
+					Page = "Controls",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "BorderColor",
+					Source = "Red1Clone",
+					Name = "Border Color",
+					ControlGroup = 1,
+					Default = 0.3333333333333,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "BorderColor",
+					Source = "Green1Clone",
+					ControlGroup = 1,
+					Default = 0.3333333333333,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "BorderColor",
+					Source = "Blue1Clone",
+					ControlGroup = 1,
+					Default = 1,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "BorderColor",
+					Source = "Alpha1Clone",
+					ControlGroup = 1,
+					Default = 1,
+				},
+				LabelGlow = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelGlow",
+					Expression = "iif(BA == 1,1,0)",
+					Page = "Controls",
+				},
+				Input20 = InstanceInput {
+					SourceOp = "Glow1",
+					Source = "XGlowSize",
+					Default = 10,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "Glow1",
+					Source = "Glow",
+					Default = 0.931,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "ShadowColor",
+					Source = "Red1Clone",
+					Name = "Shadow Color",
+					ControlGroup = 2,
+					Default = 0,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "ShadowColor",
+					Source = "Green1Clone",
+					ControlGroup = 2,
+					Default = 0,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "ShadowColor",
+					Source = "Blue1Clone",
+					ControlGroup = 2,
+					Default = 0,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "ShadowColor",
+					Source = "Alpha1Clone",
+					ControlGroup = 2,
+					Default = 1,
+				},
+				LabelShadowOffset = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelShadowOffset",
+					Expression = "iif(BA == 1,1,0)",
+					Page = "Controls",
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Shadow1",
+					Source = "ShadowOffset",
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Shadow1",
+					Source = "Softness",
+					Default = 0,
+				},
+				LabelTrackSelectorHide = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelTrackSelectorHide",
+					Expression = "iif(BA == 1,1,0)",
+					Page = "Controls",
+				},
+				LabelTrackSelector = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelTrackSelector",
+					Page = "Controls",
+				},
+				Input11 = InstanceInput {
+					SourceOp = "MediaIn1_1",
+					Source = "Layer",
+					Name = "Layer Selector",
+				},
+				Input12 = InstanceInput {
+					SourceOp = "MediaIn2",
+					Source = "Layer",
+					Name = "Layer Selector",
+				},
+				LabelTilePosition = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelTilePosition",
+					Page = "Controls",
+				},
+				Input13a = InstanceInput {
+					SourceOp = "MediaXF1",
+					Source = "Size",
+					Name = "Left Media Scale",
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Offset1",
+					Source = "Offset",
+					Name = "Left Media Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input14 = InstanceInput {
+					SourceOp = "Publish1",
+					Source = "Value",
+					Name = "Left Position",
+				},
+				Input17 = InstanceInput {
+					SourceOp = "MediaMask1Width",
+					Source = "SecondOperand",
+					Name = "Left Width Offset",
+					Page = "Controls",
+				},
+				Input18a = InstanceInput {
+					SourceOp = "MediaMask1",
+					Source = "Height",
+					Name = "Left Height",
+					Page = "Controls",
+				},
+				Input18c = InstanceInput {
+					SourceOp = "MediaMask1",
+					Source = "CornerRadius",
+					Name = "Left Corner",
+					Page = "Controls",
+				},
+				Input13b = InstanceInput {
+					SourceOp = "MediaXf2",
+					Source = "Size",
+					Name = "Right Media Scale",
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Offset2",
+					Source = "Offset",
+					Name = "Right Media Offset",
+					DefaultX = 0,
+					DefaultY = 0,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "Publish2",
+					Source = "Value",
+					Name = "Right Position",
+				},
+				Input19 = InstanceInput {
+					SourceOp = "MediaMask2Width",
+					Source = "SecondOperand",
+					Name = "Right Width Offset",
+					Page = "Controls",
+				},
+				Input18b = InstanceInput {
+					SourceOp = "MediaMask2",
+					Source = "Height",
+					Name = "Right Height",
+					Page = "Controls",
+				},
+				Input18d = InstanceInput {
+					SourceOp = "MediaMask2",
+					Source = "CornerRadius",
+					Name = "Right Corner",
+					Page = "Controls",
+				},
+				Input18 = InstanceInput {
+					SourceOp = "MediaMaskWidthBoth",
+					Source = "Value",
+					Page = "Controls",
+					Default = 0.48,
+				},
+				LabelBorderHide = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelBorderHide",
+					Expression = "iif(BA == 1,1,0)",
+					Page = "Controls",
+				},
+				LabelBorder = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelBorder",
+					Page = "Controls",
+				},
+				InputLBorderLength = InstanceInput {
+					SourceOp = "iBorderMask",
+					Source = "WriteLength",
+					Name = "Left Border Length",
+					Page = "Controls",
+				},
+				InputLBorderPosition = InstanceInput {
+					SourceOp = "iBorderMask",
+					Source = "WritePosition",
+					Name = "Left Border Position",
+					Page = "Controls",
+				},
+				InputRBorderLength = InstanceInput {
+					SourceOp = "iBorderMask3",
+					Source = "WriteLength",
+					Name = "Right Border Length",
+					Page = "Controls",
+				},
+				InputRBorderPosition = InstanceInput {
+					SourceOp = "iBorderMask3",
+					Source = "WritePosition",
+					Name = "Right Border position",
+					Page = "Controls",
+				},
+				LabelGlobalPosition = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelGlobalPosition",
+					Page = "Controls",
+				},
+				Input47 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Center",
+				},
+				Input48 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Size",
+					Default = 1,
+				},
+				Input49 = InstanceInput {
+					SourceOp = "Position",
+					Source = "Angle",
+					Default = 0,
+				},
+				BAA = InstanceInput {
+				SourceOp = "M1",
+				Source = "BAA",
+				Page = "Animation",
+				},
+
+				SW1Intro = InstanceInput {
+					SourceOp = "SW1Intro",
+					Source = "Mix",
+					Name = "Left Intro",
+					Width = 0.5,
+					Page = "Animation",
+				},
+				SW1Outro = InstanceInput {
+					SourceOp = "SW1Outro",
+					Source = "Mix",
+					Name = "Left Outro",
+					Width = 0.5,
+					Page = "Animation",
+				},
+				SW2Intro = InstanceInput {
+					SourceOp = "SW2Intro",
+					Source = "Mix",
+					Name = "Right Intro",
+					Width = 0.5,
+					Page = "Animation",
+				},
+				SW2Outro = InstanceInput {
+					SourceOp = "SW2Outro",
+					Source = "Mix",
+					Name = "Right Outro",
+					Width = 0.5,
+					Page = "Animation",
+				},
+				LabelPositionPresets = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelPositionPresets",
+					Page = "Animation",
+				},
+				Logo1 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Logo1",
+					Width = 0.3,
+					Page = "Animation",
+				},
+				Logo2 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Logo2",
+					Width = 0.3,
+					Page = "Animation",
+				},
+				Logo3 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Logo3",
+					Width = 0.3,
+					Page = "Animation",
+				},
+				Presets01 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Presets01",
+					Width = 0.33,
+					Page = "Animation",
+				},
+				Presets02 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Presets02",
+					Width = 0.33,
+					Page = "Animation",
+				},
+				Presets03 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Presets03",
+					Width = 0.33,
+					Page = "Animation",
+				},
+				Logo4 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Logo4",
+					Width = 0.3,
+					Page = "Animation",
+				},
+				Logo5 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Logo5",
+					Width = 0.3,
+					Page = "Animation",
+				},
+				Logo6 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Logo6",
+					Width = 0.3,
+					Page = "Animation",
+				},
+				Presets04 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Presets04",
+					Width = 0.33,
+					Page = "Animation",
+				},
+				Presets05 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Presets05",
+					Width = 0.33,
+					Page = "Animation",
+				},
+				Presets06 = InstanceInput {
+					SourceOp = "M1",
+					Source = "Presets06",
+					Width = 0.33,
+					Page = "Animation",
+				},
+				LabelAnimCurvesHide = InstanceInput {
+				SourceOp = "M1",
+				Source = "LabelAnimCurvesHide",
+				Page = "Animation",
+				},
+
+				-- -- AnimCurves section
+				LabelAnimation = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelAnimation",
+					Page = "Animation",
+				},
+				-- -- yAxis Intro section
+				LabelyAxisIn = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelyAxisIn",
+				},
+				Input26 = InstanceInput {
+					SourceOp = "AnimIntro01yAxis",
+					Source = "EaseIn",
+					Name = "Curve yAxis",
+					Width = 0.5,
+				},
+				Input26a = InstanceInput {
+					SourceOp = "AnimIntro01yAxis",
+					Source = "EaseOut",
+					Width = 0.5,
+				},
+				Input26am = InstanceInput {
+					SourceOp = "AnimIntro01yAxis",
+					Source = "Mirror",
+					Width = 0.5,
+				},
+				Input26ai = InstanceInput {
+					SourceOp = "AnimIntro01yAxis",
+					Source = "Invert",
+					Width = 0.5,
+				},
+				Input26b = InstanceInput {
+					SourceOp = "AnimIntro01yAxis",
+					Source = "Scale",
+				},
+				Input26c = InstanceInput {
+					SourceOp = "AnimIntro01yAxis",
+					Source = "Offset",
+				},
+				Input27 = InstanceInput {
+					SourceOp = "AnimIntro01yAxis",
+					Source = "TimeScale",
+					Name = "Speed",
+					Default = 2,
+				},
+				Input28 = InstanceInput {
+					SourceOp = "AnimIntro01yAxis",
+					Source = "TimeOffset",
+					Name = "Delay",
+					Default = 0,
+				},
+				-- -- xAxis Intro Section
+				Input26x = InstanceInput {
+					SourceOp = "AnimIntro01xAxis",
+					Source = "EaseIn",
+					Name = "Curve xAxis",
+					Width = 0.5,
+				},
+				Input26ax = InstanceInput {
+					SourceOp = "AnimIntro01xAxis",
+					Source = "EaseOut",
+					Width = 0.5,
+				},
+				Input26m = InstanceInput {
+					SourceOp = "AnimIntro01xAxis",
+					Source = "Mirror",
+					Width = 0.5,
+				},
+				Input26i = InstanceInput {
+					SourceOp = "AnimIntro01xAxis",
+					Source = "Invert",
+					Width = 0.5,
+				},
+				Input26bx = InstanceInput {
+					SourceOp = "AnimIntro01xAxis",
+					Source = "Scale",
+				},
+				Input26cx = InstanceInput {
+					SourceOp = "AnimIntro01xAxis",
+					Source = "Offset",
+				},
+				Input27x = InstanceInput {
+					SourceOp = "AnimIntro01xAxis",
+					Source = "TimeScale",
+					Name = "Speed",
+					Default = 2,
+				},
+				Input28x = InstanceInput {
+					SourceOp = "AnimIntro01xAxis",
+					Source = "TimeOffset",
+					Name = "Delay",
+					Default = 0,
+				},
+
+				LabelyAxisOut = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelyAxisOut",
+					Page = "Animation",
+				},
+				-- -- yAxis Left Outro Section
+				Input32 = InstanceInput {
+					SourceOp = "AnimOutro01yAxis",
+					Source = "EaseIn",
+					Name = "Curve yAxis",
+					Width = 0.5,
+				},
+				Input32a = InstanceInput {
+					SourceOp = "AnimOutro01yAxis",
+					Source = "EaseOut",
+					Width = 0.5,
+				},
+				Input32am = InstanceInput {
+					SourceOp = "AnimOutro01yAxis",
+					Source = "Mirror",
+					Width = 0.5,
+				},
+				Input32ai = InstanceInput {
+					SourceOp = "AnimOutro01yAxis",
+					Source = "Invert",
+					Width = 0.5,
+				},
+				Input32b = InstanceInput {
+					SourceOp = "AnimOutro01yAxis",
+					Source = "Scale",
+				},
+				Input32c = InstanceInput {
+					SourceOp = "AnimOutro01yAxis",
+					Source = "Offset",
+				},
+				Input33 = InstanceInput {
+					SourceOp = "AnimOutro01yAxis",
+					Source = "TimeScale",
+					Name = "Speed",
+					Default = 0,
+				},
+				Input34 = InstanceInput {
+					SourceOp = "AnimOutro01yAxis",
+					Source = "TimeOffset",
+					Name = "Delay",
+					Default = 0.5,
+				},
+				-- -- xAxis Left Outro Section
+				Input32x = InstanceInput {
+					SourceOp = "AnimOutro01xAxis",
+					Source = "EaseIn",
+					Name = "Curve xAxis",
+					Width = 0.5,
+				},
+				Input32ax = InstanceInput {
+					SourceOp = "AnimOutro01xAxis",
+					Source = "EaseOut",
+					Width = 0.5,
+				},
+				Input32axm = InstanceInput {
+					SourceOp = "AnimOutro01xAxis",
+					Source = "Mirror",
+					Width = 0.5,
+				},
+				Input32axi = InstanceInput {
+					SourceOp = "AnimOutro01xAxis",
+					Source = "Invert",
+					Width = 0.5,
+				},
+				Input32bx = InstanceInput {
+					SourceOp = "AnimOutro01xAxis",
+					Source = "Scale",
+				},
+				Input32cx = InstanceInput {
+					SourceOp = "AnimOutro01xAxis",
+					Source = "Offset",
+				},
+				Input33x = InstanceInput {
+					SourceOp = "AnimOutro01xAxis",
+					Source = "TimeScale",
+					Name = "Speed",
+					Default = 0,
+				},
+				Input34x = InstanceInput {
+					SourceOp = "AnimOutro01xAxis",
+					Source = "TimeOffset",
+					Name = "Delay",
+					Default = 0.5,
+				},
+				-- -- yAxis right Intro Section
+				LabelyAxisIn2 = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelyAxisIn2",
+					Page = "Animation",
+				},
+				Input38 = InstanceInput {
+					SourceOp = "AnimIntro02yAxis",
+					Source = "EaseIn",
+					Name = "Curves yAxis",
+					Width = 0.5,
+				},
+				Input38a = InstanceInput {
+					SourceOp = "AnimIntro02yAxis",
+					Source = "EaseOut",
+					Width = 0.5,
+				},
+				Input38am = InstanceInput {
+					SourceOp = "AnimIntro02yAxis",
+					Source = "Mirror",
+					Width = 0.5,
+				},
+				Input38ai = InstanceInput {
+					SourceOp = "AnimIntro02yAxis",
+					Source = "Invert",
+					Width = 0.5,
+				},
+				Input38b = InstanceInput {
+					SourceOp = "AnimIntro02yAxis",
+					Source = "Scale",
+				},
+				Input38c = InstanceInput {
+					SourceOp = "AnimIntro02yAxis",
+					Source = "Offset",
+				},
+				Input39 = InstanceInput {
+					SourceOp = "AnimIntro02yAxis",
+					Source = "TimeScale",
+					Name = "Speed 2",
+					Default = 2,
+				},
+				Input40 = InstanceInput {
+					SourceOp = "AnimIntro02yAxis",
+					Source = "TimeOffset",
+					Name = "Delay 2",
+					Default = 0.05,
+				},
+				-- -- xAxis Right Intro Section
+				Input38x = InstanceInput {
+					SourceOp = "AnimIntro02xAxis",
+					Source = "EaseIn",
+					Name = "Curves xAxis",
+					Width = 0.5,
+				},
+				Input38ax = InstanceInput {
+					SourceOp = "AnimIntro02xAxis",
+					Source = "EaseOut",
+					Width = 0.5,
+				},
+				Input38axm = InstanceInput {
+					SourceOp = "AnimIntro02xAxis",
+					Source = "Mirror",
+					Width = 0.5,
+				},
+				Input38axi = InstanceInput {
+					SourceOp = "AnimIntro02xAxis",
+					Source = "Invert",
+					Width = 0.5,
+				},
+				Input38bx = InstanceInput {
+					SourceOp = "AnimIntro02xAxis",
+					Source = "Scale",
+				},
+				Input38cx = InstanceInput {
+					SourceOp = "AnimIntro02xAxis",
+					Source = "Offset",
+				},
+				Input39x = InstanceInput {
+					SourceOp = "AnimIntro02xAxis",
+					Source = "TimeScale",
+					Name = "Speed 2",
+					Default = 2,
+				},
+				Input40x = InstanceInput {
+					SourceOp = "AnimIntro02xAxis",
+					Source = "TimeOffset",
+					Name = "Delay 2",
+					Default = 0.05,
+				},
+				-- -- yAxis Right Outro Section
+				LabelyAxisOut2 = InstanceInput {
+					SourceOp = "M1",
+					Source = "LabelyAxisOut2",
+					Page = "Animation",
+				},
+				Input44d = InstanceInput {
+					SourceOp = "AnimOutro02yAxis",
+					Source = "EaseIn",
+					Name = "Curve yAxis",
+					Width = 0.5,
+				},
+				Input44a = InstanceInput {
+					SourceOp = "AnimOutro02yAxis",
+					Source = "EaseOut",
+					Width = 0.5,
+				},
+				Input44am = InstanceInput {
+					SourceOp = "AnimOutro02yAxis",
+					Source = "Mirror",
+					Width = 0.5,
+				},
+				Input44ai = InstanceInput {
+					SourceOp = "AnimOutro02yAxis",
+					Source = "Invert",
+					Width = 0.5,
+				},
+				Input44 = InstanceInput {
+					SourceOp = "AnimOutro02yAxis",
+					Source = "Scale",
+				},
+				Input44c = InstanceInput {
+					SourceOp = "AnimOutro02yAxis",
+					Source = "Offset",
+				},
+				Input45 = InstanceInput {
+					SourceOp = "AnimOutro02yAxis",
+					Source = "TimeScale",
+					Name = "Speed 2",
+					Default = 0,
+				},
+				Input46 = InstanceInput {
+					SourceOp = "AnimOutro02yAxis",
+					Source = "TimeOffset",
+					Name = "Delay 2",
+					Default = 0.55,
+				},
+				-- -- xAxis Right Outro Section
+				Input44dx = InstanceInput {
+					SourceOp = "AnimOutro02xAxis",
+					Source = "EaseIn",
+					Name = "Curve xAxis",
+					Width = 0.5,
+				},
+				Input44ax = InstanceInput {
+					SourceOp = "AnimOutro02xAxis",
+					Source = "EaseOut",
+					Width = 0.5,
+				},
+				Input44axm = InstanceInput {
+					SourceOp = "AnimOutro02xAxis",
+					Source = "Mirror",
+					Width = 0.5,
+				},
+				Input44axi = InstanceInput {
+					SourceOp = "AnimOutro02xAxis",
+					Source = "Invert",
+					Width = 0.5,
+				},
+				Input44x = InstanceInput {
+					SourceOp = "AnimOutro02xAxis",
+					Source = "Scale",
+				},
+				Input44cx = InstanceInput {
+					SourceOp = "AnimOutro02xAxis",
+					Source = "Offset",
+				},
+				Input45x = InstanceInput {
+					SourceOp = "AnimOutro02xAxis",
+					Source = "TimeScale",
+					Name = "Speed 2",
+					Default = 0,
+				},
+				Input46x = InstanceInput {
+					SourceOp = "AnimOutro02xAxis",
+					Source = "TimeOffset",
+					Name = "Delay 2",
+					Default = 0.55,
+				}
+			},
+			Outputs = {
+				Output5 = InstanceOutput {
+					SourceOp = "Offset2",
+					Source = "Distance",
+				},
+				MainOutput1 = InstanceOutput {
+					SourceOp = "Merge1",
+					Source = "Output",
+				},
+				Output3 = InstanceOutput {
+					SourceOp = "Publish1",
+					Source = "Value",
+				},
+				Output6 = InstanceOutput {
+					SourceOp = "Publish2",
+					Source = "Value",
+				},
+				Output4 = InstanceOutput {
+					SourceOp = "Offset2",
+					Source = "Angle",
+				},
+				Output2 = InstanceOutput {
+					SourceOp = "Offset1",
+					Source = "Distance",
+				},
+				Output1 = InstanceOutput {
+					SourceOp = "Offset1",
+					Source = "Angle",
+				}
+			},
+			ViewInfo = GroupInfo {
+				Pos = { 220, 49.5 },
+				Flags = {
+					AllowPan = false,
+					GridSnap = true,
+					ConnectedSnap = true,
+					AutoSnap = true,
+					ShowInstance = false,
+					Thumbnails = false,
+					RemoveRouters = true
+				},
+				Size = { 1391, 379.09, 695.5, 41.5585 },
+				Direction = "Horizontal",
+				PipeStyle = "Orthogonal",
+				Scale = 1,
+				Offset = { 0, 0 }
+			},
+			Tools = ordered() {
+				BorderColor = TextPlus {
+					PassThrough = true,
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LayoutRotation = Input { Value = 1, },
+						TransformRotation = Input { Value = 1, },
+						Red1 = Input { Value = 0.3333333333333, },
+						Green1 = Input { Value = 0.3333333333333, },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 110, 49.5 } },
+				},
+				ShadowColor = TextPlus {
+					PassThrough = true,
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LayoutRotation = Input { Value = 1, },
+						TransformRotation = Input { Value = 1, },
+						Red1 = Input { Value = 0, },
+						Green1 = Input { Value = 0, },
+						Blue1 = Input { Value = 0, },
+						Font = Input { Value = "Open Sans", },
+						Style = Input { Value = "Bold", },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 385, 82.5 } },
+				},
+				Shadow1 = Shadow {
+					CtrlWShown = false,
+					Inputs = {
+						Red = Input { Expression = "ShadowColor.Red1", },
+						Green = Input { Expression = "ShadowColor.Green1", },
+						Blue = Input { Expression = "ShadowColor.Blue1", },
+						Alpha = Input { Expression = "ShadowColor.Alpha1", },
+						Input = Input {
+							SourceOp = "SW1Outro",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 385, 181.5 } },
+				},
+				MediaIn1_1 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 } }, MEDIA_NUM_LAYERS = 2, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_HAS_AUDIO = true, MEDIA_NAME = "Fusion Clip 1", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_IS_SOURCE_RES = false, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "67fabed5-9759-4dea-a9e0-0c835dedff67", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 1", MEDIA_AUDIO_NUM_CHANNELS = 2, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_START_TIME = 0 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_NUM_CHANNELS = 2, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_START_TIME = 0 } }, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_WIDTH = 1920 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "0", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, 181.5 } },
+				},
+				MediaIn2 = MediaIn {
+					ExtentSet = true,
+					CtrlWShown = false,
+					CustomData = { MediaProps = { MEDIA_LAYERS_IN_OUT_LIST = { { 0, 150 }, { 0, 150 } }, MEDIA_NUM_LAYERS = 2, MEDIA_PAR = 1, MEDIA_HEIGHT = 1080, MEDIA_HAS_AUDIO = true, MEDIA_NAME = "Fusion Clip 1", MEDIA_START_FRAME = 0, MEDIA_AUDIO_TRACKS_NUM = 2, MEDIA_IS_SOURCE_RES = false, MEDIA_SRC_FRAME_RATE = 30, MEDIA_MARK_OUT = 149, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "67fabed5-9759-4dea-a9e0-0c835dedff67", MEDIA_AUDIO_TRACK_NAME = "Fusion Clip 1", MEDIA_AUDIO_NUM_CHANNELS = 2, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_START_TIME = 0 }, { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Timeline 1]", MEDIA_AUDIO_NUM_CHANNELS = 2, MEDIA_AUDIO_FRAME_RATE = 30, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_START_TIME = 0 } }, MEDIA_NUM_FRAMES = 150, MEDIA_MARK_IN = 0, MEDIA_WIDTH = 1920 } },
+					Inputs = {
+						GlobalOut = Input { Value = 149, },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "1", },
+						ClipTimeEnd = Input { Value = 149, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -605, 214.5 } },
+				},
+				MediaXF1 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "MediaMask1",
+							Source = "Mask",
+						},
+						MultiplyByMask = Input { Value = 1, },
+						Center = Input {
+							SourceOp = "Offset1",
+							Source = "Position",
+						},
+						Size = Input { Value = 0.95, },
+						Input = Input {
+							SourceOp = "MediaIn1_1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 181.5 } },
+				},
+				Offset1 = Offset {
+					CtrlWZoom = false,
+					Inputs = {
+						Position = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				Publish1 = PublishPoint {
+					CtrlWZoom = false,
+					Inputs = {
+						Value = Input { Value = { 0.25, 0.5 }, },
+					},
+				},
+				MediaXf2 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "MediaMask2",
+							Source = "Mask",
+						},
+						MultiplyByMask = Input { Value = 1, },
+						Center = Input {
+							SourceOp = "Offset2",
+							Source = "Position",
+						},
+						Size = Input { Value = 0.95, },
+						Input = Input {
+							SourceOp = "MediaIn2",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 214.5 } },
+				},
+				Offset2 = Offset {
+					CtrlWZoom = false,
+					Inputs = {
+						Position = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Offset = Input { Value = { 0, 0 }, },
+						ImageAspect = Input { Value = 1.777778, },
+						AngleScale = Input { Value = 1, },
+					},
+				},
+				Publish2 = PublishPoint {
+					CtrlWZoom = false,
+					Inputs = {
+						Value = Input { Value = { 0.75, 0.5 }, },
+					},
+				},
+				MediaMask1 = RectangleMask {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Publish1",
+							Source = "Value",
+						},
+						Width = Input {
+							SourceOp = "MediaMask1Width",
+							Source = "Result",
+						},
+						Height = Input { Value = 0.95, },
+						CornerRadius = Input { Value = 0.1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -440, 82.5 } },
+				},
+				MediaMask1Width = Calculation {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						FirstOperand = Input {
+							SourceOp = "MediaMaskWidthBoth",
+							Source = "Value",
+						},
+					},
+					UserControls = ordered() { SecondOperand = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 1, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "L Width" } }
+				},
+				MediaMaskWidthBoth = PublishNumber {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Value = Input { Value = 0.47, }
+					},
+					UserControls = ordered() { Value = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 1, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Joint Width" } }
+				},
+				MediaMask2 = RectangleMask {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 1920, },
+						MaskHeight = Input { Value = 1080, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input {
+							SourceOp = "Publish2",
+							Source = "Value",
+						},
+						Width = Input {
+							SourceOp = "MediaMask2Width",
+							Source = "Result",
+						},
+						Height = Input { Value = 0.95, },
+						CornerRadius = Input { Value = 0.1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -495, 280.5 } },
+				},
+				MediaMask2Width = Calculation {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						FirstOperand = Input {
+							SourceOp = "MediaMaskWidthBoth",
+							Source = "Value",
+						},
+					},
+					UserControls = ordered() { SecondOperand = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 1, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "R Width" } }
+				},
+				Glow1 = Glow {
+					CtrlWShown = false,
+					Inputs = {
+						Blend = Input { Value = 0.3, },
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						Glow = Input { Value = 0.931, },
+						Input = Input {
+							SourceOp = "iBorderCo",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 148.5 } },
+				},
+				AnimIntro01 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Center = Input { Expression = "Point(xAxis, yAxis)", },
+						Input = Input {
+							SourceOp = "iM3",
+							Source = "Output",
+						},
+						xAxis = Input {
+							SourceOp = "AnimIntro01xAxis",
+							Source = "Value",
+						},
+						yAxis = Input {
+							SourceOp = "AnimIntro01yAxis",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 115.5 } },
+					UserControls = ordered() { xAxis = { INP_Integer = false, LINKID_DataType = "Number", INP_Default = 0.5, ICS_ControlPage = "Controls", INPID_InputControl = "ScrewControl", LINKS_Name = "xAxis", }, yAxis = { INP_Integer = false, LINKID_DataType = "Number", INP_Default = 0.5, ICS_ControlPage = "Controls", INPID_InputControl = "ScrewControl", LINKS_Name = "yAxis", } }
+				},
+				AnimIntro01xAxis = LUTLookup {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimCurves4Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 0.5, },
+						Offset = Input { Value = 0.5, },
+						TimeScale = Input { Value = 0, },
+					},
+				},
+				AnimCurves4Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+				},
+				AnimIntro01yAxis = LUTLookup {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input { Value = 1, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimCurves1Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input { Value = 2, },
+					},
+				},
+				AnimCurves1Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+				},
+				AnimOutro01 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Center = Input {
+							Value = { 0.499994140625, -0.5 },
+							Expression = "Point(xAxis, yAxis)",
+						},
+						Input = Input {
+							SourceOp = "SW1Intro",
+							Source = "Output",
+						},
+						xAxis = Input {
+							SourceOp = "AnimOutro01xAxis",
+							Source = "Value",
+						},
+						yAxis = Input {
+							SourceOp = "AnimOutro01yAxis",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 115.5 } },
+					UserControls = ordered() { xAxis = { INP_Integer = false, LINKID_DataType = "Number", INP_Default = 0.5, ICS_ControlPage = "Controls", INPID_InputControl = "ScrewControl", LINKS_Name = "xAxis", }, yAxis = { INP_Integer = false, LINKID_DataType = "Number", INP_Default = 0.5, ICS_ControlPage = "Controls", INPID_InputControl = "ScrewControl", LINKS_Name = "yAxis", } }
+				},
+				AnimOutro01xAxis = LUTLookup {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Expo" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimCurves5Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 0.5, },
+						Offset = Input { Value = 0.5, },
+						TimeScale = Input { Value = 0, },
+					},
+				},
+				AnimCurves5Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+				},
+				AnimOutro01yAxis = LUTLookup {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input { Value = 1, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimOutro01yAxisLookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 1.0, },
+						Offset = Input { Value = 0.5, },
+						TimeScale = Input { Value = 2, },
+						TimeOffset = Input { Value = 0.45, },
+					},
+				},
+				AnimOutro01yAxisLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+				},
+				AnimIntro02 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Center = Input { Expression = "Point(xAxis, yAxis)", },
+						Input = Input {
+							SourceOp = "iM4",
+							Source = "Output",
+						},
+						xAxis = Input {
+							SourceOp = "AnimIntro02xAxis",
+							Source = "Value",
+						},
+						yAxis = Input {
+							SourceOp = "AnimIntro02yAxis",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 214.5 } },
+					UserControls = ordered() { xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimIntro02xAxis = LUTLookup {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimIntro02xAxisLookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 0.5, },
+						Offset = Input { Value = 0.5, },
+						TimeScale = Input { Value = 0, },
+					},
+				},
+				AnimIntro02xAxisLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+				},
+				AnimIntro02yAxis = LUTLookup {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input { Value = 1, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimIntro02yAxisLookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = -1, },
+						Offset = Input { Value = 1.5, },
+						TimeScale = Input { Value = 2, },
+						TimeOffset = Input { Value = 0.05, },
+					},
+				},
+				AnimIntro02yAxisLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+				},
+				AnimOutro02 = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Center = Input {
+							Value = { 0.499994140625, -0.499298005636993 },
+							Expression = "Point(xAxis,yAxis)",
+						},
+						Input = Input {
+							SourceOp = "SW2Intro",
+							Source = "Output",
+						},
+						xAxis = Input {
+							SourceOp = "AnimOutro02xAxis",
+							Source = "Value",
+						},
+						yAxis = Input {
+							SourceOp = "AnimOutro02yAxis",
+							Source = "Value",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 214.5 } },
+					UserControls = ordered() { xAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "xAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, }, yAxis = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "yAxis", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0.5, } }
+				},
+				AnimOutro02xAxis = LUTLookup {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Expo" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimCurves2Lookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 0.5, },
+						Offset = Input { Value = 0.5, },
+						TimeScale = Input { Value = 0, },
+					},
+				},
+				AnimCurves2Lookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+				},
+				AnimOutro02yAxis = LUTLookup {
+					CtrlWZoom = false,
+					NameSet = true,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Input = Input { Value = 1, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimOutro02yAxisLookup",
+							Source = "Value",
+						},
+						Scale = Input { Value = 1.0, },
+						Offset = Input { Value = 0.5, },
+						TimeScale = Input { Value = 2, },
+						TimeOffset = Input { Value = 0.5, },
+					},
+				},
+				AnimOutro02yAxisLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+					CtrlWZoom = false,
+				},
+				Position = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Input = Input {
+							SourceOp = "Shadow1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 181.5 } },
+				},
+				iShadow = Shadow {
+					CtrlWShown = false,
+					NameSet = true,
+					SourceOp = "Shadow1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Red = Input { Expression = "ShadowColor.Red1" },
+						Green = Input { Expression = "ShadowColor.Green1" },
+						Blue = Input { Expression = "ShadowColor.Blue1" },
+						Alpha = Input { Expression = "ShadowColor.Alpha1" },
+						Input = Input {
+							SourceOp = "SW2Outro",
+							Source = "Output",
+						},
+						Depth = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 385, 214.5 } },
+				},
+				iM3 = Merge {
+					CtrlWShown = false,
+					NameSet = true,
+					SourceOp = "M3",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Blend = Input { },
+						Background = Input {
+							SourceOp = "M3",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Glow1",
+							Source = "Output",
+						},
+						Merge = Input { },
+						Channels = Input { },
+						ReferenceSize = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 181.5 } },
+				},
+				iM4 = Merge {
+					CtrlWShown = false,
+					NameSet = true,
+					SourceOp = "M4",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						Blend = Input { },
+						Background = Input {
+							SourceOp = "M4",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "iGlow",
+							Source = "Output",
+						},
+						Merge = Input { },
+						Channels = Input { },
+						ReferenceSize = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 214.5 } },
+				},
+				iGlow = Glow {
+					CtrlWShown = false,
+					NameSet = true,
+					SourceOp = "Glow1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						ColorScale = Input { },
+						GlowMask = Input { },
+						Input = Input {
+							SourceOp = "iBorderCo2",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 247.5 } },
+				},
+				BorderCo = Background {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "iBorderMask3",
+							Source = "Mask",
+						},
+						GlobalOut = Input { Value = 149, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input { Value = 0.3333333333333, },
+						TopLeftGreen = Input { Value = 0.3333333333333, },
+						TopLeftBlue = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 247.5 } },
+				},
+				M4 = Merge {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "BorderCo",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 214.5 } },
+				},
+				M3 = Merge {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "M2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "BorderCo1",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 181.5 } },
+				},
+				BorderCo1 = Background {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "iBorderMask",
+							Source = "Mask",
+						},
+						GlobalOut = Input { Value = 149, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						TopLeftRed = Input {
+							Value = 0.3333333333333,
+							Expression = "BorderColor.Red1",
+						},
+						TopLeftGreen = Input {
+							Value = 0.3333333333333,
+							Expression = "BorderColor.Green1",
+						},
+						TopLeftBlue = Input {
+							Value = 1,
+							Expression = "BorderColor.Blue1",
+						},
+						TopLeftAlpha = Input { Expression = "BorderColor.Alpha1", },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 148.5 } },
+				},
+				iBorderMask = RectangleMask {
+					CtrlWShown = false,
+					NameSet = true,
+					SourceOp = "MediaMask1",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						SoftEdge = Input { },
+						BorderWidth = Input { Value = 0.006, },
+						Solid = Input { Value = 0, },
+						JoinStyle = Input { },
+						CapStyle = Input { },
+						WritePosition = Input { },
+						WriteLength = Input { },
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 115.5 } },
+				},
+				iBorderCo = Background {
+					CtrlWShown = false,
+					NameSet = true,
+					SourceOp = "BorderCo1",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "iBorderMask2",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						TopLeftRed = Input {
+							Value = 0.3333333333333,
+							Expression = "BorderColor.Red1"
+						},
+						TopLeftGreen = Input {
+							Value = 0.3333333333333,
+							Expression = "BorderColor.Green1"
+						},
+						TopLeftBlue = Input {
+							Value = 1,
+							Expression = "BorderColor.Blue1"
+						},
+						TopLeftAlpha = Input { Expression = "BorderColor.Alpha1" },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 115.5 } },
+				},
+				Matte2 = Background {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "MediaMask2",
+							Source = "Mask",
+						},
+						GlobalOut = Input { Value = 149, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 247.5 } },
+				},
+				M2 = Merge {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "MediaXF1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Matte1",
+							Source = "Output",
+						},
+						Operator = Input { Value = FuID { "Mask" }, },
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 181.5 } },
+				},
+				Matte1 = Background {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "MediaMask1",
+							Source = "Mask",
+						},
+						GlobalOut = Input { Value = 149, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 148.5 } },
+				},
+				iBorderMask4 = RectangleMask {
+					CtrlWShown = false,
+					NameSet = true,
+					SourceOp = "iBorderMask3",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						WritePosition = Input {
+							Value = 0.852,
+							Expression = "1-iBorderMask2.WritePosition+GFactor"
+						},
+						WriteLength = Input { Value = 0.05, },
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+						GFactor = Input { Value = 0.452, }
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 313.5 } },
+					UserControls = ordered() { GFactor = { INP_Integer = false, LINKID_DataType = "Number", LINKS_Name = "GFactor", INPID_InputControl = "ScrewControl", ICS_ControlPage = "Controls", INP_Default = 0, } }
+				},
+				iBorderCo2 = Background {
+					CtrlWShown = false,
+					NameSet = true,
+					SourceOp = "BorderCo",
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "iBorderMask4",
+							Source = "Mask",
+						},
+						SettingsNest = Input { },
+						ImageNest = Input { },
+						["Gamut.ColorSpaceNest"] = Input { },
+						["Gamut.GammaSpaceNest"] = Input { },
+						BackgroundNest = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 280.5 } },
+				},
+				iBorderMask3 = RectangleMask {
+					CtrlWShown = false,
+					NameSet = true,
+					SourceOp = "MediaMask2",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						SoftEdge = Input { },
+						BorderWidth = Input { Value = 0.006, },
+						Solid = Input { Value = 0, },
+						JoinStyle = Input { },
+						CapStyle = Input { },
+						WritePosition = Input { },
+						WriteLength = Input { },
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -275, 280.5 } },
+				},
+				iPosition = Transform {
+					CtrlWShown = false,
+					NameSet = true,
+					SourceOp = "Position",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						TransformNest = Input { },
+						ReferenceSize = Input { },
+						Input = Input {
+							SourceOp = "iShadow",
+							Source = "Output",
+						},
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { 495, 214.5 } },
+				},
+				iBorderMask2 = RectangleMask {
+					CtrlWShown = false,
+					NameSet = true,
+					SourceOp = "iBorderMask",
+					Inputs = {
+						EffectMask = Input { },
+						SettingsNest = Input { },
+						WritePosition = Input {
+							SourceOp = "iBorderMask2Position",
+							Source = "Value",
+						},
+						WriteLength = Input { Value = 0.05, },
+						["ShapeRasterizer.Nest"] = Input { },
+						CommentsNest = Input { },
+						FrameRenderScriptNest = Input { },
+						StartRenderScripts = Input { },
+						EndRenderScripts = Input { },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 82.5 } },
+				},
+				iBorderMask2Position = BezierSpline {
+					SplineColor = { Red = 237, Green = 132, Blue = 6 },
+					CtrlWZoom = false,
+					KeyFrames = {
+						[0] = { 0, RH = { 30, 0.333333333333333 }, Flags = { Linear = true, Loop = true } },
+						[90] = { 1, LH = { 60, 0.666666666666667 }, Flags = { Linear = true, Loop = true } }
+					}
+				},
+				Merge1 = Merge {
+					CtrlWShown = false,
+					Inputs = {
+						Background = Input {
+							SourceOp = "Position",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "iPosition",
+							Source = "Output",
+						},
+						PerformDepthMerge = Input { Value = 0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 605, 214.5 } },
+				},
+				Controls = Note {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Comments = Input { Value = "MediaXF1 Offset Modifier controls the media positioning.\nMediaXF2 Offset Modifier controls the media positioning.\n\n\nMediaMask1:Center 'Value'  position of tile 1 (Left).\nCalculation on MediaMask1:Width. SecondOperand is the control for individual width.\n\niBorderMask controls the border width, Position and Length.\n", }
+					},
+					ViewInfo = StickyNoteInfo {
+						Pos = { -660, 16.5 },
+						Size = { 209.333, 305.173 }
+					},
+				},
+				M1 = Merge {
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "MediaXf2",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "Matte2",
+							Source = "Output",
+						},
+						Operator = Input { Value = FuID { "Mask" }, },
+						PerformDepthMerge = Input { Value = 0, },
+						LabelTrackSelector = Input { Value = 1, },
+						LabelTilePosition = Input { Value = 1, },
+						LabelGlow = Input { Expression = "iif(BA == 1,1,0)", },
+						LabelShadowOffset = Input { Expression = "iif(BA == 1,1,0)", },
+						LabelTrackSelectorHide = Input { Expression = "iif(BA == 1,1,0)", },
+						LabelAnimation = Input { Value = 1, },
+						LabelGlobalPosition = Input { Value = 1, },
+						LabelBorderHide = Input { Expression = "iif(BA == 1,1,0)", },
+						LabelAnimCurvesHide = Input { Expression = "iif(BAA == 1,1,0)", },
+						LabelBorder = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -385, 214.5 } },
+					UserControls = ordered() {
+						BA = { {
+							MBTNCS_ToolTip = "Basic Controls",
+							MBTNC_AddButton = "Basic" },
+							{ MBTNCS_ToolTip = "Advanced Controls", MBTNC_AddButton = "Advanced" },
+							INP_Integer = false,
+							INPID_InputControl = "MultiButtonControl",
+							MBTNC_ShowBasicButton = true,
+							LINKID_DataType = "Number",
+							INP_Passive = true,
+							INP_External = false,
+							IC_NoLabel = true,
+							MBTNC_ShowName = true,
+							MBTNC_StretchToFit = true,
+							MBTNC_ShowToolTip = true,
+							LINKS_Name = "BA",
+						},
+						BAA = { {
+							MBTNCS_ToolTip = "Basic Controls",
+							MBTNC_AddButton = "Basic" },
+							{ MBTNCS_ToolTip = "Advanced Controls", MBTNC_AddButton = "Advanced" },
+							INP_Integer = false,
+							INPID_InputControl = "MultiButtonControl",
+							MBTNC_ShowBasicButton = true,
+							LINKID_DataType = "Number",
+							INP_Passive = true,
+							INP_External = false,
+							IC_NoLabel = true,
+							MBTNC_ShowName = true,
+							MBTNC_StretchToFit = true,
+							MBTNC_ShowToolTip = true,
+							LINKS_Name = "BAA",
+						},
+						LabelAnimCurvesHide = {
+						INP_Integer = false,
+						LBLC_DropDownButton = true,
+						LINKID_DataType = "Number",
+						LBLC_NumInputs = 69,
+						INP_Passive = true,
+						INP_External = false,
+						INPID_InputControl = "LabelControl",
+						LINKS_Name = "",
+						IC_Visible = false,
+						},
+						LabelTrackSelector = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 2, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "<p style=\"font-size: 12px; color:orange; font-style:bold; text-align:left;\">Track Layer Selector</p>", }, LabelTilePosition = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 13, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "<p style=\"font-size: 12px; color:orange; font-style:bold; text-align:left;\">Tile Controls</p>", }, LabelGlow = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 2, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, LINKS_Name = "", IC_Visible = false, }, LabelShadowOffset = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 2, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, LINKS_Name = "", IC_Visible = false, }, LabelTrackSelectorHide = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 3, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, LINKS_Name = "", IC_Visible = false, },
+					LabelAnimation = {
+						INP_Integer = false,
+						LBLC_DropDownButton = true,
+						INPID_InputControl = "LabelControl",
+						LBLC_NumInputs = 68,
+						LBLC_MultiLine = true,
+						INP_External = false,
+						LINKID_DataType = "Number",
+						INP_Passive = true,
+						IC_NoLabel = false,
+						LINKS_Name = "<p style=\"font-size: 14px; color:orange; font-style:bold; text-align:Left;\">Animation Controls</p>", }, LabelGlobalPosition = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 3, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "<p style=\"font-size: 12px; color:orange; font-style:bold; text-align:left;\">Global Position</p>", }, LabelBorderHide = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 5, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, LINKS_Name = "", IC_Visible = false, }, LabelBorder = { LBLC_DropDownButton = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 4, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "<p style=\"font-size: 12px; color:orange; font-style:bold; text-align:left;\">Border</p>", }, LabelyAxisIn = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 16, LBLC_MultiLine = true, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, IC_NoLabel = true, LINKS_Name = "<p style=\"font-size: 12px; color:gold; font-style:bold; text-align:Left;\">Left Animation Intro</p>", },
+					LabelyAxisOut = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 16, LBLC_MultiLine = true, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, IC_NoLabel = true, LINKS_Name = "<p style=\"font-size: 12px; color:gold; font-style:bold; text-align:Left;\">Left Animation Outro</p>", }, LabelyAxisIn2 = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 16, LBLC_MultiLine = true, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, IC_NoLabel = true, LINKS_Name = "<p style=\"font-size: 12px; color:gold; font-style:bold; text-align:Left;\">Right Animation Intro</p>", }, LabelyAxisOut2 = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 16, LBLC_MultiLine = true, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, IC_NoLabel = true, LINKS_Name = "<p style=\"font-size: 12px; color:gold; font-style:bold; text-align:Left;\">Right Animation Outro</p>", }, LabelPositionPresets = {
+							INP_Integer = false,
+							LBLC_DropDownButton = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_NumInputs = 3,
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							LINKS_Name = "<p style=\"font-size: 14px; color:yellow; font-style:normal; text-align:center;\">Animation Presets</p>",
+						},
+						Presets01 = {
+							ICD_Width = 0.33,
+							INP_Integer = true,
+							LBLC_MultiLine = true,
+							LINKID_DataType = "Number",
+							BTNCS_Execute =
+							"AnimIntro01yAxis:SetInput('EaseOIn', 'None')\n AnimIntro01yAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro01yAxis:SetInput('Invert', 0.0)\n  AnimIntro01yAxis:SetInput('Scale', -1.0)\n AnimIntro01yAxis:SetInput('Offset', 1.5)\n AnimIntro01yAxis:SetInput('TimeScale', 2.0)\n AnimIntro01yAxis:SetInput('TimeOffset', 0.0)\n AnimIntro01xAxis:SetInput('EaseOIn', 'None')\n AnimIntro01xAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro01xAxis:SetInput('Invert', 0.0)\n  AnimIntro01xAxis:SetInput('Scale', 0.5)\n AnimIntro01xAxis:SetInput('Offset', 0.5)\n AnimIntro01xAxis:SetInput('TimeScale', 0.0)\n AnimIntro01xAxis:SetInput('TimeOffset', 0.0)\n AnimOutro01yAxis:SetInput('EaseOIn', 'None')\n AnimOutro01yAxis:SetInput('EaseOut', 'Expo')\n  AnimOutro01yAxis:SetInput('Invert', 0.0)\n  AnimOutro01yAxis:SetInput('Scale', -1.0)\n AnimOutro01yAxis:SetInput('Offset', 0.5)\n AnimOutro01yAxis:SetInput('TimeScale', 2.0)\n AnimOutro01yAxis:SetInput('TimeOffset', 0.45)\n AnimOutro01xAxis:SetInput('EaseOIn', 'None')\n AnimOutro01xAxis:SetInput('EaseOut', 'Expo')\n  AnimOutro01xAxis:SetInput('Invert', 0.0)\n  AnimOutro01xAxis:SetInput('Scale', 0.5)\n AnimOutro01xAxis:SetInput('Offset', 0.5)\n AnimOutro01xAxis:SetInput('TimeScale', 0.0)\n AnimOutro01xAxis:SetInput('TimeOffset', 0.0)\n AnimIntro02yAxis:SetInput('EaseOIn', 'None')\n AnimIntro02yAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro02yAxis:SetInput('Invert', 0.0)\n  AnimIntro02yAxis:SetInput('Scale', -1.0)\n AnimIntro02yAxis:SetInput('Offset', 1.5)\n AnimIntro02yAxis:SetInput('TimeScale', 2.0)\n AnimIntro02yAxis:SetInput('TimeOffset', 0.05)\n AnimIntro02xAxis:SetInput('EaseOIn', 'None')\n AnimIntro02xAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro02xAxis:SetInput('Invert', 0.0)\n  AnimIntro02xAxis:SetInput('Scale', 0.5)\n AnimIntro02xAxis:SetInput('Offset', 0.5)\n AnimIntro02xAxis:SetInput('TimeScale', 0.0)\n AnimIntro02xAxis:SetInput('TimeOffset', 0.0)\n AnimOutro02yAxis:SetInput('EaseOIn', 'None')\n AnimOutro02yAxis:SetInput('EaseOut', 'Expo')\n  AnimOutro02yAxis:SetInput('Invert', 0.0)\n  AnimOutro02yAxis:SetInput('Scale', -1.0)\n AnimOutro02yAxis:SetInput('Offset', 0.5)\n AnimOutro02yAxis:SetInput('TimeScale', 2.0)\n AnimOutro02yAxis:SetInput('TimeOffset', 0.5)\n AnimOutro02xAxis:SetInput('EaseOIn', 'None')\n AnimOutro02xAxis:SetInput('EaseOut', 'Expo')\n  AnimOutro02xAxis:SetInput('Invert', 0.0)\n  AnimOutro02xAxis:SetInput('Scale', 0.5)\n AnimOutro02xAxis:SetInput('Offset', 0.5)\n AnimOutro02xAxis:SetInput('TimeScale', 0.0)\n AnimOutro02xAxis:SetInput('TimeOffset', 0.0)",
+							INPID_InputControl = "ButtonControl",
+							IC_NoLabel = true,
+							LINKS_Name = "Double Down",
+						},
+						Presets02 = {
+							ICD_Width = 0.33,
+							INP_Integer = false,
+							LINKID_DataType = "Number",
+							BTNCS_Execute =
+							"AnimIntro01yAxis:SetInput('EaseOIn', 'None')\n AnimIntro01yAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro01yAxis:SetInput('Invert', 0.0)\n  AnimIntro01yAxis:SetInput('Scale', -1.0)\n AnimIntro01yAxis:SetInput('Offset', 1.5)\n AnimIntro01yAxis:SetInput('TimeScale', 2.0)\n AnimIntro01yAxis:SetInput('TimeOffset', 0.0)\n AnimIntro01xAxis:SetInput('EaseOIn', 'None')\n AnimIntro01xAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro01xAxis:SetInput('Invert', 0.0)\n  AnimIntro01xAxis:SetInput('Scale', 0.5)\n AnimIntro01xAxis:SetInput('Offset', 0.5)\n AnimIntro01xAxis:SetInput('TimeScale', 0.0)\n AnimIntro01xAxis:SetInput('TimeOffset', 0.0)\n AnimOutro01yAxis:SetInput('EaseOIn', 'None')\n AnimOutro01yAxis:SetInput('EaseOut', 'Expo')\n  AnimOutro01yAxis:SetInput('Invert', 0.0)\n  AnimOutro01yAxis:SetInput('Scale', -1.0)\n AnimOutro01yAxis:SetInput('Offset', 0.5)\n AnimOutro01yAxis:SetInput('TimeScale', 2.0)\n AnimOutro01yAxis:SetInput('TimeOffset', 0.45)\n AnimOutro01xAxis:SetInput('EaseOIn', 'None')\n AnimOutro01xAxis:SetInput('EaseOut', 'Expo')\n  AnimOutro01xAxis:SetInput('Invert', 0.0)\n  AnimOutro01xAxis:SetInput('Scale', 0.5)\n AnimOutro01xAxis:SetInput('Offset', 0.5)\n AnimOutro01xAxis:SetInput('TimeScale', 0.0)\n AnimOutro01xAxis:SetInput('TimeOffset', 0.0)\n AnimIntro02yAxis:SetInput('EaseOIn', 'None')\n AnimIntro02yAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro02yAxis:SetInput('Invert', 0.0)\n  AnimIntro02yAxis:SetInput('Scale', 1.0)\n AnimIntro02yAxis:SetInput('Offset', -0.5)\n AnimIntro02yAxis:SetInput('TimeScale', 2.0)\n AnimIntro02yAxis:SetInput('TimeOffset', 0.05)\n AnimIntro02xAxis:SetInput('EaseOIn', 'None')\n AnimIntro02xAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro02xAxis:SetInput('Invert', 0.0)\n  AnimIntro02xAxis:SetInput('Scale', 0.5)\n AnimIntro02xAxis:SetInput('Offset', 0.5)\n AnimIntro02xAxis:SetInput('TimeScale', 0.0)\n AnimIntro02xAxis:SetInput('TimeOffset', 0.0)\n AnimOutro02yAxis:SetInput('EaseOIn', 'None')\n AnimOutro02yAxis:SetInput('EaseOut', 'Expo')\n  AnimOutro02yAxis:SetInput('Invert', 0.0)\n  AnimOutro02yAxis:SetInput('Scale', 1.0)\n AnimOutro02yAxis:SetInput('Offset', 0.5)\n AnimOutro02yAxis:SetInput('TimeScale', 2.0)\n AnimOutro02yAxis:SetInput('TimeOffset', 0.5)\n AnimOutro02xAxis:SetInput('EaseOIn', 'None')\n AnimOutro02xAxis:SetInput('EaseOut', 'Expo')\n  AnimOutro02xAxis:SetInput('Invert', 0.0)\n  AnimOutro02xAxis:SetInput('Scale', 0.5)\n AnimOutro02xAxis:SetInput('Offset', 0.5)\n AnimOutro02xAxis:SetInput('TimeScale', 0.0)\n AnimOutro02xAxis:SetInput('TimeOffset', 0.0)",
+							IC_NoLabel = true,
+							INPID_InputControl = "ButtonControl",
+							LINKS_Name = "Opposite Direction",
+						},
+						Presets03 = {
+							ICD_Width = 0.33,
+							INP_Integer = false,
+							LINKID_DataType = "Number",
+							BTNCS_Execute =
+							"AnimIntro01yAxis:SetInput('EaseOIn', 'None')\n AnimIntro01yAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro01yAxis:SetInput('Invert', 0.0)\n  AnimIntro01yAxis:SetInput('Scale',1.0)\n AnimIntro01yAxis:SetInput('Offset', -0.5)\n AnimIntro01yAxis:SetInput('TimeScale', 2.0)\n AnimIntro01yAxis:SetInput('TimeOffset', 0.0)\n AnimIntro01xAxis:SetInput('EaseOIn', 'None')\n AnimIntro01xAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro01xAxis:SetInput('Invert', 0.0)\n  AnimIntro01xAxis:SetInput('Scale', 0.5)\n AnimIntro01xAxis:SetInput('Offset', 0.5)\n AnimIntro01xAxis:SetInput('TimeScale', 0.0)\n AnimIntro01xAxis:SetInput('TimeOffset', 0.0)\n AnimOutro01yAxis:SetInput('EaseOIn', 'None')\n AnimOutro01yAxis:SetInput('EaseOut', 'Expo')\n  AnimOutro01yAxis:SetInput('Invert', 0.0)\n  AnimOutro01yAxis:SetInput('Scale', 1.0)\n AnimOutro01yAxis:SetInput('Offset', 0.5)\n AnimOutro01yAxis:SetInput('TimeScale', 2.0)\n AnimOutro01yAxis:SetInput('TimeOffset', 0.45)\n AnimOutro01xAxis:SetInput('EaseOIn', 'None')\n AnimOutro01xAxis:SetInput('EaseOut', 'Expo')\n  AnimOutro01xAxis:SetInput('Invert', 0.0)\n  AnimOutro01xAxis:SetInput('Scale', 0.5)\n AnimOutro01xAxis:SetInput('Offset', 0.5)\n AnimOutro01xAxis:SetInput('TimeScale', 0.0)\n AnimOutro01xAxis:SetInput('TimeOffset', 0.0)\n AnimIntro02yAxis:SetInput('EaseOIn', 'None')\n AnimIntro02yAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro02yAxis:SetInput('Invert', 0.0)\n  AnimIntro02yAxis:SetInput('Scale', 1.0)\n AnimIntro02yAxis:SetInput('Offset', -0.5)\n AnimIntro02yAxis:SetInput('TimeScale', 2.0)\n AnimIntro02yAxis:SetInput('TimeOffset', 0.05)\n AnimIntro02xAxis:SetInput('EaseOIn', 'None')\n AnimIntro02xAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro02xAxis:SetInput('Invert', 0.0)\n  AnimIntro02xAxis:SetInput('Scale', 0.5)\n AnimIntro02xAxis:SetInput('Offset', 0.5)\n AnimIntro02xAxis:SetInput('TimeScale', 0.0)\n AnimIntro02xAxis:SetInput('TimeOffset', 0.0)\n AnimOutro02yAxis:SetInput('EaseOIn', 'None')\n AnimOutro02yAxis:SetInput('EaseOut', 'Expo')\n  AnimOutro02yAxis:SetInput('Invert', 0.0)\n  AnimOutro02yAxis:SetInput('Scale', 1.0)\n AnimOutro02yAxis:SetInput('Offset', 0.5)\n AnimOutro02yAxis:SetInput('TimeScale', 2.0)\n AnimOutro02yAxis:SetInput('TimeOffset', 0.5)\n AnimOutro02xAxis:SetInput('EaseOIn', 'None')\n AnimOutro02xAxis:SetInput('EaseOut', 'Expo')\n  AnimOutro02xAxis:SetInput('Invert', 0.0)\n  AnimOutro02xAxis:SetInput('Scale', 0.5)\n AnimOutro02xAxis:SetInput('Offset', 0.5)\n AnimOutro02xAxis:SetInput('TimeScale', 0.0)\n AnimOutro02xAxis:SetInput('TimeOffset', 0.0)",
+							IC_NoLabel = true,
+							INPID_InputControl = "ButtonControl",
+							LINKS_Name = "Double Up",
+						},
+						Presets04 = {
+							ICD_Width = 0.33,
+							INP_Integer = false,
+							LINKID_DataType = "Number",
+							BTNCS_Execute =
+							"AnimIntro01yAxis:SetInput('EaseOIn', 'None')\n AnimIntro01yAxis:SetInput('EaseOut', 'None')\n  AnimIntro01yAxis:SetInput('Invert', 0.0)\n  AnimIntro01yAxis:SetInput('Scale',0.5)\n AnimIntro01yAxis:SetInput('Offset', 0.5)\n AnimIntro01yAxis:SetInput('TimeScale', 0.0)\n AnimIntro01yAxis:SetInput('TimeOffset', 0.0)\n AnimIntro01xAxis:SetInput('EaseOIn', 'None')\n AnimIntro01xAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro01xAxis:SetInput('Invert', 0.0)\n  AnimIntro01xAxis:SetInput('Scale', 1.0)\n AnimIntro01xAxis:SetInput('Offset', 0.0)\n AnimIntro01xAxis:SetInput('TimeScale', 2.0)\n AnimIntro01xAxis:SetInput('TimeOffset', 0.0)\n AnimOutro01yAxis:SetInput('EaseOIn', 'None')\n AnimOutro01yAxis:SetInput('EaseOut', 'None')\n  AnimOutro01yAxis:SetInput('Invert', 0.0)\n  AnimOutro01yAxis:SetInput('Scale', 0.5)\n AnimOutro01yAxis:SetInput('Offset', 0.5)\n AnimOutro01yAxis:SetInput('TimeScale', 0.0)\n AnimOutro01yAxis:SetInput('TimeOffset', 0.45)\n AnimOutro01xAxis:SetInput('EaseOIn', 'Expo')\n AnimOutro01xAxis:SetInput('EaseOut', 'None')\n  AnimOutro01xAxis:SetInput('Invert', 0.0)\n  AnimOutro01xAxis:SetInput('Scale', -1.0)\n AnimOutro01xAxis:SetInput('Offset', 0.0)\n AnimOutro01xAxis:SetInput('TimeScale', 2.0)\n AnimOutro01xAxis:SetInput('TimeOffset', 0.45)\n AnimIntro02yAxis:SetInput('EaseOIn', 'None')\n AnimIntro02yAxis:SetInput('EaseOut', 'None')\n  AnimIntro02yAxis:SetInput('Invert', 0.0)\n  AnimIntro02yAxis:SetInput('Scale', 0.5)\n AnimIntro02yAxis:SetInput('Offset', 0.5)\n AnimIntro02yAxis:SetInput('TimeScale', 0.0)\n AnimIntro02yAxis:SetInput('TimeOffset', 0.0)\n AnimIntro02xAxis:SetInput('EaseOIn', 'None')\n AnimIntro02xAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro02xAxis:SetInput('Invert', 0.0)\n  AnimIntro02xAxis:SetInput('Scale', 1.0)\n AnimIntro02xAxis:SetInput('Offset', -0.5)\n AnimIntro02xAxis:SetInput('TimeScale', 2.0)\n AnimIntro02xAxis:SetInput('TimeOffset', 0.0)\n AnimOutro02yAxis:SetInput('EaseOIn', 'None')\n AnimOutro02yAxis:SetInput('EaseOut', 'None')\n  AnimOutro02yAxis:SetInput('Invert', 0.0)\n  AnimOutro02yAxis:SetInput('Scale', 0.5)\n AnimOutro02yAxis:SetInput('Offset', 0.5)\n AnimOutro02yAxis:SetInput('TimeScale', 0.0)\n AnimOutro02yAxis:SetInput('TimeOffset', 0.45)\n AnimOutro02xAxis:SetInput('EaseOIn', 'Expo')\n AnimOutro02xAxis:SetInput('EaseOut', 'None')\n  AnimOutro02xAxis:SetInput('Invert', 0.0)\n  AnimOutro02xAxis:SetInput('Scale', -1.0)\n AnimOutro02xAxis:SetInput('Offset', 0.5)\n AnimOutro02xAxis:SetInput('TimeScale', 2.0)\n AnimOutro02xAxis:SetInput('TimeOffset', 0.45)",
+							IC_NoLabel = true,
+							INPID_InputControl = "ButtonControl",
+							LINKS_Name = "Push Left",
+						},
+						Presets05 = {
+							ICD_Width = 0.33,
+							INP_Integer = false,
+							LINKID_DataType = "Number",
+							BTNCS_Execute =
+							"AnimIntro01yAxis:SetInput('EaseOIn', 'None')\n AnimIntro01yAxis:SetInput('EaseOut', 'None')\n  AnimIntro01yAxis:SetInput('Invert', 0.0)\n  AnimIntro01yAxis:SetInput('Scale',0.5)\n AnimIntro01yAxis:SetInput('Offset', 0.5)\n AnimIntro01yAxis:SetInput('TimeScale', 0.0)\n AnimIntro01yAxis:SetInput('TimeOffset', 0.0)\n AnimIntro01xAxis:SetInput('EaseOIn', 'None')\n AnimIntro01xAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro01xAxis:SetInput('Invert', 0.0)\n  AnimIntro01xAxis:SetInput('Scale', 1.0)\n AnimIntro01xAxis:SetInput('Offset', -0.5)\n AnimIntro01xAxis:SetInput('TimeScale', 2.0)\n AnimIntro01xAxis:SetInput('TimeOffset', 0.0)\n AnimOutro01yAxis:SetInput('EaseOIn', 'None')\n AnimOutro01yAxis:SetInput('EaseOut', 'None')\n  AnimOutro01yAxis:SetInput('Invert', 0.0)\n  AnimOutro01yAxis:SetInput('Scale', 0.5)\n AnimOutro01yAxis:SetInput('Offset', 0.5)\n AnimOutro01yAxis:SetInput('TimeScale', 0.0)\n AnimOutro01yAxis:SetInput('TimeOffset', 0.45)\n AnimOutro01xAxis:SetInput('EaseOIn', 'Expo')\n AnimOutro01xAxis:SetInput('EaseOut', 'None')\n  AnimOutro01xAxis:SetInput('Invert', 0.0)\n  AnimOutro01xAxis:SetInput('Scale', -0.5)\n AnimOutro01xAxis:SetInput('Offset', 0.5)\n AnimOutro01xAxis:SetInput('TimeScale', 2.0)\n AnimOutro01xAxis:SetInput('TimeOffset', 0.45)\n AnimIntro02yAxis:SetInput('EaseOIn', 'None')\n AnimIntro02yAxis:SetInput('EaseOut', 'None')\n  AnimIntro02yAxis:SetInput('Invert', 0.0)\n  AnimIntro02yAxis:SetInput('Scale', 0.5)\n AnimIntro02yAxis:SetInput('Offset', 0.5)\n AnimIntro02yAxis:SetInput('TimeScale', 0.0)\n AnimIntro02yAxis:SetInput('TimeOffset', 0.0)\n AnimIntro02xAxis:SetInput('EaseOIn', 'None')\n AnimIntro02xAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro02xAxis:SetInput('Invert', 0.0)\n  AnimIntro02xAxis:SetInput('Scale', -1.0)\n AnimIntro02xAxis:SetInput('Offset', 1.5)\n AnimIntro02xAxis:SetInput('TimeScale', 2.0)\n AnimIntro02xAxis:SetInput('TimeOffset', 0.0)\n AnimOutro02yAxis:SetInput('EaseOIn', 'None')\n AnimOutro02yAxis:SetInput('EaseOut', 'None')\n  AnimOutro02yAxis:SetInput('Invert', 0.0)\n  AnimOutro02yAxis:SetInput('Scale', 0.5)\n AnimOutro02yAxis:SetInput('Offset', 0.5)\n AnimOutro02yAxis:SetInput('TimeScale', 0.0)\n AnimOutro02yAxis:SetInput('TimeOffset', 0.45)\n AnimOutro02xAxis:SetInput('EaseOIn', 'Expo')\n AnimOutro02xAxis:SetInput('EaseOut', 'None')\n  AnimOutro02xAxis:SetInput('Invert', 0.0)\n  AnimOutro02xAxis:SetInput('Scale', 0.5)\n AnimOutro02xAxis:SetInput('Offset', 0.5)\n AnimOutro02xAxis:SetInput('TimeScale', 2.0)\n AnimOutro02xAxis:SetInput('TimeOffset', 0.45)",
+							IC_NoLabel = true,
+							INPID_InputControl = "ButtonControl",
+							LINKS_Name = "Side Slide",
+						},
+						Presets06 = {
+							ICD_Width = 0.33,
+							INP_Integer = false,
+							LINKID_DataType = "Number",
+							BTNCS_Execute =
+							"AnimIntro01yAxis:SetInput('EaseOIn', 'None')\n AnimIntro01yAxis:SetInput('EaseOut', 'None')\n  AnimIntro01yAxis:SetInput('Invert', 0.0)\n  AnimIntro01yAxis:SetInput('Scale',0.5)\n AnimIntro01yAxis:SetInput('Offset', 0.5)\n AnimIntro01yAxis:SetInput('TimeScale', 0.0)\n AnimIntro01yAxis:SetInput('TimeOffset', 0.0)\n AnimIntro01xAxis:SetInput('EaseOIn', 'None')\n AnimIntro01xAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro01xAxis:SetInput('Invert', 0.0)\n  AnimIntro01xAxis:SetInput('Scale',-1.0)\n AnimIntro01xAxis:SetInput('Offset', 1.5)\n AnimIntro01xAxis:SetInput('TimeScale', 2.0)\n AnimIntro01xAxis:SetInput('TimeOffset', 0.0)\n AnimOutro01yAxis:SetInput('EaseOIn', 'None')\n AnimOutro01yAxis:SetInput('EaseOut', 'None')\n  AnimOutro01yAxis:SetInput('Invert', 0.0)\n  AnimOutro01yAxis:SetInput('Scale', 0.5)\n AnimOutro01yAxis:SetInput('Offset', 0.5)\n AnimOutro01yAxis:SetInput('TimeScale', 0.0)\n AnimOutro01yAxis:SetInput('TimeOffset', 0.45)\n AnimOutro01xAxis:SetInput('EaseOIn', 'Expo')\n AnimOutro01xAxis:SetInput('EaseOut', 'None')\n  AnimOutro01xAxis:SetInput('Invert', 0.0)\n  AnimOutro01xAxis:SetInput('Scale', 1.0)\n AnimOutro01xAxis:SetInput('Offset', 0.5)\n AnimOutro01xAxis:SetInput('TimeScale', 2.0)\n AnimOutro01xAxis:SetInput('TimeOffset', 0.45)\n AnimIntro02yAxis:SetInput('EaseOIn', 'None')\n AnimIntro02yAxis:SetInput('EaseOut', 'None')\n  AnimIntro02yAxis:SetInput('Invert', 0.0)\n  AnimIntro02yAxis:SetInput('Scale', 0.5)\n AnimIntro02yAxis:SetInput('Offset', 0.5)\n AnimIntro02yAxis:SetInput('TimeScale', 0.0)\n AnimIntro02yAxis:SetInput('TimeOffset', 0.0)\n AnimIntro02xAxis:SetInput('EaseOIn', 'None')\n AnimIntro02xAxis:SetInput('EaseOut', 'Expo')\n  AnimIntro02xAxis:SetInput('Invert', 0.0)\n  AnimIntro02xAxis:SetInput('Scale', -1.0)\n AnimIntro02xAxis:SetInput('Offset', 1.5)\n AnimIntro02xAxis:SetInput('TimeScale', 2.0)\n AnimIntro02xAxis:SetInput('TimeOffset', 0.0)\n AnimOutro02yAxis:SetInput('EaseOIn', 'None')\n AnimOutro02yAxis:SetInput('EaseOut', 'None')\n  AnimOutro02yAxis:SetInput('Invert', 0.0)\n  AnimOutro02yAxis:SetInput('Scale', 0.5)\n AnimOutro02yAxis:SetInput('Offset', 0.5)\n AnimOutro02yAxis:SetInput('TimeScale', 0.0)\n AnimOutro02yAxis:SetInput('TimeOffset', 0.45)\n AnimOutro02xAxis:SetInput('EaseOIn', 'Expo')\n AnimOutro02xAxis:SetInput('EaseOut', 'None')\n  AnimOutro02xAxis:SetInput('Invert', 0.0)\n  AnimOutro02xAxis:SetInput('Scale', 1.0)\n AnimOutro02xAxis:SetInput('Offset', 0.5)\n AnimOutro02xAxis:SetInput('TimeScale', 2.0)\n AnimOutro02xAxis:SetInput('TimeOffset', 0.45)",
+							IC_NoLabel = true,
+							INPID_InputControl = "ButtonControl",
+							LINKS_Name = "Push Right",
+						},
+						Logo1 = {
+							ICD_Width = 0.3,
+							INP_Integer = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_Align = { Name = "Center" },
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LINKS_Name = "							 <img src='data:image/png;base64,>iVBORw0KGgoAAAANSUhEUgAAAGgAAAA6CAYAAABcWhxdAAAFWWlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwNCIKICAgZXhpZjpQaXhlbFlEaW1lbnNpb249IjU4IgogICBleGlmOkNvbG9yU3BhY2U9IjEiCiAgIHRpZmY6SW1hZ2VXaWR0aD0iMTA0IgogICB0aWZmOkltYWdlTGVuZ3RoPSI1OCIKICAgdGlmZjpSZXNvbHV0aW9uVW5pdD0iMiIKICAgdGlmZjpYUmVzb2x1dGlvbj0iNzIvMSIKICAgdGlmZjpZUmVzb2x1dGlvbj0iNzIvMSIKICAgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIKICAgcGhvdG9zaG9wOklDQ1Byb2Zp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					 ",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							IC_NoReset = true,
+						},
+						 Logo2 = {
+							ICD_Width = 0.3,
+							INP_Integer = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_Align = { Name = "Center" },
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LINKS_Name = "							 <img src='data:image/png;base64,>iVBORw0KGgoAAAANSUhEUgAAAGgAAAA6CAYAAABcWhxdAAAFWWlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwNCIKICAgZXhpZjpQaXhlbFlEaW1lbnNpb249IjU4IgogICBleGlmOkNvbG9yU3BhY2U9IjEiCiAgIHRpZmY6SW1hZ2VXaWR0aD0iMTA0IgogICB0aWZmOkltYWdlTGVuZ3RoPSI1OCIKICAgdGlmZjpSZXNvbHV0aW9uVW5pdD0iMiIKICAgdGlmZjpYUmVzb2x1dGlvbj0iNzIvMSIKICAgdGlmZjpZUmVzb2x1dGlvbj0iNzIvMSIKICAgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIKICAgcGhvdG9zaG9wOklDQ1Byb2Zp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						 ",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							IC_NoReset = true,
+						},
+						Logo3 = {
+							ICD_Width = 0.3,
+							INP_Integer = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_Align = { Name = "Left" },
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LINKS_Name = "<img src='data:image/png;base64,>iVBORw0KGgoAAAANSUhEUgAAAGgAAAA6CAYAAABcWhxdAAAFWWlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwNCIKICAgZXhpZjpQaXhlbFlEaW1lbnNpb249IjU4IgogICBleGlmOkNvbG9yU3BhY2U9IjEiCiAgIHRpZmY6SW1hZ2VXaWR0aD0iMTA0IgogICB0aWZmOkltYWdlTGVuZ3RoPSI1OCIKICAgdGlmZjpSZXNvbHV0aW9uVW5pdD0iMiIKICAgdGlmZjpYUmVzb2x1dGlvbj0iNzIvMSIKICAgdGlmZjpZUmVzb2x1dGlvbj0iNzIvMSIKICAgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIKICAgcGhvdG9zaG9wOklDQ1Byb2Zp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						 ",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							IC_NoReset = true,
+						},
+						Logo4 = {
+							ICD_Width = 0.3,
+							INP_Integer = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_Align = { Name = "Left" },
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LINKS_Name = "							 <img src='data:image/png;base64,>iVBORw0KGgoAAAANSUhEUgAAAGgAAAA6CAYAAABcWhxdAAAFWWlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwNCIKICAgZXhpZjpQaXhlbFlEaW1lbnNpb249IjU4IgogICBleGlmOkNvbG9yU3BhY2U9IjEiCiAgIHRpZmY6SW1hZ2VXaWR0aD0iMTA0IgogICB0aWZmOkltYWdlTGVuZ3RoPSI1OCIKICAgdGlmZjpSZXNvbHV0aW9uVW5pdD0iMiIKICAgdGlmZjpYUmVzb2x1dGlvbj0iNzIvMSIKICAgdGlmZjpZUmVzb2x1dGlvbj0iNzIvMSIKICAgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIKICAgcGhvdG9zaG9wOklDQ1Byb2Zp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						 ",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							IC_NoReset = true,
+						},
+						Logo5 = {
+							ICD_Width = 0.3,
+							INP_Integer = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_Align = { Name = "Left" },
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LINKS_Name = "							 <img src='data:image/png;base64,>iVBORw0KGgoAAAANSUhEUgAAAGgAAAA6CAYAAABcWhxdAAAFWWlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwNCIKICAgZXhpZjpQaXhlbFlEaW1lbnNpb249IjU4IgogICBleGlmOkNvbG9yU3BhY2U9IjEiCiAgIHRpZmY6SW1hZ2VXaWR0aD0iMTA0IgogICB0aWZmOkltYWdlTGVuZ3RoPSI1OCIKICAgdGlmZjpSZXNvbHV0aW9uVW5pdD0iMiIKICAgdGlmZjpYUmVzb2x1dGlvbj0iNzIvMSIKICAgdGlmZjpZUmVzb2x1dGlvbj0iNzIvMSIKICAgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIKICAgcGhvdG9zaG9wOklDQ1Byb2Zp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							 ",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							IC_NoReset = true,
+						},
+						Logo6 = {
+							ICD_Width = 0.3,
+							INP_Integer = false,
+							INPID_InputControl = "LabelControl",
+							LBLC_Align = { Name = "Left" },
+							LBLC_MultiLine = true,
+							INP_External = false,
+							LINKID_DataType = "Number",
+							LINKS_Name = "							 <img src='data:image/png;base64,>iVBORw0KGgoAAAANSUhEUgAAAGgAAAA6CAYAAABcWhxdAAAFWWlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwNCIKICAgZXhpZjpQaXhlbFlEaW1lbnNpb249IjU4IgogICBleGlmOkNvbG9yU3BhY2U9IjEiCiAgIHRpZmY6SW1hZ2VXaWR0aD0iMTA0IgogICB0aWZmOkltYWdlTGVuZ3RoPSI1OCIKICAgdGlmZjpSZXNvbHV0aW9uVW5pdD0iMiIKICAgdGlmZjpYUmVzb2x1dGlvbj0iNzIvMSIKICAgdGlmZjpZUmVzb2x1dGlvbj0iNzIvMSIKICAgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIKICAgcGhvdG9zaG9wOklDQ1Byb2Zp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							 ",
+							INP_Passive = true,
+							IC_NoLabel = true,
+							IC_NoReset = true,
+						},
+						 }
+				},
+				SW2Intro = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "iM4",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "AnimIntro02",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 280.5 } },
+					UserControls = ordered() {
+						Mix = {
+							INP_MaxAllowed = 1,
+							INP_Integer = false,
+							INPID_InputControl = "CheckboxControl",
+							ICS_ControlPage = "Controls",
+							INP_MaxScale = 1,
+							INP_Default = 1,
+							CBC_TriState = false,
+							INP_MinScale = 0,
+							INP_MinAllowed = 0,
+							LINKID_DataType = "Number",
+							INP_External = false,
+							INP_Passive = false,
+							IC_NoLabel = true,
+							LINKS_Name = "Background/Foreground"
+						}
+					}
+				},
+				SW2Outro = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "SW2Intro",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "AnimOutro02",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 280.5 } },
+					UserControls = ordered() {
+						Mix = {
+							INP_MaxAllowed = 1,
+							INP_Integer = false,
+							INPID_InputControl = "CheckboxControl",
+							ICS_ControlPage = "Controls",
+							INP_MaxScale = 1,
+							INP_Default = 1,
+							CBC_TriState = false,
+							INP_MinScale = 0,
+							INP_MinAllowed = 0,
+							LINKID_DataType = "Number",
+							INP_External = false,
+							INP_Passive = false,
+							IC_NoLabel = true,
+							LINKS_Name = "Background/Foreground"
+						}
+					}
+				},
+				SW1Intro = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "iM3",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "AnimIntro01",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 181.5 } },
+					UserControls = ordered() {
+						Mix = {
+							INP_MaxAllowed = 1,
+							INP_Integer = false,
+							INPID_InputControl = "CheckboxControl",
+							ICS_ControlPage = "Controls",
+							INP_MaxScale = 1,
+							INP_Default = 1,
+							CBC_TriState = false,
+							INP_MinScale = 0,
+							INP_MinAllowed = 0,
+							LINKID_DataType = "Number",
+							INP_External = false,
+							INP_Passive = false,
+							IC_NoLabel = true,
+							LINKS_Name = "Background/Foreground"
+						}
+					}
+				},
+				SW1Outro = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					CtrlWShown = false,
+					NameSet = true,
+					Inputs = {
+						Background = Input {
+							SourceOp = "SW1Intro",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "AnimOutro01",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 181.5 } },
+					UserControls = ordered() {
+						Mix = {
+							INP_MaxAllowed = 1,
+							INP_Integer = false,
+							INPID_InputControl = "CheckboxControl",
+							ICS_ControlPage = "Controls",
+							INP_MaxScale = 1,
+							INP_Default = 1,
+							CBC_TriState = false,
+							INP_MinScale = 0,
+							INP_MinAllowed = 0,
+							LINKID_DataType = "Number",
+							INP_External = false,
+							INP_Passive = false,
+							IC_NoLabel = true,
+							LINKS_Name = "Background/Foreground"
+						}
+					}
+				}
+			},
+		},
+		Left = AudioDisplay {
+			CtrlWZoom = false,
+		},
+		Right = AudioDisplay {
+			CtrlWZoom = false,
+		}
+	},
+	ActiveTool = "MultiScreen01"
+}
