@@ -1,0 +1,851 @@
+{
+	Tools = ordered() {
+		S2 = Dissolve {
+			Transitions = {
+				[0] = "DFTDissolve"
+			},
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "Transform6",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "S1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 770, 49.5 } },
+		},
+		Transform6 = Transform {
+			Inputs = {
+				Input = Input {
+					SourceOp = "MilliSecondsD",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 49.5 } },
+		},
+		MilliSecondsD = TextPlus {
+			NameSet = true,
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Expression = "iif(R1 == 0, HMS.Value,iif(R1 == 1, MS.Value,iif(R1 == 2, S.Value,'Error')))", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.09, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, },
+				FPS = Input {
+					Value = 30,
+					Expression = "comp:GetPrefs(\"Comp.FrameFormat.Rate\")",
+				},
+				HMS = Input {
+					Value = "00:00:04.80",
+					Expression = "os.date(\"%H:%M:%S\",(comp.RenderEnd-time)/FPS)..\".\".. string.format(\"%02d\",math.fmod(comp.RenderEnd-time,FPS)*100/FPS)",
+				},
+				MS = Input {
+					Value = "00:04.80",
+					Expression = "os.date(\"%M:%S\",(comp.RenderEnd-time)/FPS)..\".\".. string.format(\"%02d\",math.fmod(comp.RenderEnd-time,FPS)*100/FPS)",
+				},
+				S = Input {
+					Value = "04.80",
+					Expression = "os.date(\"%S\",(comp.RenderEnd-time)/FPS)..\".\".. string.format(\"%02d\",math.fmod(comp.RenderEnd-time,FPS)*100/FPS)",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, 49.5 } },
+			UserControls = ordered() {
+				FPS = {
+					LINKS_Name = "FPS",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Integer = false,
+				},
+				HMS = {
+					LINKS_Name = "HMS",
+					LINKID_DataType = "Text",
+					INPID_InputControl = "TextEditControl",
+					TEC_Lines = 1,
+					TEC_Wrap = false,
+					TEC_ReadOnly = false,
+				},
+				MS = {
+					LINKS_Name = "MS",
+					LINKID_DataType = "Text",
+					INPID_InputControl = "TextEditControl",
+					TEC_Lines = 1,
+					TEC_Wrap = false,
+					TEC_ReadOnly = false,
+				},
+				S = {
+					LINKS_Name = "S",
+					LINKID_DataType = "Text",
+					INPID_InputControl = "TextEditControl",
+					TEC_Lines = 1,
+					TEC_Wrap = false,
+					TEC_ReadOnly = false,
+				},
+				R1 = {
+					LINKS_Name = "R1",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "ComboControl",
+					INP_Default = 0,
+					INP_Integer = true,
+					INP_MinScale = 0,
+					{ CCS_AddString = "HMS" },
+					{ CCS_AddString = "MS" },
+					{ CCS_AddString = "S" },
+					CC_LabelPosition = "Horizontal",
+					ICD_Width = 1,
+				}
+			}
+		},
+		MediaOut1 = MediaOut {
+			CtrlWZoom = false,
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input {
+					SourceOp = "M1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 990, 214.5 } },
+		},
+		sTransform1_2 = sTransform {
+			Inputs = {
+				Input = Input {
+					SourceOp = "OuterFG",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { -220, 82.5 } },
+		},
+		OuterFG = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.02, },
+				WritePosition = Input { Value = 0.251, },
+				WriteLength = Input {
+					Value = 0.2,
+					Expression = "(TextTimerCD.Secs/comp:GetPrefs(\"Comp.FrameFormat.Rate\"))+Offset",
+				},
+				Height = Input { Expression = "Width", },
+				Green = Input { Value = 0.666666666666667, },
+				Blue = Input { Value = 0, },
+				Offset = Input { Value = 0.004, }
+			},
+			ViewInfo = OperatorInfo { Pos = { -330, 82.5 } },
+			UserControls = ordered() {
+				Offset = {
+					LINKS_Name = "Offset",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Default = 0.0199999995529652,
+					INP_Integer = false,
+					INP_MinScale = 0,
+					INP_MaxScale = 1,
+					ICS_ControlPage = "Controls",
+				}
+			}
+		},
+		MidFG = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.02, },
+				WritePosition = Input { Value = 0.251, },
+				WriteLength = Input {
+					Value = 0.2,
+					Expression = "(TextTimerCD.Mins/comp:GetPrefs(\"Comp.FrameFormat.Rate\"))+Offset",
+				},
+				Width = Input { Value = 0.45, },
+				Height = Input { Expression = "Width", },
+				Green = Input { Value = 0.666666666666667, },
+				Blue = Input { Value = 0, },
+				Offset = Input { Value = 0.209, }
+			},
+			ViewInfo = OperatorInfo { Pos = { -110, 82.5 } },
+			UserControls = ordered() {
+				Offset = {
+					ICS_ControlPage = "Controls",
+					INP_Integer = false,
+					INPID_InputControl = "SliderControl",
+					LINKID_DataType = "Number",
+					INP_MinScale = 0,
+					INP_Default = 0.0199999995529652,
+					INP_MaxScale = 1,
+					LINKS_Name = "Offset",
+				}
+			}
+		},
+		sTransform1_1 = sTransform {
+			Inputs = {
+				Input = Input {
+					SourceOp = "MidFG",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 0, 82.5 } },
+		},
+		CountDown = TextPlus {
+			NameSet = true,
+			Inputs = {
+				Softness4 = Input { Value = 1, },
+				Blue4 = Input { Value = 0.1921568627451, },
+				Green4 = Input { Value = 0.1921568627451, },
+				Red4 = Input { Value = 0.1921568627451, },
+				Round4 = Input { Value = 0.18, },
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				SelectElement = Input { Value = 3, },
+				Select = Input { Value = 3, },
+				Enabled3 = Input { Value = 1, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input {
+					SourceOp = "TextTimerCD",
+					Source = "Time",
+				},
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.116, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, },
+				Softness3 = Input { Value = 1, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, -16.5 } },
+		},
+		TextTimerCD = TextTimer {
+			CtrlWZoom = false,
+			NameSet = true,
+			Inputs = {
+				Mode = Input { Value = 1, },
+				Hrs = Input {
+					SourceOp = "CalcTextTimerCDHrs",
+					Source = "Result",
+				},
+				Mins = Input {
+					SourceOp = "CalcTextTimerCDMins",
+					Source = "Result",
+				},
+				Secs = Input {
+					SourceOp = "CalcTextTimerCDSecs",
+					Source = "Result",
+				},
+			},
+		},
+		CalcTextTimerCDHrs = Calculation {
+			NameSet = true,
+			Inputs = {
+				FirstOperand = Input {
+					Value = 0.00137962962962963,
+					Expression = "(comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\")/60/60",
+				},
+				SecondOperand = Input { Expression = "M1.MasterHrs", },
+				HrsOffset = Input { Expression = "0", }
+			},
+			UserControls = ordered() {
+				HrsOffset = {
+					LINKS_Name = "Hrs Offset",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Default = 0,
+					INP_Integer = true,
+					INP_MinScale = 0,
+					INP_MaxScale = 59,
+					INP_MinAllowed = 0,
+					INP_MaxAllowed = 59,
+					ICD_Center = 30,
+					IC_Steps = 1,
+					ICS_ControlPage = "Calc"
+				}
+			}
+		},
+		CalcTextTimerCDMins = Calculation {
+			NameSet = true,
+			Inputs = {
+				FirstOperand = Input {
+					Value = 0.0827777777777778,
+					Expression = "(comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\")/60",
+				},
+				SecondOperand = Input { Expression = "MinsOffset", },
+				MinsOffset = Input { Expression = "M1.MasterMin", }
+			},
+			UserControls = ordered() {
+				MinsOffset = {
+					LINKS_Name = "Mins Offset",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Default = 0,
+					INP_Integer = true,
+					INP_MinScale = 0,
+					INP_MaxScale = 59,
+					INP_MinAllowed = 0,
+					INP_MaxAllowed = 59,
+					ICD_Center = 30,
+					IC_Steps = 1,
+					ICS_ControlPage = "Calc"
+				}
+			}
+		},
+		CalcTextTimerCDSecs = Calculation {
+			NameSet = true,
+			Inputs = {
+				FirstOperand = Input {
+					Value = 4.96666666666667,
+					Expression = "(comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\")",
+				},
+				SecondOperand = Input { Expression = "SecsOffset", },
+				SecsOffset = Input { Expression = "M1.MasterSec", }
+			},
+			UserControls = ordered() {
+				SecsOffset = {
+					LINKS_Name = "Secs Offset",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Default = 0,
+					INP_Integer = true,
+					INP_MinScale = 0,
+					INP_MaxScale = 59,
+					INP_MinAllowed = 0,
+					INP_MaxAllowed = 59,
+					ICD_Center = 30,
+					IC_Steps = 1,
+					ICS_ControlPage = "Calc"
+				}
+			}
+		},
+		CountUp = TextPlus {
+			NameSet = true,
+			Inputs = {
+				Softness4 = Input { Value = 1, },
+				Blue4 = Input { Value = 0.1921568627451, },
+				Green4 = Input { Value = 0.1921568627451, },
+				Red4 = Input { Value = 0.1921568627451, },
+				Round4 = Input { Value = 0.181, },
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				SelectElement = Input { Value = 3, },
+				Select = Input { Value = 3, },
+				Enabled3 = Input { Value = 1, },
+				Name4 = Input { Value = "BG", },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input {
+					SourceOp = "TextTimer",
+					Source = "Time",
+				},
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.116, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, },
+				FPS = Input {
+					Value = 30,
+					Expression = "comp:GetPrefs(\"Comp.FrameFormat.Rate\")",
+				},
+				Softness3 = Input { Value = 1, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, 16.5 } },
+			UserControls = ordered() { FPS = { INP_Integer = false, LINKID_DataType = "Number", INPID_InputControl = "ScrewControl", INP_MinScale = 16, INP_MaxScale = 120, LINKS_Name = "FPS", } }
+		},
+		TextTimer = TextTimer {
+			NameSet = true,
+			Inputs = {
+				Mode = Input { Value = 1, },
+				Hrs = Input {
+					SourceOp = "CalcOnHrs",
+					Source = "Result",
+				},
+				Mins = Input {
+					SourceOp = "CalOnMins",
+					Source = "Result",
+				},
+				Secs = Input {
+					SourceOp = "CalcOnSeconds",
+					Source = "Result",
+				},
+			},
+		},
+		CalcOnHrs = Calculation {
+			NameSet = true,
+			Inputs = {
+				FirstOperand = Input { Expression = "((time/comp:GetPrefs(\"Comp.FrameFormat.Rate\"))/60/60)", },
+				SecondOperand = Input { Expression = "Hrs", },
+				Hrs = Input { Expression = "M1.MasterHrs", }
+			},
+			UserControls = ordered() {
+				Hrs = {
+					LINKS_Name = "Hrs",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Default = 0,
+					INP_Integer = true,
+					INP_MinScale = 0,
+					INP_MaxScale = 23,
+					INP_MinAllowed = 0,
+					INP_MaxAllowed = 23,
+					ICD_Center = 15,
+					IC_Steps = 1,
+					ICS_ControlPage = "Calc"
+				}
+			}
+		},
+		CalOnMins = Calculation {
+			NameSet = true,
+			Inputs = {
+				FirstOperand = Input { Expression = "((time/comp:GetPrefs(\"Comp.FrameFormat.Rate\"))/60)", },
+				SecondOperand = Input { Expression = "Minutes", },
+				Minutes = Input { Expression = "M1.MasterMin", }
+			},
+			UserControls = ordered() { SecondOperand = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 1, INP_Default = 0, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Calc", LINKS_Name = "MinStart" }, Minutes = {
+					LINKS_Name = "Minutes",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Default = 0,
+					INP_Integer = true,
+					INP_MinScale = 0,
+					INP_MaxScale = 59,
+					INP_MinAllowed = 0,
+					INP_MaxAllowed = 59,
+					ICD_Center = 30,
+					IC_Steps = 1,
+					ICS_ControlPage = "Calc"
+				} }
+		},
+		CalcOnSeconds = Calculation {
+			CtrlWZoom = false,
+			NameSet = true,
+			Inputs = {
+				FirstOperand = Input { Expression = "time/comp:GetPrefs(\"Comp.FrameFormat.Rate\")", },
+				SecondOperand = Input { Expression = "Seconds", },
+				Seconds = Input { Expression = "M1.MasterSec", }
+			},
+			UserControls = ordered() { SecondOperand = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ScrewControl", INP_MaxScale = 1, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Calc", LINKS_Name = "SecondsStart" }, Seconds = { INP_Default = 0, INP_Integer = true, ICS_ControlPage = "Calc", LINKID_DataType = "Number", INP_MinScale = 0, INPID_InputControl = "SliderControl", INP_MaxScale = 59, LINKS_Name = "Seconds", } }
+		},
+		Transform5 = Transform {
+			Inputs = {
+				Input = Input {
+					SourceOp = "CountDown",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, -16.5 } },
+		},
+		InFG = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.02, },
+				WritePosition = Input { Value = 0.251, },
+				WriteLength = Input {
+					Value = 0.2,
+					Expression = "(TextTimerCD.Hrs/comp:GetPrefs(\"Comp.FrameFormat.Rate\"))+Offset",
+				},
+				Width = Input { Value = 0.4, },
+				Height = Input { Expression = "Width", },
+				Green = Input { Value = 0.666666666666667, },
+				Blue = Input { Value = 0, },
+				Offset = Input { Value = 0.118, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 110, 82.5 } },
+			UserControls = ordered() {
+				Offset = {
+					LINKS_Name = "Offset",
+					INP_Integer = false,
+					LINKID_DataType = "Number",
+					ICS_ControlPage = "Controls",
+					INPID_InputControl = "SliderControl",
+					INP_MinScale = 0,
+					INP_MaxScale = 1,
+					INP_Default = 0.0199999995529652,
+				}
+			}
+		},
+		InBG = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.02, },
+				Width = Input {
+					Value = 0.4,
+					Expression = "InFG.Width",
+				},
+				Height = Input {
+					Value = 0.4,
+					Expression = "Width",
+				},
+				Red = Input { Value = 0.145098039215686, },
+				Green = Input { Value = 0.168627450980392, },
+				Blue = Input { Value = 0.196078431372549, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 110, 115.5 } },
+		},
+		sTransform1 = sTransform {
+			Inputs = {
+				Input = Input {
+					SourceOp = "InFG",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 220, 82.5 } },
+		},
+		Transform1 = Transform {
+			Inputs = {
+				FlipHoriz = Input { Value = 1, },
+				Input = Input {
+					SourceOp = "sRender1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 440, 148.5 } },
+		},
+		Transform3 = Transform {
+			Inputs = {
+				Input = Input {
+					SourceOp = "CountUp",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 16.5 } },
+		},
+		sMerge3 = sMerge {
+			Inputs = {
+				Input1 = Input {
+					SourceOp = "sMerge2",
+					Source = "Output",
+				},
+				Input2 = Input {
+					SourceOp = "InBG",
+					Source = "Output",
+				},
+				Input3 = Input {
+					SourceOp = "sTransform1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 220, 148.5 } },
+		},
+		Transform4 = Transform {
+			Inputs = {
+				Center = Input { Value = { 0.5, 0.4 }, },
+				Input = Input {
+					SourceOp = "Text2",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 825, 181.5 } },
+		},
+		M1 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "Merge3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Transform4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 825, 214.5 } },
+			UserControls = ordered() {
+				MasterSec = {
+					LINKS_Name = "MasterSec",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Default = 0,
+					INP_Integer = true,
+					INP_MinScale = 0,
+					INP_MaxScale = 59,
+					INP_MinAllowed = 0,
+					INP_MaxAllowed = 59,
+					ICD_Center = 30,
+					IC_Steps = 1,
+				},
+				MasterMin = {
+					LINKS_Name = "MasterMin",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Default = 0,
+					INP_Integer = true,
+					INP_MinScale = 0,
+					INP_MaxScale = 59,
+					INP_MinAllowed = 0,
+					INP_MaxAllowed = 59,
+					ICD_Center = 30,
+					IC_Steps = 1,
+				},
+				MasterHrs = {
+					LINKS_Name = "MasterHrs",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Default = 0,
+					INP_Integer = true,
+					INP_MinScale = 0,
+					INP_MaxScale = 23,
+					INP_MinAllowed = 0,
+					INP_MaxAllowed = 23,
+					ICD_Center = 15,
+					IC_Steps = 1,
+				},
+				Options = {
+					LINKS_Name = "Options",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "ComboControl",
+					INP_Integer = false,
+					{ CCS_AddString = "Countdown" },
+					{ CCS_AddString = "Countup" },
+					{ CCS_AddString = "MilisecondsDown" },
+					CC_LabelPosition = "Horizontal",
+					ICD_Width = 1,
+				}
+			}
+		},
+		Text1 = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Name2 = Input { Value = "Outline", },
+				Enabled2 = Input { Value = 1, },
+				Name3 = Input { Value = "Shadow", },
+				Enabled3 = Input { Value = 1, },
+				Name4 = Input { Value = "BG", },
+				Enabled4 = Input { Value = 1, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "TODAY", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.0495, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, },
+				Red2 = Input { Value = 0, },
+				Softness2 = Input { Value = 1, },
+				Properties3 = Input { Value = 0, },
+				Opacity3 = Input { Value = 0.5, },
+				Level4 = Input { Value = 0, },
+				ExtendHorizontal4 = Input { Value = 0.1, },
+				Round4 = Input { Value = 0.425, },
+				Red4 = Input { Value = 1, },
+				Green4 = Input { Value = 0.666666666666667, },
+				Blue4 = Input { Value = 0, },
+				Softness4 = Input { Value = 1, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 148.5 } },
+		},
+		Text2 = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Value = "OUR BIGGEST UPDATE", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.045, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 825, 148.5 } },
+		},
+		Merge3 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Merge2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "S2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 715, 214.5 } },
+		},
+		sRender1 = sRender {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Input = Input {
+					SourceOp = "sMerge3",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 330, 148.5 } },
+		},
+		S1 = Dissolve {
+			Transitions = {
+				[0] = "DFTDissolve"
+			},
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "Transform3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Transform5",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 770, 16.5 } },
+		},
+		sMerge1 = sMerge {
+			Inputs = {
+				Input1 = Input {
+					SourceOp = "BGColor",
+					Source = "Output",
+				},
+				Input2 = Input {
+					SourceOp = "OuterBG",
+					Source = "Output",
+				},
+				Input3 = Input {
+					SourceOp = "sTransform1_2",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { -220, 148.5 } },
+		},
+		BGColor = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Height = Input { Expression = "Width", },
+				Red = Input { Value = 0, },
+				Green = Input { Value = 0, },
+				Blue = Input { Value = 0.129411764705882, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -330, 148.5 } },
+		},
+		MidBG = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.02, },
+				Width = Input {
+					Value = 0.45,
+					Expression = "MidFG.Width",
+				},
+				Height = Input {
+					Value = 0.45,
+					Expression = "Width",
+				},
+				Red = Input { Value = 0.145098039215686, },
+				Green = Input { Value = 0.168627450980392, },
+				Blue = Input { Value = 0.196078431372549, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -110, 115.5 } },
+		},
+		Canvas = Background {
+			NameSet = true,
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftAlpha = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 214.5 } },
+		},
+		Merge2 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Merge1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Transform2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 214.5 } },
+		},
+		Merge1 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "Canvas",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Transform1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 440, 214.5 } },
+		},
+		Transform2 = Transform {
+			Inputs = {
+				Center = Input { Value = { 0.5, 0.65 }, },
+				Input = Input {
+					SourceOp = "Text1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 181.5 } },
+		},
+		sMerge2 = sMerge {
+			Inputs = {
+				Input1 = Input {
+					SourceOp = "sMerge1",
+					Source = "Output",
+				},
+				Input2 = Input {
+					SourceOp = "MidBG",
+					Source = "Output",
+				},
+				Input3 = Input {
+					SourceOp = "sTransform1_1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 0, 148.5 } },
+		},
+		OuterBG = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.02, },
+				Width = Input { Expression = "OuterFG.Width", },
+				Height = Input { Expression = "Width", },
+				Red = Input { Value = 0.145098039215686, },
+				Green = Input { Value = 0.168627450980392, },
+				Blue = Input { Value = 0.196078431372549, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -330, 115.5 } },
+		}
+	},
+	ActiveTool = "MediaOut1"
+}
