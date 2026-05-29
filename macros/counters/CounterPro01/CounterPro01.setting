@@ -1,0 +1,657 @@
+{
+	Tools = ordered() {
+		OuterFG = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.019, },
+				WritePosition = Input { Value = 0.25, },
+				WriteLength = Input {
+					Value = 0.226745762711864,
+					Expression = "abs((CountDown.Secs/59)+Offset)",
+				},
+				Height = Input { Expression = "Width", },
+				Angle = Input {
+					SourceOp = "AnimCurves1",
+					Source = "Value",
+				},
+				Green = Input { Value = 0.6666666666667, },
+				Blue = Input { Value = 0, },
+				Offset = Input { Value = 0.142, }
+			},
+			ViewInfo = OperatorInfo { Pos = { -495, 148.5 } },
+			UserControls = ordered() { Offset = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0.0199999995529652, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Offset" } }
+		},
+		AnimCurves1 = LUTLookup {
+			CtrlWZoom = false,
+			Inputs = {
+				Source = Input { Value = FuID { "Duration" }, },
+				Curve = Input { Value = FuID { "Easing" }, },
+				EaseOut = Input { Value = FuID { "Elastic" }, },
+				Lookup = Input {
+					SourceOp = "AnimCurves1Lookup",
+					Source = "Value",
+				},
+				Scale = Input { Value = 90, },
+				Offset = Input { Value = -90, },
+				TimeScale = Input { Value = 6, },
+			},
+		},
+		AnimCurves1Lookup = LUTBezier {
+			KeyColorSplines = {
+				[0] = {
+					[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+					[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+				}
+			},
+			SplineColor = { Red = 255, Green = 255, Blue = 255 },
+		},
+		OuterXF = sTransform {
+			NameSet = true,
+			Inputs = {
+				Input = Input {
+					SourceOp = "OuterFG",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { -385, 148.5 } },
+		},
+		OuterBG = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.02, },
+				Width = Input { Expression = "OuterFG.Width", },
+				Height = Input { Expression = "Width", },
+				Red = Input { Value = 0.1450980392157, },
+				Green = Input { Value = 0.1686274509804, },
+				Blue = Input { Value = 0.1960784313725, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -495, 181.5 } },
+		},
+		MidBG = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.02, },
+				Width = Input {
+					Value = 0.45,
+					Expression = "MidFG.Width",
+				},
+				Height = Input {
+					Value = 0.45,
+					Expression = "Width",
+				},
+				Red = Input { Value = 0.1450980392157, },
+				Green = Input { Value = 0.1686274509804, },
+				Blue = Input { Value = 0.1960784313725, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -275, 181.5 } },
+		},
+		MidFG = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.019, },
+				WritePosition = Input { Value = 0.251, },
+				WriteLength = Input {
+					Value = 0.25,
+					Expression = "abs((CountDown.Mins/59)+Offset)",
+				},
+				Width = Input { Value = 0.45, },
+				Height = Input {
+					Value = 0.45,
+					Expression = "Width",
+				},
+				Angle = Input {
+					SourceOp = "AnimCurves2",
+					Source = "Value",
+				},
+				Green = Input { Value = 0.6666666666667, },
+				Blue = Input { Value = 0, },
+				Offset = Input { Value = 0.25, }
+			},
+			ViewInfo = OperatorInfo { Pos = { -275, 148.5 } },
+			UserControls = ordered() { Offset = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0.159999996423721, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Offset" } }
+		},
+		AnimCurves2 = LUTLookup {
+			CtrlWZoom = false,
+			Inputs = {
+				Source = Input { Value = FuID { "Duration" }, },
+				Curve = Input { Value = FuID { "Easing" }, },
+				EaseOut = Input { Value = FuID { "Elastic" }, },
+				Lookup = Input {
+					SourceOp = "AnimCurves2Lookup",
+					Source = "Value",
+				},
+				Scale = Input { Value = 100, },
+				Offset = Input { Value = -100, },
+				TimeScale = Input { Value = 6, },
+				TimeOffset = Input { Value = 0.01, },
+			},
+		},
+		AnimCurves2Lookup = LUTBezier {
+			KeyColorSplines = {
+				[0] = {
+					[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+					[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+				}
+			},
+			SplineColor = { Red = 255, Green = 255, Blue = 255 },
+			CtrlWZoom = false,
+		},
+		MidXF = sTransform {
+			NameSet = true,
+			Inputs = {
+				Input = Input {
+					SourceOp = "MidFG",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { -165, 148.5 } },
+		},
+		sM1 = sMerge {
+			NameSet = true,
+			Inputs = {
+				Input1 = Input {
+					SourceOp = "BGColor",
+					Source = "Output",
+				},
+				Input2 = Input {
+					SourceOp = "OuterBG",
+					Source = "Output",
+				},
+				Input3 = Input {
+					SourceOp = "OuterXF",
+					Source = "Output",
+				},
+				Input5 = Input {
+					SourceOp = "Reveal1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { -385, 214.5 } },
+		},
+		sM2 = sMerge {
+			NameSet = true,
+			Inputs = {
+				Input1 = Input {
+					SourceOp = "sM1",
+					Source = "Output",
+				},
+				Input2 = Input {
+					SourceOp = "MidBG",
+					Source = "Output",
+				},
+				Input3 = Input {
+					SourceOp = "MidXF",
+					Source = "Output",
+				},
+				Input5 = Input {
+					SourceOp = "Reveal2",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { -165, 214.5 } },
+		},
+		BGColor = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Height = Input { Expression = "Width", },
+				Red = Input { Value = 0, },
+				Green = Input { Value = 0, },
+				Blue = Input { Value = 0.1294117647059, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -495, 214.5 } },
+		},
+		InFG = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.019, },
+				WritePosition = Input { Value = 0.251, },
+				WriteLength = Input {
+					Value = 0.3,
+					Expression = "abs((CountDown.Hrs/24)+Offset)",
+				},
+				Width = Input { Value = 0.4, },
+				Height = Input {
+					Value = 0.4,
+					Expression = "Width",
+				},
+				Angle = Input {
+					SourceOp = "AnimCurves3",
+					Source = "Value",
+				},
+				Green = Input { Value = 0.6666666666667, },
+				Blue = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -55, 148.5 } },
+			UserControls = ordered() { Offset = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0.3, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Offset" } }
+		},
+		AnimCurves3 = LUTLookup {
+			CtrlWZoom = false,
+			Inputs = {
+				Source = Input { Value = FuID { "Duration" }, },
+				Curve = Input { Value = FuID { "Easing" }, },
+				EaseOut = Input { Value = FuID { "Elastic" }, },
+				Lookup = Input {
+					SourceOp = "AnimCurves3Lookup",
+					Source = "Value",
+				},
+				Scale = Input { Value = 150, },
+				Offset = Input { Value = -150, },
+				TimeScale = Input { Value = 6, },
+				TimeOffset = Input { Value = 0.02, },
+			},
+		},
+		AnimCurves3Lookup = LUTBezier {
+			KeyColorSplines = {
+				[0] = {
+					[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+					[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+				}
+			},
+			SplineColor = { Red = 255, Green = 255, Blue = 255 },
+			CtrlWZoom = false,
+		},
+		InBG = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.02, },
+				Width = Input {
+					Value = 0.4,
+					Expression = "InFG.Width",
+				},
+				Height = Input {
+					Value = 0.4,
+					Expression = "Width",
+				},
+				Red = Input { Value = 0.1450980392157, },
+				Green = Input { Value = 0.1686274509804, },
+				Blue = Input { Value = 0.1960784313725, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -55, 181.5 } },
+		},
+		Reveal3 = sEllipse {
+			CtrlWZoom = false,
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.02, },
+				CapStyle = Input { Value = 0, },
+				WritePosition = Input { Value = 0.744, },
+				WriteLength = Input {
+					Value = 0.49,
+					Expression = "iif(time > FCount,0,0.49)",
+				},
+				Width = Input {
+					Value = 0.4,
+					Expression = "InFG.Width",
+				},
+				Height = Input {
+					Value = 0.4,
+					Expression = "Width",
+				},
+				Red = Input { Value = 0.145098039215686, },
+				Green = Input { Value = 0.168627450980392, },
+				Blue = Input { Value = 0.196078431372549, },
+				Offset = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -55, 247.5 } },
+			UserControls = ordered() { Offset = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0.0199999995529652, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Offset" }, FCount = {
+					LINKS_Name = "FCount",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Default = 5,
+					INP_Integer = true,
+				} }
+		},
+		Reveal2 = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.02, },
+				CapStyle = Input { Value = 0, },
+				WritePosition = Input { Value = 0.769, },
+				WriteLength = Input {
+					Value = 0.49,
+					Expression = "iif(time > FCount,0,0.49)",
+				},
+				Width = Input {
+					Value = 0.45,
+					Expression = "MidFG.Width",
+				},
+				Height = Input {
+					Value = 0.45,
+					Expression = "Width",
+				},
+				Red = Input { Value = 0.145098039215686, },
+				Green = Input { Value = 0.168627450980392, },
+				Blue = Input { Value = 0.196078431372549, },
+				Offset = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -275, 247.5 } },
+			UserControls = ordered() { Offset = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0.0199999995529652, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Offset" }, FCount = {
+					LINKS_Name = "FCount",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Default = 5,
+					INP_Integer = true,
+				} }
+		},
+		Reveal1 = sEllipse {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.02, },
+				CapStyle = Input { Value = 0, },
+				WritePosition = Input { Value = 0.764, },
+				WriteLength = Input {
+					Value = 0.5,
+					Expression = "iif(time > FCount,0,0.50)",
+				},
+				Width = Input { Expression = "OuterFG.Width", },
+				Height = Input { Expression = "Width", },
+				Red = Input { Value = 0.145098039215686, },
+				Green = Input { Value = 0.168627450980392, },
+				Blue = Input { Value = 0.196078431372549, },
+				Offset = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -495, 247.5 } },
+			UserControls = ordered() { Offset = { INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0.0199999995529652, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICS_ControlPage = "Controls", LINKS_Name = "Offset" }, FCount = {
+					LINKS_Name = "FCount",
+					LINKID_DataType = "Number",
+					INPID_InputControl = "SliderControl",
+					INP_Default = 5,
+					INP_Integer = true,
+				} }
+		},
+		sM3 = sMerge {
+			NameSet = true,
+			Inputs = {
+				Input1 = Input {
+					SourceOp = "sM2",
+					Source = "Output",
+				},
+				Input2 = Input {
+					SourceOp = "InBG",
+					Source = "Output",
+				},
+				Input3 = Input {
+					SourceOp = "InXF",
+					Source = "Output",
+				},
+				Input5 = Input {
+					SourceOp = "Reveal3",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 214.5 } },
+		},
+		InXF = sTransform {
+			NameSet = true,
+			Inputs = {
+				Input = Input {
+					SourceOp = "InFG",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 148.5 } },
+		},
+		sR1 = sRender {
+			NameSet = true,
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				Input = Input {
+					SourceOp = "sM3",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 214.5 } },
+		},
+		Canvas = Background {
+			NameSet = true,
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftAlpha = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 247.5 } },
+		},
+		XF1 = Transform {
+			NameSet = true,
+			Inputs = {
+				FlipHoriz = Input { Value = 1, },
+				Input = Input {
+					SourceOp = "sR1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 385, 214.5 } },
+		},
+		M2 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "Canvas",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "XF1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 385, 247.5 } },
+		},
+		Text1 = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Name2 = Input { Value = "Outline", },
+				Enabled2 = Input { Value = 1, },
+				Name3 = Input { Value = "Shadow", },
+				Enabled3 = Input { Value = 1, },
+				Name4 = Input { Value = "BG", },
+				Enabled4 = Input { Value = 1, },
+				Properties1 = Input { Value = 0, },
+				StyledText = Input { Value = "TODAY", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.0495, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, },
+				Green2 = Input { Value = 1, },
+				Blue2 = Input { Value = 1, },
+				Properties3 = Input { Value = 0, },
+				Opacity3 = Input { Value = 0.5, },
+				Properties4 = Input { Value = 0, },
+				Level4 = Input { Value = 0, },
+				ExtendHorizontal4 = Input { Value = 0.1, },
+				Round4 = Input { Value = 0.425, },
+				Red4 = Input { Value = 1, },
+				Green4 = Input { Value = 0.6666666666667, },
+				Blue4 = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, 181.5 } },
+			UserControls = ordered() { StyledText = { TEC_ReadOnly = false, ICS_ControlPage = "Controls", TEC_Lines = 2, LINKS_Name = "Upper Text", ICD_Width = 1, IC_NoLabel = true, INP_External = false, LINKID_DataType = "Text", INPS_DefaultText = "PlaceHolder", INP_Passive = false, INPID_InputControl = "TextEditControl", TEC_Wrap = false, } }
+		},
+		M3 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "M2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "XF5",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, 247.5 } },
+		},
+		XF5 = Transform {
+			NameSet = true,
+			Inputs = {
+				Center = Input { Value = { 0.5, 0.65 }, },
+				Input = Input {
+					SourceOp = "Text1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, 214.5 } },
+		},
+		CountDown = TextPlus {
+			NameSet = true,
+			CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Timers\\" } } },
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Expression = "Preffix.Value .. iif(TimeFormat == 0, H_M_S.Value, iif(TimeFormat == 1, H_M.Value, iif(TimeFormat == 2, M_S.Value, iif(TimeFormat == 3, S.Value, 'error')))) .. Suffix.Value", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.1745, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, },
+				Hrs = Input { Expression = "(floor(((comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\")+1)/60/60+Hrsoffset)%24)", },
+				Mins = Input { Expression = "(floor(((comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\")+1)/60)+Minsoffset)%60", },
+				Secs = Input {
+					Value = 5,
+					Expression = "(ceil(((comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\")+Zerooffset))+Secsoffset)%60",
+				},
+				H_M_S = Input {
+					Value = "00:00:05",
+					Expression = "string.format(\"%.02d\" ,Hrs) ..\":\" .. string.format(\"%.02d\" ,Mins) .. \":\".. string.format(\"%.02d\" ,Secs) ",
+				},
+				H_M = Input {
+					Value = "00:00",
+					Expression = "string.format(\"%.02d\" ,Hrs) ..\":\" .. string.format(\"%.02d\" ,Mins)",
+				},
+				M_S = Input {
+					Value = "00:05",
+					Expression = "string.format(\"%.02d\" ,Mins) .. \":\".. string.format(\"%.02d\" ,Secs) ",
+				},
+				S = Input {
+					Value = "05",
+					Expression = "string.format(\"%.02d\" ,Secs) ",
+				},
+				TimeFormat = Input { Value = 2, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 181.5 } },
+			UserControls = ordered() { Hrs = { LINKS_Name = "Hrs", INP_Integer = false, LINKID_DataType = "Number", INPID_InputControl = "SliderControl", }, Hrsoffset = { INP_MaxAllowed = 1000000, INP_Integer = true, INP_MinAllowed = -1000000, LINKID_DataType = "Number", INPID_InputControl = "SliderControl", INP_MinScale = 0, INP_MaxScale = 23, LINKS_Name = "Hrs offset", }, Mins = { LINKS_Name = "Mins", INP_Integer = false, LINKID_DataType = "Number", INPID_InputControl = "SliderControl", }, Minsoffset = { INP_Integer = true, LINKS_Name = "Mins offset", INPID_InputControl = "SliderControl", INP_MinScale = 0, LINKID_DataType = "Number", INP_MaxScale = 59, INP_Default = 0, }, Secs = { LINKS_Name = "Secs", INP_Integer = false, LINKID_DataType = "Number", INPID_InputControl = "SliderControl", }, Secsoffset = { INP_Integer = true, LINKS_Name = "Secs offset", INPID_InputControl = "SliderControl", INP_MinScale = 0, LINKID_DataType = "Number", INP_MaxScale = 59, INP_Default = 0, }, H_M_S = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "H:M:S", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, H_M = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "H:M", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, M_S = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "M:S", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, S = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "S", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, TimeFormat = { { CCS_AddString = "H:M:S" }, { CCS_AddString = "H:M" }, { CCS_AddString = "M:S" }, { CCS_AddString = "S" }, ICD_Width = 1, INP_Integer = false, LINKID_DataType = "Number", CC_LabelPosition = "Horizontal", INPID_InputControl = "ComboControl", LINKS_Name = "TimeFormat", }, Preffix = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "Preffix", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, Suffix = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "Suffix", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, Zerooffset = { INP_MaxAllowed = 1000000, INP_Integer = true, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICD_Center = 0.5, LINKS_Name = "Zero offset", } }
+		},
+		M4 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "M3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "CountDown",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 247.5 } },
+		},
+		Text2 = TextPlus {
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Name2 = Input { Value = "Outline", },
+				Enabled2 = Input { Value = 1, },
+				Name3 = Input { Value = "Shadow", },
+				Enabled3 = Input { Value = 1, },
+				Name4 = Input { Value = "BG", },
+				Enabled4 = Input { Value = 1, },
+				Properties1 = Input { Value = 0, },
+				StyledText = Input { Value = "OUR BIGGEST UPDATE", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.045, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, },
+				Green2 = Input { Value = 1, },
+				Blue2 = Input { Value = 1, },
+				Softness2 = Input { Value = 1, },
+				Softness3 = Input { Value = 1, },
+				Blue4 = Input { Value = 0.1294117647059, },
+				Softness4 = Input { Value = 1, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 715, 181.5 } },
+			UserControls = ordered() { StyledText = { TEC_ReadOnly = false, ICS_ControlPage = "Controls", TEC_Lines = 2, LINKS_Name = "Upper Text", ICD_Width = 1, IC_NoLabel = true, INP_External = false, LINKID_DataType = "Text", INPS_DefaultText = "PlaceHolder", INP_Passive = false, INPID_InputControl = "TextEditControl", TEC_Wrap = false, } }
+		},
+		XF6 = Transform {
+			NameSet = true,
+			Inputs = {
+				Center = Input { Value = { 0.5, 0.4 }, },
+				Input = Input {
+					SourceOp = "Text2",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 715, 214.5 } },
+		},
+		M1 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "M4",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "XF6",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+				LabelS03 = Input { Value = 1, },
+				LabelS04 = Input { Value = 1, },
+				Label04H = Input { Expression = "iif(BA == 1,1,0)", },
+				Label05H = Input { Expression = "iif(BA == 1,1,0)", },
+				Label06H = Input { Expression = "iif(BA == 1,1,0)", },
+				Label01H = Input { Expression = "iif(BA == 1,1,0)", },
+				Label02H = Input { Expression = "iif(BA == 1,1,0)", },
+				Label03H = Input { Expression = "iif(BA == 1,1,0)", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 715, 247.5 } },
+			UserControls = ordered() { MasterSec = { INP_MaxAllowed = 59, INP_Integer = true, INPID_InputControl = "SliderControl", IC_Steps = 1, INP_MaxScale = 59, INP_Default = 0, INP_MinScale = 0, INP_MinAllowed = 0, LINKID_DataType = "Number", ICD_Center = 30, LINKS_Name = "MasterSec", }, MasterMin = { INP_MaxAllowed = 59, INP_Integer = true, INPID_InputControl = "SliderControl", IC_Steps = 1, INP_MaxScale = 59, INP_Default = 0, INP_MinScale = 0, INP_MinAllowed = 0, LINKID_DataType = "Number", ICD_Center = 30, LINKS_Name = "MasterMin", }, MasterHrs = { INP_MaxAllowed = 24, INP_Integer = true, INPID_InputControl = "SliderControl", IC_Steps = 1, INP_MaxScale = 24, INP_Default = 0, INP_MinScale = 0, INP_MinAllowed = 0, LINKID_DataType = "Number", ICD_Center = 15, LINKS_Name = "MasterHrs", }, Options = { { CCS_AddString = "Countdown" }, { CCS_AddString = "Countup" }, INP_MaxAllowed = 1000000, INP_Integer = false, INPID_InputControl = "ComboControl", CC_LabelPosition = "Horizontal", INP_MaxScale = 1, IC_NoLabel = true, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", INP_External = false, INP_Passive = true, ICD_Width = 1, LINKS_Name = "Counter Type Selection", }, BA = { { MBTNCS_ToolTip = "Basic Controls", MBTNC_AddButton = "Basic" }, { MBTNCS_ToolTip = "Advanced Controls", MBTNC_AddButton = "Advanced" }, INP_Integer = false, INPID_InputControl = "MultiButtonControl", MBTNC_ShowBasicButton = true, IC_NoLabel = true, MBTNC_StretchToFit = true, INP_External = false, LINKID_DataType = "Number", MBTNC_ShowName = true, INP_Passive = true, MBTNC_ShowToolTip = true, LINKS_Name = "BA", }, Style01 = { IC_NoLabel = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 1, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "<h4 style=\"font-size: 16px; color:lightblue; font-style:italic; text-align:left;\">Upper Text</h4>", }, Style02 = { IC_NoLabel = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 1, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "<h4 style=\"font-size: 12px; color:lightblue; font-style:italic; text-align:left;\">Lower Text</h4>", }, LabelS03 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 3, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Timer Offsets", }, Style03 = { IC_NoLabel = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 3, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "<h4 style=\"font-size: 12px; color:lightblue; font-style:italic; text-align:left;\">Timer Offsets</h4>", }, LabelS04 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 3, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Bar Offsets", }, Style04 = { IC_NoLabel = true, INP_Integer = false, INP_External = false, LINKID_DataType = "Number", LBLC_NumInputs = 3, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "<h4 style=\"font-size: 12px; color:lightblue; font-style:italic; text-align:left;\">Bar Offsets</h4>", }, Label01 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 5, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Seconds Bar Color", }, Label04H = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 6, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, IC_Visible = false, LINKS_Name = "", }, Label02 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 5, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Seconds BG Color", }, Label05H = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 6, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, IC_Visible = false, LINKS_Name = "", }, Label03 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 5, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Minutes Bar Color", }, Label06H = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 6, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, IC_Visible = false, LINKS_Name = "", }, Label04 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 5, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Minutes BG Color", }, Label05 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 5, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Hours Bar Color", }, Label06 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 5, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Hours BG Color", }, Label07 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 4, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Background Color", }, Label08 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 3, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Global Size & Position", }, Label01H = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 4, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, IC_Visible = false, LINKS_Name = "", }, Label02H = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 3, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, IC_Visible = false, LINKS_Name = "", }, Label03H = { INP_Integer = false, LBLC_DropDownButton = true, INPID_InputControl = "LabelControl", LBLC_NumInputs = 3, INP_External = false, LINKID_DataType = "Number", INP_Passive = true, IC_Visible = false, LINKS_Name = "", }, ShadingSize = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 8, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Size", }, ShadingShear = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 8, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Shear", }, ShadingAngle = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 9, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Rotation", }, ShadingPosition = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 20, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Position", }, ShadingSoftness = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 20, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Softness", }, ShadingProperties = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 108, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Properties", }, ShadingSize2 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 8, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Size", }, ShadingShear2 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 8, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Shear", }, ShadingAngle2 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 9, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Rotation", }, ShadingPosition2 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 20, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Position", }, ShadingSoftness2 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 20, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Sofness", }, ShadingProperties2 = { INP_External = false, INP_Integer = false, LBLC_DropDownButton = true, LINKID_DataType = "Number", LBLC_NumInputs = 108, INP_Passive = true, INPID_InputControl = "LabelControl", LINKS_Name = "Properties", } }
+		},
+		Position = Transform {
+			NameSet = true,
+			Inputs = {
+				Input = Input {
+					SourceOp = "M1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 825, 247.5 } },
+		}
+	}
+}
