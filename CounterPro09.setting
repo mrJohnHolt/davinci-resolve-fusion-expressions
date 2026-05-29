@@ -1,0 +1,398 @@
+{
+	Tools = ordered() {
+		Ellipse2 = EllipseMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Width = Input { Value = 0.45, },
+				Height = Input {
+					Value = 0.45,
+					Expression = "Width",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 550, 49.5 } },
+		},
+		DM = EllipseMask {
+			NameSet = true,
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				BorderWidth = Input { Value = 0.015, },
+				Solid = Input { Value = 0, },
+				WriteLength = Input { Value = 0, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Height = Input { Expression = "Width", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 660, 16.5 } },
+		},
+		DotColor = Background {
+			NameSet = true,
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 1, },
+				TopLeftGreen = Input { Value = 1, },
+				TopLeftBlue = Input { Value = 1, },
+				EffectMask = Input {
+					SourceOp = "DM",
+					Source = "Mask",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 660, 49.5 } },
+		},
+		BGSM = EllipseMask {
+			NameSet = true,
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				BorderWidth = Input { Value = 0.0076, },
+				Solid = Input { Value = 0, },
+				CapStyle = Input { Value = 2, },
+				WriteLength = Input { Value = 0, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Width = Input { Value = 0.4, },
+				Height = Input {
+					Value = 0.4,
+					Expression = "Width",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 770, 16.5 } },
+		},
+		BGSQColor = Background {
+			NameSet = true,
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 1, },
+				TopLeftGreen = Input { Value = 1, },
+				TopLeftBlue = Input { Value = 1, },
+				EffectMask = Input {
+					SourceOp = "BGSM",
+					Source = "Mask",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 770, 49.5 } },
+		},
+		FGSQColor = Background {
+			NameSet = true,
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "FGSM",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 1, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 880, 49.5 } },
+		},
+		FGSM = EllipseMask {
+			NameSet = true,
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				BorderWidth = Input { Value = 0.0076, },
+				Solid = Input { Value = 0, },
+				CapStyle = Input { Value = 2, },
+				WriteLength = Input { Value = 0, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Width = Input { Value = 0.4, },
+				Height = Input {
+					Value = 0.4,
+					Expression = "Width",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 880, 16.5 } },
+		},
+		D3 = Fuse.Duplicate {
+			NameSet = true,
+			Inputs = {
+				Copies = Input { Value = 36, },
+				Angle = Input {
+					Value = 10,
+					Expression = "360/Copies",
+				},
+				Background = Input {
+					SourceOp = "FGSQColor",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 880, 82.5 } },
+		},
+		D2 = Fuse.Duplicate {
+			NameSet = true,
+			Inputs = {
+				Copies = Input { Value = 36, },
+				Angle = Input {
+					Value = 10,
+					Expression = "360/Copies",
+				},
+				Background = Input {
+					SourceOp = "BGSQColor",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 770, 82.5 } },
+		},
+		BGColor = Background {
+			NameSet = true,
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftBlue = Input { Value = 0.129411764705882, },
+				EffectMask = Input {
+					SourceOp = "Ellipse2",
+					Source = "Mask",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 550, 82.5 } },
+		},
+		D1 = Fuse.Duplicate {
+			NameSet = true,
+			Inputs = {
+				Copies = Input { Value = 8, },
+				Angle = Input {
+					Value = 45,
+					Expression = "360/Copies",
+				},
+				Background = Input {
+					SourceOp = "DotColor",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 660, 82.5 } },
+		},
+		CountDown = TextPlus {
+			NameSet = true,
+			CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Timers\\" } }, },
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Name2 = Input { Value = "Outline", },
+				Enabled2 = Input { Value = 1, },
+				Name3 = Input { Value = "Shadow", },
+				Enabled3 = Input { Value = 1, },
+				Name4 = Input { Value = "BG", },
+				Enabled4 = Input { Value = 1, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Expression = "Preffix.Value .. iif(TimeFormat == 0, H_M_S.Value, iif(TimeFormat == 1, H_M.Value, iif(TimeFormat == 2, M_S.Value, iif(TimeFormat == 3, S.Value, 'error')))) .. Suffix.Value", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.1811, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, },
+				Hrs = Input { Expression = "(floor(((comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\")+1)/60/60+Hrsoffset)%24)", },
+				Mins = Input { Expression = "(floor(((comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\")+1)/60)+Minsoffset)%60", },
+				Secs = Input {
+					Value = 5,
+					Expression = "(ceil(((comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\")+Zerooffset))+Secsoffset)%60",
+				},
+				H_M_S = Input {
+					Value = "00:00:05",
+					Expression = "string.format(\"%.02d\" ,Hrs) ..\":\" .. string.format(\"%.02d\" ,Mins) .. \":\".. string.format(\"%.02d\" ,Secs) ",
+				},
+				H_M = Input {
+					Value = "00:00",
+					Expression = "string.format(\"%.02d\" ,Hrs) ..\":\" .. string.format(\"%.02d\" ,Mins)",
+				},
+				M_S = Input {
+					Value = "00:05",
+					Expression = "string.format(\"%.02d\" ,Mins) .. \":\".. string.format(\"%.02d\" ,Secs) ",
+				},
+				S = Input {
+					Value = "05",
+					Expression = "string.format(\"%.02d\" ,Secs) ",
+				},
+				TimeFormat = Input { Value = 2, },
+				Properties2 = Input { Value = 0, },
+				Thickness2 = Input { Value = 0, },
+				Green2 = Input { Value = 1, },
+				Blue2 = Input { Value = 1, },
+				Properties3 = Input { Value = 0, },
+				Opacity3 = Input { Value = 0, },
+				Properties4 = Input { Value = 0, },
+				Level4 = Input { Value = 0, },
+				Blue4 = Input { Value = 0, },
+				Alpha4 = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 990, 82.5 } },
+			UserControls = ordered() { Hrs = { LINKS_Name = "Hrs", INP_Integer = false, LINKID_DataType = "Number", INPID_InputControl = "SliderControl", }, Hrsoffset = { INP_MaxAllowed = 1000000, INP_Integer = true, INP_MinAllowed = -1000000, LINKID_DataType = "Number", INPID_InputControl = "SliderControl", INP_MinScale = 0, INP_MaxScale = 23, LINKS_Name = "Hrs offset", }, Mins = { LINKS_Name = "Mins", INP_Integer = false, LINKID_DataType = "Number", INPID_InputControl = "SliderControl", }, Minsoffset = { INP_Integer = true, LINKS_Name = "Mins offset", INPID_InputControl = "SliderControl", INP_MinScale = 0, LINKID_DataType = "Number", INP_MaxScale = 59, INP_Default = 0, }, Secs = { LINKS_Name = "Secs", INP_Integer = false, LINKID_DataType = "Number", INPID_InputControl = "SliderControl", }, Secsoffset = { INP_Integer = true, LINKS_Name = "Secs offset", INPID_InputControl = "SliderControl", INP_MinScale = 0, LINKID_DataType = "Number", INP_MaxScale = 59, INP_Default = 0, }, H_M_S = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "H:M:S", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, H_M = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "H:M", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, M_S = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "M:S", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, S = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "S", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, TimeFormat = { { CCS_AddString = "H:M:S" }, { CCS_AddString = "H:M" }, { CCS_AddString = "M:S" }, { CCS_AddString = "S" }, ICD_Width = 1, INP_Integer = false, LINKID_DataType = "Number", CC_LabelPosition = "Horizontal", INPID_InputControl = "ComboControl", LINKS_Name = "TimeFormat", }, Preffix = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "Preffix", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, Suffix = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "Suffix", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, Zerooffset = { INP_MaxAllowed = 1000000, INP_Integer = true, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICD_Center = 0.5, LINKS_Name = "Zero offset", } }
+		},
+		M5 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "M4",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "D3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+				EffectMask = Input {
+					SourceOp = "XF1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 880, 115.5 } },
+		},
+		M1 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "M5",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "CountDown",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 990, 115.5 } },
+		},
+		M4 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "M3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "D2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 770, 115.5 } },
+		},
+		M3 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "M2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "D1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 660, 115.5 } },
+		},
+		M2 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "Canvas",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "BGColor",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 550, 115.5 } },
+		},
+		Canvas = Background {
+			NameSet = true,
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftAlpha = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 440, 115.5 } },
+		},
+		Shadow1 = Shadow {
+			Inputs = {
+				Input = Input {
+					SourceOp = "M1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 1100, 115.5 } },
+		},
+		XF1 = Transform {
+			CtrlWZoom = false,
+			NameSet = true,
+			Inputs = {
+				FlipHoriz = Input { Value = 1, },
+				Input = Input {
+					SourceOp = "AnimMask",
+					Source = "Mask",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 880, 148.5 } },
+		},
+		Position = Transform {
+			NameSet = true,
+			Inputs = {
+				Input = Input {
+					SourceOp = "Shadow1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 1210, 115.5 } },
+		},
+		AnimMask = EllipseMask {
+			NameSet = true,
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				BorderWidth = Input { Value = 0.015, },
+				Solid = Input { Value = 0, },
+				WritePosition = Input { Value = 0.276, },
+				WriteLength = Input {
+					Value = 0.832214765100671,
+					Expression = "abs(1-time/comp.RenderEnd)",
+				},
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Width = Input { Value = 0.4, },
+				Height = Input {
+					Value = 0.4,
+					Expression = "Width",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 880, 181.5 } },
+		}
+	}
+}
