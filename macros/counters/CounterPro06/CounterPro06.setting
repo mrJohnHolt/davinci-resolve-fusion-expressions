@@ -1,0 +1,332 @@
+{
+	Tools = ordered() {
+		Ellipse2 = EllipseMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				BorderWidth = Input { Value = 0.015, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 550, 16.5 } },
+		},
+		BGColor = Background {
+			NameSet = true,
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftBlue = Input { Value = 0.129411764705882, },
+				EffectMask = Input {
+					SourceOp = "Ellipse2",
+					Source = "Mask",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 550, 49.5 } },
+		},
+		Trails1 = Trails {
+			Inputs = {
+				GainRed = Input { Value = 0.474, },
+				Rotate = Input { Value = -8.51, },
+				Input = Input {
+					SourceOp = "B1Color",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 715, 49.5 } },
+		},
+		B1Color = Background {
+			NameSet = true,
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "Ellipse1",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 0.333333333333333, },
+				TopLeftGreen = Input { Value = 0.333333333333333, },
+				TopLeftBlue = Input { Value = 1, },
+				GradientType = Input { Value = FuID { "Radial" }, },
+				Start = Input { Value = { 0.512, 0.5 }, },
+				Gradient = Input {
+					Value = Gradient {
+						Colors = {
+							[0] = { 0.996078431372549, 0.866666666666667, 0.301960784313725, 1 },
+							[1] = { 0, 0, 0, 1 }
+						}
+					},
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 715, 16.5 } },
+		},
+		Ellipse1 = EllipseMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				BorderWidth = Input {
+					Value = 0.0178241472012287,
+					Expression = "abs(sin(time*0.05)*0.020)",
+				},
+				Solid = Input { Value = 0, },
+				WritePosition = Input {
+					SourceOp = "AnimCurves1",
+					Source = "Value",
+				},
+				WriteLength = Input { Value = 0.25, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 715, -16.5 } },
+		},
+		AnimCurves1 = LUTLookup {
+			CtrlWZoom = false,
+			Inputs = {
+				Lookup = Input {
+					SourceOp = "AnimCurves1Lookup",
+					Source = "Value",
+				},
+			},
+		},
+		AnimCurves1Lookup = LUTBezier {
+			KeyColorSplines = {
+				[0] = {
+					[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+					[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+				}
+			},
+			SplineColor = { Red = 255, Green = 255, Blue = 255 },
+		},
+		M3 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "M2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Trails1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 715, 82.5 } },
+		},
+		M2 = Merge {
+			CtrlWZoom = false,
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "Canvas",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "BGColor",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 550, 82.5 } },
+		},
+		Canvas = Background {
+			NameSet = true,
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftAlpha = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 440, 82.5 } },
+		},
+		M4 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "M3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Trails2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 825, 82.5 } },
+		},
+		Trails2 = Trails {
+			NameSet = true,
+			Inputs = {
+				NumberOfPrerollFrames = Input { Value = 2, },
+				GainRed = Input { Value = 0.474, },
+				Rotate = Input { Value = -8.51, },
+				Input = Input {
+					SourceOp = "B2Color",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 825, 49.5 } },
+		},
+		B2Color = Background {
+			NameSet = true,
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "Ellipse1_1",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 1, },
+				TopLeftBlue = Input { Value = 0.498039215686275, },
+				GradientType = Input { Value = FuID { "Radial" }, },
+				Start = Input { Value = { 0.512, 0.5 }, },
+				Gradient = Input {
+					Value = Gradient {
+						Colors = {
+							[0] = { 0.996078431372549, 0.866666666666667, 0.301960784313725, 1 },
+							[1] = { 0, 0, 0, 1 }
+						}
+					},
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 825, 16.5 } },
+		},
+		Ellipse1_1 = EllipseMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				BorderWidth = Input {
+					Value = 0.0199232921767168,
+					Expression = "abs(sin(time*0.05)*0.020)",
+				},
+				Solid = Input { Value = 0, },
+				WritePosition = Input {
+					SourceOp = "AnimCurves1_1",
+					Source = "Value",
+				},
+				WriteLength = Input { Value = 0.25, },
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 1080, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Angle = Input { Value = 193, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 825, -16.5 } },
+		},
+		AnimCurves1_1 = LUTLookup {
+			CtrlWZoom = false,
+			Inputs = {
+				Lookup = Input {
+					SourceOp = "AnimCurves1Lookup_1",
+					Source = "Value",
+				},
+			},
+		},
+		AnimCurves1Lookup_1 = LUTBezier {
+			KeyColorSplines = {
+				[0] = {
+					[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+					[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+				}
+			},
+			SplineColor = { Red = 255, Green = 255, Blue = 255 },
+		},
+		M1 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "M4",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "CountDown",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 935, 82.5 } },
+		},
+		CountDown = TextPlus {
+			NameSet = true,
+			CustomData = { Path = { Map = { ["Setting:"] = "Macros:\\Timers\\" } }, },
+			Inputs = {
+				GlobalOut = Input { Value = 149, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 1080, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				LayoutRotation = Input { Value = 1, },
+				TransformRotation = Input { Value = 1, },
+				Name2 = Input { Value = "Outline", },
+				Enabled2 = Input { Value = 1, },
+				Name3 = Input { Value = "Shadow", },
+				Enabled3 = Input { Value = 1, },
+				Name4 = Input { Value = "BG", },
+				Enabled4 = Input { Value = 1, },
+				Softness1 = Input { Value = 1, },
+				StyledText = Input { Expression = "Preffix.Value .. iif(TimeFormat == 0, H_M_S.Value, iif(TimeFormat == 1, H_M.Value, iif(TimeFormat == 2, M_S.Value, iif(TimeFormat == 3, S.Value, 'error')))) .. Suffix.Value", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.4013, },
+				VerticalJustificationNew = Input { Value = 3, },
+				HorizontalJustificationNew = Input { Value = 3, },
+				Hrs = Input { Expression = "(floor(((comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\")+1)/60/60+Hrsoffset)%24)", },
+				Mins = Input { Expression = "(floor(((comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\")+1)/60)+Minsoffset)%60", },
+				Secs = Input {
+					Value = 4,
+					Expression = "(ceil(((comp.RenderEnd-time)/comp:GetPrefs(\"Comp.FrameFormat.Rate\")+Zerooffset))+Secsoffset)%60",
+				},
+				H_M_S = Input {
+					Value = "00:00:04",
+					Expression = "string.format(\"%.02d\" ,Hrs) ..\":\" .. string.format(\"%.02d\" ,Mins) .. \":\".. string.format(\"%.02d\" ,Secs) ",
+				},
+				H_M = Input {
+					Value = "00:00",
+					Expression = "string.format(\"%.02d\" ,Hrs) ..\":\" .. string.format(\"%.02d\" ,Mins)",
+				},
+				M_S = Input {
+					Value = "00:04",
+					Expression = "string.format(\"%.02d\" ,Mins) .. \":\".. string.format(\"%.02d\" ,Secs) ",
+				},
+				S = Input {
+					Value = "04",
+					Expression = "string.format(\"%.02d\" ,Secs) ",
+				},
+				TimeFormat = Input { Value = 3, },
+				Properties2 = Input { Value = 0, },
+				Thickness2 = Input { Value = 0, },
+				Green2 = Input { Value = 1, },
+				Blue2 = Input { Value = 1, },
+				Softness3 = Input { Value = 1, },
+				Properties4 = Input { Value = 0, },
+				Blue4 = Input { Value = 0, },
+				Alpha4 = Input { Value = 0, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 935, 16.5 } },
+			UserControls = ordered() { Hrs = { LINKS_Name = "Hrs", INP_Integer = false, LINKID_DataType = "Number", INPID_InputControl = "SliderControl", }, Hrsoffset = { INP_MaxAllowed = 1000000, INP_Integer = true, INP_MinAllowed = -1000000, LINKID_DataType = "Number", INPID_InputControl = "SliderControl", INP_MinScale = 0, INP_MaxScale = 23, LINKS_Name = "Hrs offset", }, Mins = { LINKS_Name = "Mins", INP_Integer = false, LINKID_DataType = "Number", INPID_InputControl = "SliderControl", }, Minsoffset = { INP_Integer = true, LINKS_Name = "Mins offset", INPID_InputControl = "SliderControl", INP_MinScale = 0, LINKID_DataType = "Number", INP_MaxScale = 59, INP_Default = 0, }, Secs = { LINKS_Name = "Secs", INP_Integer = false, LINKID_DataType = "Number", INPID_InputControl = "SliderControl", }, Secsoffset = { INP_Integer = true, LINKS_Name = "Secs offset", INPID_InputControl = "SliderControl", INP_MinScale = 0, LINKID_DataType = "Number", INP_MaxScale = 59, INP_Default = 0, }, H_M_S = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "H:M:S", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, H_M = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "H:M", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, M_S = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "M:S", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, S = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "S", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, TimeFormat = { { CCS_AddString = "H:M:S" }, { CCS_AddString = "H:M" }, { CCS_AddString = "M:S" }, { CCS_AddString = "S" }, ICD_Width = 1, INP_Integer = false, LINKID_DataType = "Number", CC_LabelPosition = "Horizontal", INPID_InputControl = "ComboControl", LINKS_Name = "TimeFormat", }, Preffix = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "Preffix", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, Suffix = { TEC_ReadOnly = false, LINKID_DataType = "Text", LINKS_Name = "Suffix", INPID_InputControl = "TextEditControl", TEC_Lines = 1, TEC_Wrap = false, }, Zerooffset = { INP_MaxAllowed = 1000000, INP_Integer = true, INPID_InputControl = "SliderControl", INP_MaxScale = 1, INP_Default = 0, INP_MinScale = 0, INP_MinAllowed = -1000000, LINKID_DataType = "Number", ICD_Center = 0.5, LINKS_Name = "Zero offset", } }
+		},
+		Position = Transform {
+			NameSet = true,
+			Inputs = {
+				Input = Input {
+					SourceOp = "M1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 1045, 82.5 } },
+		}
+	}
+}
