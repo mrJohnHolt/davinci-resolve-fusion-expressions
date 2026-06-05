@@ -4,17 +4,13 @@ A consolidated library of Lua macros, expressions, templates, and scripts for Da
 
 Originally documented on [Another DaVinci Resolve Blog](https://another-davinci-resolve-blog.blogspot.com/2021/03/davinci-resolve-expressions.html) by [@mrJohnHolt](https://github.com/mrJohnHolt).
 
-> **Tip:** Place a Text node in your comp and paste any expression into the Styled Text expression input to see the output in a readable format.
->
-> **Tip:** Use `--` for inline comments: `GetPrefs("Comp.FrameFormat.Rate") -- Returns TL FPS`
->
 > **Tip:** Name nodes *after* wiring expressions — renaming a node updates the expression reference.
 
 ---
 
 ## 📦 Ready-to-Install Packages
 
-Drop these `.drfx` files directly into DaVinci Resolve via **File → Import → Effects Library**.
+Download and double click and the `.drfx` files will load into DaVinci Resolve.
 
 | Package | Description |
 |---|---|
